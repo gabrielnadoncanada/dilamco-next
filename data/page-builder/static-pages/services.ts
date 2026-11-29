@@ -6,7 +6,7 @@ export const page: PageTemplateData = {
   metadata: {
     title: "Services de rénovation et construction résidentielle",
     description:
-      "Entrepreneur général à Montréal : cuisine, salle de bain, sous-sol, plancher, portes et fenêtres, agrandissement, après sinistre. Licence RBQ.",
+      "Entrepreneur général à Montréal : cuisine, salle de bain, sous-sol, plancher, fenêtres, toiture, agrandissement, après sinistre. Licence RBQ.",
     path: "/services",
     ogAlt: "Services de rénovation Dilamco, entrepreneur général",
   },
@@ -138,6 +138,17 @@ export const page: PageTemplateData = {
                 alt: "Pose d'une fenêtre neuve dans une maison",
               },
               footerCtaLabel: "Voir portes et fenêtres",
+            },
+            {
+              title: "Toiture",
+              href: "/services/renovation/toiture",
+              description:
+                "Bardeaux, toit plat, isolation de l'entretoit et gouttières.",
+              image: {
+                src: "/images/generated/renovation/renovation-toiture-approach-01.webp",
+                alt: "Toit en cours de réfection",
+              },
+              footerCtaLabel: "Voir la toiture",
             },
             {
               title: "Aménagement commercial",

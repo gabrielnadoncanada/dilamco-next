@@ -90,6 +90,12 @@ export const MAIN_NAV_EN: MenuItem[] = [
             description: "Windows, patio doors, entry doors, basement egress.",
           },
           {
+            label: "Roofing",
+            url: "/services/renovation/toiture/",
+            icon: Home,
+            description: "Shingles, flat roofs, attic and gutters.",
+          },
+          {
             label: "Commercial",
             url: "/espaces/commercial/",
             icon: Briefcase,
@@ -300,6 +306,7 @@ export const FOOTER_NAV_EN: FooterNavSection[] = [
         text: "Windows and doors",
         url: "/services/renovation/portes-et-fenetres/",
       },
+      { text: "Roofing", url: "/services/renovation/toiture/" },
     ],
   },
   {

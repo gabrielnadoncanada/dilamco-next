@@ -122,6 +122,7 @@ export const page: PageTemplateData = {
                       label: "Portes et fenêtres",
                       value: "portes-et-fenetres",
                     },
+                    { label: "Toiture", value: "toiture" },
                     {
                       label: "Après sinistre (eau, feu)",
                       value: "apres-sinistre",

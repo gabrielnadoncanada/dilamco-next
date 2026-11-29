@@ -66,7 +66,7 @@ export const renovationPage: PageTemplateData = {
         type: "grid",
         variant: "image-cards-slider",
         props: {
-          heading: "Les sept types de rénovation que nous faisons",
+          heading: "Les huit types de rénovation que nous faisons",
           items: [
             {
               title: "Cuisine",
@@ -144,6 +144,17 @@ export const renovationPage: PageTemplateData = {
                 alt: "Fenêtres et porte patio remplacées",
               },
               footerCtaLabel: "Voir portes et fenêtres",
+            },
+            {
+              title: "Toiture",
+              href: "/services/renovation/toiture",
+              description:
+                "On refait le toit jusqu'au pontage et on règle l'entretoit.",
+              image: {
+                src: "/images/generated/renovation/renovation-toiture-hero-01.webp",
+                alt: "Maison avec une toiture neuve en bardeaux",
+              },
+              footerCtaLabel: "Voir la toiture",
             },
           ],
         },

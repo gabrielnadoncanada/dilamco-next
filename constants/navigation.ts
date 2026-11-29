@@ -90,6 +90,12 @@ export const MAIN_NAV: MenuItem[] = [
             description: "Fenêtres, porte patio, porte d'entrée, sous-sol.",
           },
           {
+            label: "Toiture",
+            url: "/services/renovation/toiture/",
+            icon: Home,
+            description: "Bardeaux, toit plat, entretoit et gouttières.",
+          },
+          {
             label: "Commercial",
             url: "/espaces/commercial/",
             icon: Briefcase,
@@ -303,6 +309,7 @@ export const FOOTER_NAV: FooterNavSection[] = [
         text: "Portes et fenêtres",
         url: "/services/renovation/portes-et-fenetres/",
       },
+      { text: "Toiture", url: "/services/renovation/toiture/" },
     ],
   },
   {

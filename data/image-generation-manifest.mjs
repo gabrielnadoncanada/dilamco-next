@@ -360,6 +360,22 @@ export const imageManifest = [
     targets: [],
   }),
   asset({
+    id: "renovation-toiture-hero-01",
+    output: "/images/generated/renovation/renovation-toiture-hero-01.webp",
+    promptText:
+      "Exterior architecture photo of a 1970s West Island Montreal split-level suburban house just after a full re-roofing, new charcoal architectural asphalt shingles, new aluminium drip edge, white soffits and gutters, ridge vent along the peak, mature trees, clear autumn daylight, finished believable renovation result, wide editorial shot from the front lawn, no people.",
+    pages: ["/services/renovation/toiture/"],
+    targets: [],
+  }),
+  asset({
+    id: "renovation-toiture-approach-01",
+    output: "/images/generated/renovation/renovation-toiture-approach-01.webp",
+    promptText:
+      "Documentary renovation photo on a Quebec house roof during re-roofing, old shingles removed on one half, new plywood decking patches, self-adhered ice and water shield membrane along the eaves, synthetic underlayment rolled out, bundles of asphalt shingles staged near the ridge, roof brackets and safety rope anchor visible, overcast daylight, medium wide shot, workers not facing camera.",
+    pages: ["/services/renovation/toiture/"],
+    targets: [],
+  }),
+  asset({
     id: "renovation-extension-hero-01",
     output: "/images/generated/renovation/renovation-extension-hero-01.webp",
     promptText:

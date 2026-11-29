@@ -66,7 +66,7 @@ export const renovationPageEn: PageTemplateData = {
         type: "grid",
         variant: "image-cards-slider",
         props: {
-          heading: "The seven kinds of renovation we do",
+          heading: "The eight kinds of renovation we do",
           items: [
             {
               title: "Kitchen",
@@ -144,6 +144,17 @@ export const renovationPageEn: PageTemplateData = {
                 alt: "Replaced windows and patio door",
               },
               footerCtaLabel: "See windows and doors",
+            },
+            {
+              title: "Roofing",
+              href: "/services/renovation/toiture",
+              description:
+                "We redo the roof down to the deck and fix the attic.",
+              image: {
+                src: "/images/generated/renovation/renovation-toiture-hero-01.webp",
+                alt: "House with a new shingle roof",
+              },
+              footerCtaLabel: "See roofing",
             },
           ],
         },

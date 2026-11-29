@@ -71,6 +71,16 @@
   <url>
     <loc>https://dilamco.com/blogue</loc>
     <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-armoires-vitrees-dosseret-01.webp</image:loc>
+      <image:caption>Cuisine avec armoires vitrées et dosseret de céramique</image:caption>
+      <image:title>Cuisine avec armoires vitrées et dosseret de céramique</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-extension-approach-01.webp</image:loc>
+      <image:caption>Planification d&amp;#x27;un agrandissement de maison sur un terrain boisé</image:caption>
+      <image:title>Planification d&amp;#x27;un agrandissement de maison sur un terrain boisé</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
       <image:caption>Cuisine blanche rénovée avec îlot en quartz</image:caption>
       <image:title>Cuisine blanche rénovée avec îlot en quartz</image:title>
@@ -92,6 +102,14 @@
       <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
       <image:caption>Cuisine blanche rénovée avec îlot en quartz</image:caption>
       <image:title>Cuisine blanche rénovée avec îlot en quartz</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/blogue/permis-agrandissement-maison</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-extension-approach-01.webp</image:loc>
+      <image:caption>Planification d&amp;#x27;un agrandissement de maison sur un terrain boisé</image:caption>
+      <image:title>Planification d&amp;#x27;un agrandissement de maison sur un terrain boisé</image:title>
     </image:image>
   </url>
   <url>
@@ -183,6 +201,11 @@
   </url>
   <url>
     <loc>https://dilamco.com/en/areas</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/showroom-dorval-cuisine-exposition-01.webp</image:loc>
+      <image:caption>Display kitchen in our Dorval showroom</image:caption>
+      <image:title>Display kitchen in our Dorval showroom</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/services/service-renovation-hero-01.webp</image:loc>
       <image:caption>Renovation site run from our Pierrefonds-Roxboro base</image:caption>
@@ -500,6 +523,16 @@
   <url>
     <loc>https://dilamco.com/en/blog</loc>
     <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-armoires-vitrees-dosseret-01.webp</image:loc>
+      <image:caption>Kitchen with glass-front cabinets and ceramic backsplash</image:caption>
+      <image:title>Kitchen with glass-front cabinets and ceramic backsplash</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-extension-approach-01.webp</image:loc>
+      <image:caption>Planning a home addition on a wooded lot</image:caption>
+      <image:title>Planning a home addition on a wooded lot</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
       <image:caption>Renovated white kitchen with a quartz island</image:caption>
       <image:title>Renovated white kitchen with a quartz island</image:title>
@@ -537,6 +570,14 @@
     </image:image>
   </url>
   <url>
+    <loc>https://dilamco.com/en/blog/home-addition-permit</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-extension-approach-01.webp</image:loc>
+      <image:caption>Planning a home addition on a wooded lot</image:caption>
+      <image:title>Planning a home addition on a wooded lot</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://dilamco.com/en/blog/kitchen-renovation-cost</loc>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
@@ -546,6 +587,11 @@
   </url>
   <url>
     <loc>https://dilamco.com/en/materials</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/showroom-dorval-presentoirs-finis-01.webp</image:loc>
+      <image:caption>Cabinet door and finish displays</image:caption>
+      <image:title>Cabinet door and finish displays</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/materials/material-plywood-card-01.webp</image:loc>
       <image:caption>Birch box and painted front of a custom cabinet</image:caption>
@@ -636,6 +682,11 @@
   <url>
     <loc>https://dilamco.com/en/process</loc>
     <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-shaker-en-u-dosseret-metro-01.webp</image:loc>
+      <image:caption>U-shaped kitchen with shaker cabinets and subway tile backsplash</image:caption>
+      <image:title>U-shaped kitchen with shaker cabinets and subway tile backsplash</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://dilamco.com/images/process3.jpg</image:loc>
       <image:caption>Construction drawings and project documents on a work table</image:caption>
       <image:title>Construction drawings and project documents on a work table</image:title>
@@ -643,6 +694,11 @@
   </url>
   <url>
     <loc>https://dilamco.com/en/projects</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-electros-inox-01.webp</image:loc>
+      <image:caption>Renovated white kitchen with stainless steel appliances</image:caption>
+      <image:title>Renovated white kitchen with stainless steel appliances</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-cuisine-01.webp</image:loc>
       <image:caption>Custom kitchen projects</image:caption>
@@ -1011,6 +1067,11 @@
       <image:title>New window being installed in a house</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-approach-01.webp</image:loc>
+      <image:caption>Roof being replaced</image:caption>
+      <image:title>Roof being replaced</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-commercial-01.webp</image:loc>
       <image:caption>Commercial fit-out delivered ready to occupy</image:caption>
       <image:title>Commercial fit-out delivered ready to occupy</image:title>
@@ -1073,6 +1134,11 @@
   <url>
     <loc>https://dilamco.com/en/services/renovation</loc>
     <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp</image:loc>
+      <image:caption>Open-concept kitchen with island and pantry columns</image:caption>
+      <image:title>Open-concept kitchen with island and pantry columns</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://dilamco.com/images/generated/renovation/renovation-cuisine-hero-01.webp</image:loc>
       <image:caption>Full kitchen renovation</image:caption>
       <image:title>Full kitchen renovation</image:title>
@@ -1106,6 +1172,11 @@
       <image:loc>https://dilamco.com/images/generated/renovation/renovation-portes-fenetres-hero-01.webp</image:loc>
       <image:caption>Replaced windows and patio door</image:caption>
       <image:title>Replaced windows and patio door</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-hero-01.webp</image:loc>
+      <image:caption>House with a new shingle roof</image:caption>
+      <image:title>House with a new shingle roof</image:title>
     </image:image>
   </url>
   <url>
@@ -1189,6 +1260,19 @@
     </image:image>
   </url>
   <url>
+    <loc>https://dilamco.com/en/services/renovation/roofing</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-hero-01.webp</image:loc>
+      <image:caption>Split-level house with a new grey shingle roof</image:caption>
+      <image:title>Split-level house with a new grey shingle roof</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-approach-01.webp</image:loc>
+      <image:caption>Roof being replaced with membrane along the eaves</image:caption>
+      <image:title>Roof being replaced with membrane along the eaves</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://dilamco.com/en/services/renovation/water-damage</loc>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/services/service-renovation-project-02.webp</image:loc>
@@ -1216,6 +1300,11 @@
   </url>
   <url>
     <loc>https://dilamco.com/en/spaces</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/ilot-bleu-marine-interieur-bouleau-01.webp</image:loc>
+      <image:caption>Navy blue kitchen island with birch interior</image:caption>
+      <image:title>Navy blue kitchen island with birch interior</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-cuisine-01.webp</image:loc>
       <image:caption>High-end custom kitchen cabinets</image:caption>
@@ -1438,6 +1527,11 @@
   <url>
     <loc>https://dilamco.com/espaces</loc>
     <image:image>
+      <image:loc>https://dilamco.com/images/realisations/ilot-bleu-marine-interieur-bouleau-01.webp</image:loc>
+      <image:caption>Îlot de cuisine bleu marine avec intérieur en bouleau</image:caption>
+      <image:title>Îlot de cuisine bleu marine avec intérieur en bouleau</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-cuisine-01.webp</image:loc>
       <image:caption>Armoires de cuisine sur mesure haut de gamme</image:caption>
       <image:title>Armoires de cuisine sur mesure haut de gamme</image:title>
@@ -1659,6 +1753,11 @@
   <url>
     <loc>https://dilamco.com/materiaux</loc>
     <image:image>
+      <image:loc>https://dilamco.com/images/realisations/showroom-dorval-presentoirs-finis-01.webp</image:loc>
+      <image:caption>Présentoirs de portes et de finis d&amp;#x27;armoires</image:caption>
+      <image:title>Présentoirs de portes et de finis d&amp;#x27;armoires</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://dilamco.com/images/generated/materials/material-plywood-card-01.webp</image:loc>
       <image:caption>Caisson de bouleau et façade peinte d&amp;#x27;une armoire sur mesure</image:caption>
       <image:title>Caisson de bouleau et façade peinte d&amp;#x27;une armoire sur mesure</image:title>
@@ -1748,6 +1847,11 @@
   <url>
     <loc>https://dilamco.com/processus</loc>
     <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-shaker-en-u-dosseret-metro-01.webp</image:loc>
+      <image:caption>Cuisine en U avec armoires shaker et dosseret métro</image:caption>
+      <image:title>Cuisine en U avec armoires shaker et dosseret métro</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://dilamco.com/images/process3.jpg</image:loc>
       <image:caption>Plans et documents de chantier sur une table de travail</image:caption>
       <image:title>Plans et documents de chantier sur une table de travail</image:title>
@@ -1755,6 +1859,11 @@
   </url>
   <url>
     <loc>https://dilamco.com/projets</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-electros-inox-01.webp</image:loc>
+      <image:caption>Cuisine blanche rénovée avec électroménagers en inox</image:caption>
+      <image:title>Cuisine blanche rénovée avec électroménagers en inox</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-cuisine-01.webp</image:loc>
       <image:caption>Projets de cuisine sur mesure</image:caption>
@@ -2123,6 +2232,11 @@
       <image:title>Pose d&amp;#x27;une fenêtre neuve dans une maison</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-approach-01.webp</image:loc>
+      <image:caption>Toit en cours de réfection</image:caption>
+      <image:title>Toit en cours de réfection</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-commercial-01.webp</image:loc>
       <image:caption>Aménagement commercial livré prêt à occuper</image:caption>
       <image:title>Aménagement commercial livré prêt à occuper</image:title>
@@ -2185,6 +2299,11 @@
   <url>
     <loc>https://dilamco.com/services/renovation</loc>
     <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp</image:loc>
+      <image:caption>Cuisine ouverte sur le séjour avec îlot et colonnes</image:caption>
+      <image:title>Cuisine ouverte sur le séjour avec îlot et colonnes</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://dilamco.com/images/generated/renovation/renovation-cuisine-hero-01.webp</image:loc>
       <image:caption>Rénovation de cuisine complète</image:caption>
       <image:title>Rénovation de cuisine complète</image:title>
@@ -2218,6 +2337,11 @@
       <image:loc>https://dilamco.com/images/generated/renovation/renovation-portes-fenetres-hero-01.webp</image:loc>
       <image:caption>Fenêtres et porte patio remplacées</image:caption>
       <image:title>Fenêtres et porte patio remplacées</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-hero-01.webp</image:loc>
+      <image:caption>Maison avec une toiture neuve en bardeaux</image:caption>
+      <image:title>Maison avec une toiture neuve en bardeaux</image:title>
     </image:image>
   </url>
   <url>
@@ -2327,7 +2451,25 @@
     </image:image>
   </url>
   <url>
+    <loc>https://dilamco.com/services/renovation/toiture</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-hero-01.webp</image:loc>
+      <image:caption>Maison à paliers avec une toiture neuve en bardeaux gris</image:caption>
+      <image:title>Maison à paliers avec une toiture neuve en bardeaux gris</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-approach-01.webp</image:loc>
+      <image:caption>Toit en cours de réfection avec membrane posée en bordure</image:caption>
+      <image:title>Toit en cours de réfection avec membrane posée en bordure</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://dilamco.com/zones</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/showroom-dorval-cuisine-exposition-01.webp</image:loc>
+      <image:caption>Cuisine d&amp;#x27;exposition dans notre salle de montre de Dorval</image:caption>
+      <image:title>Cuisine d&amp;#x27;exposition dans notre salle de montre de Dorval</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/services/service-renovation-hero-01.webp</image:loc>
       <image:caption>Chantier de rénovation suivi depuis notre base de Pierrefonds-Roxboro</image:caption>

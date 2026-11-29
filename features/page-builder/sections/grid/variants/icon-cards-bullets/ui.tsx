@@ -1,5 +1,6 @@
 import {
   Bath,
+  BrickWall,
   Building2,
   Check,
   ChefHat,
@@ -12,6 +13,7 @@ import {
   Grid2x2,
   Hammer,
   HardHat,
+  House,
   Layers,
   MapPin,
   Package2,
@@ -19,6 +21,7 @@ import {
   ShieldCheck,
   Shovel,
   SlidersHorizontal,
+  Snowflake,
   Sofa,
   Wrench,
 } from "lucide-react";
@@ -53,6 +56,9 @@ const iconMap = {
   window: Grid2x2,
   patioDoor: Columns2,
   shovel: Shovel,
+  roof: House,
+  snowflake: Snowflake,
+  brickWall: BrickWall,
 } as const;
 
 function resolveIcon(icon: string) {

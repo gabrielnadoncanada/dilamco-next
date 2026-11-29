@@ -6,7 +6,7 @@ export const pageEn: PageTemplateData = {
   metadata: {
     title: "Residential renovation and construction services",
     description:
-      "General contractor in Montreal: kitchen, bathroom, basement, flooring, windows and doors, addition, disaster rebuild. RBQ licence.",
+      "General contractor in Montreal: kitchen, bathroom, basement, flooring, windows, roofing, addition, disaster rebuild. RBQ licence.",
     path: "/services",
     ogAlt: "Dilamco renovation services, general contractor",
   },
@@ -138,6 +138,17 @@ export const pageEn: PageTemplateData = {
                 alt: "New window being installed in a house",
               },
               footerCtaLabel: "See windows and doors",
+            },
+            {
+              title: "Roofing",
+              href: "/services/renovation/toiture",
+              description:
+                "Shingles, flat roofs, attic insulation and gutters.",
+              image: {
+                src: "/images/generated/renovation/renovation-toiture-approach-01.webp",
+                alt: "Roof being replaced",
+              },
+              footerCtaLabel: "See roofing",
             },
             {
               title: "Commercial fit-out",

@@ -56,6 +56,7 @@ const RENOVATION_EN = {
   "agrandissement-de-maison": "home-extension",
   "apres-sinistre": "water-damage",
   "portes-et-fenetres": "windows-and-doors",
+  toiture: "roofing",
 };
 const MATERIAL_EN = {
   contreplaque: "plywood",

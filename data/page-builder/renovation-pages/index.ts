@@ -7,6 +7,7 @@ import { renovationPlancherPage } from "./plancher";
 import { renovationPortesFenetresPage } from "./portes-et-fenetres";
 import { renovationSalleDeBainPage } from "./salle-de-bain";
 import { renovationSousSolPage } from "./sous-sol";
+import { renovationToiturePage } from "./toiture";
 import { agrandissementMaisonPageEn } from "./agrandissement-de-maison.en";
 import { renovationApresSinistrePageEn } from "./apres-sinistre.en";
 import { renovationCuisinePageEn } from "./cuisine.en";
@@ -14,6 +15,7 @@ import { renovationPlancherPageEn } from "./plancher.en";
 import { renovationPortesFenetresPageEn } from "./portes-et-fenetres.en";
 import { renovationSalleDeBainPageEn } from "./salle-de-bain.en";
 import { renovationSousSolPageEn } from "./sous-sol.en";
+import { renovationToiturePageEn } from "./toiture.en";
 
 const renovationPages = {
   cuisine: renovationCuisinePage,
@@ -23,6 +25,7 @@ const renovationPages = {
   "agrandissement-de-maison": agrandissementMaisonPage,
   "apres-sinistre": renovationApresSinistrePage,
   "portes-et-fenetres": renovationPortesFenetresPage,
+  toiture: renovationToiturePage,
 };
 
 const renovationPagesEn: Partial<
@@ -35,6 +38,7 @@ const renovationPagesEn: Partial<
   "agrandissement-de-maison": agrandissementMaisonPageEn,
   "apres-sinistre": renovationApresSinistrePageEn,
   "portes-et-fenetres": renovationPortesFenetresPageEn,
+  toiture: renovationToiturePageEn,
 };
 
 export const PUBLIC_RENOVATION_PAGE_TYPES = Object.keys(renovationPages);
