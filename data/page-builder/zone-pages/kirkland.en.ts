@@ -152,6 +152,17 @@ export const zoneKirklandPageEn: PageTemplateData = {
               },
               footerCtaLabel: "See kitchens",
             },
+            {
+              title: "Roofing",
+              href: "/services/renovation/toiture",
+              description:
+                "We redo the roof and attic insulation on Kirkland's 1970s homes",
+              image: {
+                src: "/images/generated/renovation/renovation-toiture-hero-01.webp",
+                alt: "New shingle roof on a Kirkland house",
+              },
+              footerCtaLabel: "See roofing",
+            },
           ],
         },
       },

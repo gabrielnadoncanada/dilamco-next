@@ -81,7 +81,7 @@ export const SITE = {
   googleReviewsUrl: "https://www.google.com/maps?cid=1172558842127738915",
   reviews: {
     ratingValue: 5,
-    reviewCount: 11,
+    reviewCount: 10, // fiche Google vérifiée le 2026-11-29
     // Avis avec texte affichés sur le site (extraits de la fiche Google).
     items: [
       {

@@ -59,6 +59,19 @@ export async function ServiceBuilderPageTemplate(props: {
       <Header />
       <PageBreadcrumbs items={data.breadcrumbs} />
       <PageRenderer blocks={data.blocks} blockRegistry={blockRegistry} />
+      {updatedAt ? (
+        // Date visible = même source que le dateModified du JSON-LD (dernier
+        // commit du fichier de contenu) : le balisage reflète la page.
+        <p className="mx-auto w-full max-w-[1440px] px-[clamp(20px,1rem,56px)] py-6 text-sm text-muted-foreground max-[700px]:px-[18px]">
+          {locale === "en" ? "Updated " : "Mis à jour le "}
+          <time dateTime={updatedAt}>
+            {new Intl.DateTimeFormat(locale === "en" ? "en-CA" : "fr-CA", {
+              dateStyle: "long",
+              timeZone: "UTC",
+            }).format(new Date(`${updatedAt}T00:00:00Z`))}
+          </time>
+        </p>
+      ) : null}
       <Footer />
       <MobileStickyCta hidden={pageUrl?.endsWith("/contact") ?? false} />
     </>

@@ -161,6 +161,17 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
               },
               footerCtaLabel: "See kitchens",
             },
+            {
+              title: "Roofing",
+              href: "/services/renovation/toiture",
+              description:
+                "We redo roofs on bungalows and cottages, from the attic to the gutters",
+              image: {
+                src: "/images/generated/renovation/renovation-toiture-hero-01.webp",
+                alt: "Pierrefonds bungalow with a new roof",
+              },
+              footerCtaLabel: "See roofing",
+            },
           ],
         },
       },

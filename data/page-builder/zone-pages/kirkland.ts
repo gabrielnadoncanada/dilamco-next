@@ -177,6 +177,17 @@ export const zoneKirklandPage: PageTemplateData = {
               },
               footerCtaLabel: "Voir la cuisine",
             },
+            {
+              title: "Toiture",
+              href: "/services/renovation/toiture",
+              description:
+                "On refait le toit et l'isolation de l'entretoit des maisons des années 1970",
+              image: {
+                src: "/images/generated/renovation/renovation-toiture-hero-01.webp",
+                alt: "Toiture neuve en bardeaux sur une maison de Kirkland",
+              },
+              footerCtaLabel: "Voir la toiture",
+            },
           ],
         },
       },

@@ -208,6 +208,7 @@ export function buildBlogPostPage(post: BlogPost): PageTemplateData {
         dateModified: post.updatedAt,
         section: category,
         wordCount: countWords(post),
+        citations: post.sources,
         locale: post.locale,
       }),
     ],

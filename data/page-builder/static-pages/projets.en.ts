@@ -4,9 +4,9 @@ import { SITE } from "@/seo/schema/site";
 export const pageEn: PageTemplateData = {
   template: "default",
   metadata: {
-    title: "Custom kitchen & cabinetry projects",
+    title: "Residential renovation projects",
     description:
-      "Custom projects: kitchens, vanities, walk-ins, laundry rooms and commercial work, delivered by Dilamco, a licensed general contractor (RBQ).",
+      "Renovations delivered by Dilamco: kitchens, bathrooms, floors, staircases and interior finishing. RBQ-licensed general contractor since 2004.",
     path: "/projets",
     ogAlt: "Dilamco projects",
   },
@@ -26,9 +26,9 @@ export const pageEn: PageTemplateData = {
             src: "/images/realisations/cuisine-blanche-electros-inox-01.webp",
             alt: "Renovated white kitchen with stainless steel appliances",
           },
-          heading: "Kitchens, vanities, storage and commercial work",
+          heading: "Our residential renovation projects",
           description:
-            "Job sites we ran from start to finish across Greater Montréal.",
+            "Kitchens, bathrooms, floors and finishing, run from permit to handover.",
           actions: [
             {
               label: "Request a quote",
@@ -59,7 +59,7 @@ export const pageEn: PageTemplateData = {
               footerCtaLabel: "View kitchens",
               image: {
                 src: "/images/generated/spaces/espaces-card-cuisine-01.webp",
-                alt: "Custom kitchen projects",
+                alt: "Kitchen renovation projects",
               },
             },
             {
@@ -68,7 +68,7 @@ export const pageEn: PageTemplateData = {
               footerCtaLabel: "View bathrooms",
               image: {
                 src: "/images/generated/spaces/espaces-card-bath-01.webp",
-                alt: "Custom bathroom vanity projects",
+                alt: "Bathroom renovation projects",
               },
             },
             {
@@ -77,7 +77,7 @@ export const pageEn: PageTemplateData = {
               footerCtaLabel: "View walk-ins",
               image: {
                 src: "/images/generated/spaces/espaces-card-walkin-01.webp",
-                alt: "Custom walk-in closet and storage projects",
+                alt: "Walk-in closet and storage projects",
               },
             },
             {
@@ -86,7 +86,7 @@ export const pageEn: PageTemplateData = {
               footerCtaLabel: "View laundry rooms",
               image: {
                 src: "/images/generated/spaces/espaces-card-laundry-01.webp",
-                alt: "Custom laundry room projects",
+                alt: "Laundry room projects",
               },
             },
             {
@@ -95,7 +95,7 @@ export const pageEn: PageTemplateData = {
               footerCtaLabel: "View commercial",
               image: {
                 src: "/images/generated/spaces/espaces-card-commercial-01.webp",
-                alt: "Custom commercial projects",
+                alt: "Commercial fit-out projects",
               },
             },
           ],
@@ -115,35 +115,35 @@ export const pageEn: PageTemplateData = {
               kind: "image",
               span: "wide",
               image: {
-                src: "/images/projects/cuisine-sur-mesure-laval-1.webp",
-                alt: "Custom kitchen delivered in Laval",
+                src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
+                alt: "Renovated bathroom with a glass walk-in shower",
               },
-              caption: "Custom kitchen, Laval",
+              caption: "Full bathroom renovation",
             },
             {
               kind: "image",
               span: "tall",
               image: {
-                src: "/images/projects/cuisine-sur-mesure-terrebonne-1.webp",
-                alt: "Full-height cabinets installed in Terrebonne",
+                src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
+                alt: "Rebuilt staircase with a glass railing",
               },
-              caption: "Full-height cabinets, Terrebonne",
+              caption: "Staircase and interior finishing",
             },
             {
               kind: "image",
               image: {
-                src: "/images/projects/cuisine-sur-mesure-repentigny-1.webp",
-                alt: "Centre island in a custom kitchen in Repentigny",
+                src: "/images/realisations/plancher-bois-franc-neuf-01.webp",
+                alt: "New hardwood floor in a renovated room",
               },
-              caption: "Centre island, Repentigny",
+              caption: "Hardwood floor installed",
             },
             {
               kind: "image",
               image: {
-                src: "/images/projects/Signature-Bouleau.webp",
-                alt: "Birch cabinet boxes and drawers in a signature kitchen",
+                src: "/images/realisations/cuisine-blanche-ilot-quartz-01.webp",
+                alt: "Renovated white kitchen with a quartz island",
               },
-              caption: "Birch interiors",
+              caption: "Kitchen redone with an island",
             },
             {
               kind: "text",
@@ -172,8 +172,8 @@ export const pageEn: PageTemplateData = {
               variant: "primary",
             },
             {
-              label: "View our spaces",
-              href: "/espaces",
+              label: "See our renovations",
+              href: "/services/renovation",
               variant: "ghost",
             },
           ],

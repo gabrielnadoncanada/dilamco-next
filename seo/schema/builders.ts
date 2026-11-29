@@ -51,6 +51,18 @@ export function imageObjectJsonLd(args: {
   return data;
 }
 
+// Répondant de la licence RBQ, déclaré comme personne rattachée à l'entreprise
+// (même @id que l'auteur des articles du blogue).
+function principalJsonLd(locale?: SchemaLocale): JsonLd {
+  return {
+    "@type": "Person",
+    "@id": `${SITE.url}/#principal`,
+    name: SITE.principal.name,
+    jobTitle: SITE.principal.jobTitle[locale ?? "fr"],
+    sameAs: [SITE.rbqRegistryUrl],
+  };
+}
+
 export function organizationJsonLd(locale?: SchemaLocale): JsonLd {
   const data: JsonLd = {
     "@context": "https://schema.org",
@@ -70,6 +82,7 @@ export function organizationJsonLd(locale?: SchemaLocale): JsonLd {
     },
     image: SITE.imageUrl,
     sameAs: SITE.sameAs,
+    employee: principalJsonLd(locale),
   };
 
   if (locale) data.inLanguage = BCP47[locale];
@@ -123,10 +136,13 @@ export function localBusinessJsonLd(locale?: SchemaLocale): JsonLd {
       "Finition de sous-sol",
       "Agrandissement de maison",
       "Reconstruction après sinistre",
+      "Réfection de toiture",
+      "Remplacement de portes et fenêtres",
       "Armoires sur mesure",
     ],
     // sameAs dupliqué sur le LocalBusiness (Google recommande le cross-référencement GBP).
     sameAs: SITE.sameAs,
+    employee: principalJsonLd(locale),
     // Coordonnées géo : requis pour le Local Pack / Knowledge Panel.
     geo: {
       "@type": "GeoCoordinates",
@@ -254,6 +270,7 @@ export function blogPostingJsonLd(args: {
   dateModified?: string;
   section?: string;
   wordCount?: number;
+  citations?: { title: string; url: string }[];
   locale: SchemaLocale;
 }): JsonLd {
   const image = args.image.startsWith("http") ? args.image : `${SITE.url}${args.image}`;
@@ -284,6 +301,13 @@ export function blogPostingJsonLd(args: {
   };
   if (args.section) data.articleSection = args.section;
   if (args.wordCount) data.wordCount = args.wordCount;
+  if (args.citations?.length) {
+    data.citation = args.citations.map((c) => ({
+      "@type": "CreativeWork",
+      name: c.title,
+      url: c.url,
+    }));
+  }
   return data;
 }
 

@@ -78,7 +78,7 @@ export const page: PageTemplateData = {
             {
               kind: "stat",
               value: "5,0",
-              label: "Notre note Google, sur 11 avis de clients",
+              label: "Notre note Google, sur 10 avis de clients",
             },
             {
               kind: "stat",

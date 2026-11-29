@@ -186,6 +186,17 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
               },
               footerCtaLabel: "Voir la cuisine",
             },
+            {
+              title: "Toiture",
+              href: "/services/renovation/toiture",
+              description:
+                "On refait le toit des bungalows et des cottages, de l'entretoit aux gouttières",
+              image: {
+                src: "/images/generated/renovation/renovation-toiture-hero-01.webp",
+                alt: "Bungalow de Pierrefonds avec une toiture neuve",
+              },
+              footerCtaLabel: "Voir la toiture",
+            },
           ],
         },
       },

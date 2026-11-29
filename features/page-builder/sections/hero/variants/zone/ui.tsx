@@ -45,15 +45,17 @@ export function HeroZone(props: HeroZoneProps) {
 
         <div className="grid min-h-[520px] gap-8 p-6 sm:p-10 lg:min-h-[600px] lg:grid-cols-12 lg:items-end lg:p-14">
           <div className="lg:col-span-7">
-            <p className="text-label inline-flex items-center gap-2 text-white/75">
-              <MapPin className="size-3.5" strokeWidth={2.5} />
-              {props.eyebrow}
-            </p>
+            {/* L'étiquette fait partie du h1 : le titre lu par Google est
+                « Entrepreneur général à Kirkland », pas « Kirkland » seul. */}
             <Heading
               as="h1"
               variant="display"
-              className="mt-4 text-white [text-shadow:0_2px_24px_rgb(0_0_0/25%)]"
+              className="text-white [text-shadow:0_2px_24px_rgb(0_0_0/25%)]"
             >
+              <span className="text-label mb-4 flex items-center gap-2 font-sans text-white/75 [text-shadow:none]">
+                <MapPin aria-hidden className="size-3.5" strokeWidth={2.5} />
+                {props.eyebrow}
+              </span>{" "}
               {props.heading}
             </Heading>
             <p className="text-lead mt-5 max-w-[44ch] text-white/88">

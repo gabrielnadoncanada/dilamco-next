@@ -183,6 +183,17 @@ export const zoneBeaconsfieldPage: PageTemplateData = {
               },
               footerCtaLabel: "Voir la salle de bain",
             },
+            {
+              title: "Toiture",
+              href: "/services/renovation/toiture",
+              description:
+                "Dans les maisons bâties de 1951 à 1963, on refait le toit et l'entretoit ensemble",
+              image: {
+                src: "/images/generated/renovation/renovation-toiture-approach-01.webp",
+                alt: "Réfection d'un toit dans un quartier de Beaconsfield",
+              },
+              footerCtaLabel: "Voir la toiture",
+            },
           ],
         },
       },

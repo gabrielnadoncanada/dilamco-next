@@ -4,9 +4,9 @@ import { SITE } from "@/seo/schema/site";
 export const page: PageTemplateData = {
   template: "default",
   metadata: {
-    title: "Réalisations de cuisines & armoires sur mesure",
+    title: "Réalisations en rénovation résidentielle",
     description:
-      "Réalisations sur mesure : cuisines, vanités, walk-in, salles de lavage et projets commerciaux, livrés par Dilamco, entrepreneur général licencié RBQ.",
+      "Rénovations livrées par Dilamco : cuisines, salles de bain, planchers, escaliers et finition intérieure. Entrepreneur général licencié RBQ depuis 2004.",
     path: "/projets",
     ogAlt: "Réalisations Dilamco",
   },
@@ -26,9 +26,9 @@ export const page: PageTemplateData = {
             src: "/images/realisations/cuisine-blanche-electros-inox-01.webp",
             alt: "Cuisine blanche rénovée avec électroménagers en inox",
           },
-          heading: "Cuisines, vanités, rangement et projets commerciaux",
+          heading: "Nos réalisations en rénovation résidentielle",
           description:
-            "Des chantiers que nous avons menés du début à la fin dans le Grand Montréal.",
+            "Cuisines, salles de bain, planchers et finition, menés du permis à la livraison.",
           actions: [
             {
               label: "Demander une soumission",
@@ -59,7 +59,7 @@ export const page: PageTemplateData = {
               footerCtaLabel: "Voir les cuisines",
               image: {
                 src: "/images/generated/spaces/espaces-card-cuisine-01.webp",
-                alt: "Projets de cuisine sur mesure",
+                alt: "Projets de rénovation de cuisine",
               },
             },
             {
@@ -68,7 +68,7 @@ export const page: PageTemplateData = {
               footerCtaLabel: "Voir les salles de bain",
               image: {
                 src: "/images/generated/spaces/espaces-card-bath-01.webp",
-                alt: "Projets de vanité de salle de bain sur mesure",
+                alt: "Projets de rénovation de salle de bain",
               },
             },
             {
@@ -77,7 +77,7 @@ export const page: PageTemplateData = {
               footerCtaLabel: "Voir les walk-in",
               image: {
                 src: "/images/generated/spaces/espaces-card-walkin-01.webp",
-                alt: "Projets de walk-in et rangement sur mesure",
+                alt: "Projets de walk-in et de rangement",
               },
             },
             {
@@ -86,7 +86,7 @@ export const page: PageTemplateData = {
               footerCtaLabel: "Voir les salles de lavage",
               image: {
                 src: "/images/generated/spaces/espaces-card-laundry-01.webp",
-                alt: "Projets de salle de lavage sur mesure",
+                alt: "Projets de salle de lavage",
               },
             },
             {
@@ -95,7 +95,7 @@ export const page: PageTemplateData = {
               footerCtaLabel: "Voir le commercial",
               image: {
                 src: "/images/generated/spaces/espaces-card-commercial-01.webp",
-                alt: "Projets commerciaux sur mesure",
+                alt: "Projets d'aménagement commercial",
               },
             },
           ],
@@ -115,35 +115,35 @@ export const page: PageTemplateData = {
               kind: "image",
               span: "wide",
               image: {
-                src: "/images/projects/cuisine-sur-mesure-laval-1.webp",
-                alt: "Cuisine sur mesure livrée à Laval",
+                src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
+                alt: "Salle de bain rénovée avec douche à l'italienne vitrée",
               },
-              caption: "Cuisine sur mesure, Laval",
+              caption: "Salle de bain refaite au complet",
             },
             {
               kind: "image",
               span: "tall",
               image: {
-                src: "/images/projects/cuisine-sur-mesure-terrebonne-1.webp",
-                alt: "Armoires pleine hauteur posées à Terrebonne",
+                src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
+                alt: "Escalier refait avec rampe en verre",
               },
-              caption: "Armoires pleine hauteur, Terrebonne",
+              caption: "Escalier et finition intérieure",
             },
             {
               kind: "image",
               image: {
-                src: "/images/projects/cuisine-sur-mesure-repentigny-1.webp",
-                alt: "Îlot central d'une cuisine sur mesure à Repentigny",
+                src: "/images/realisations/plancher-bois-franc-neuf-01.webp",
+                alt: "Plancher de bois franc neuf dans une pièce rénovée",
               },
-              caption: "Îlot central, Repentigny",
+              caption: "Plancher de bois franc posé",
             },
             {
               kind: "image",
               image: {
-                src: "/images/projects/Signature-Bouleau.webp",
-                alt: "Caissons et tiroirs en bouleau d'une cuisine signature",
+                src: "/images/realisations/cuisine-blanche-ilot-quartz-01.webp",
+                alt: "Cuisine blanche rénovée avec îlot en quartz",
               },
-              caption: "Intérieurs en bouleau",
+              caption: "Cuisine refaite avec îlot",
             },
             {
               kind: "text",
@@ -172,8 +172,8 @@ export const page: PageTemplateData = {
               variant: "primary",
             },
             {
-              label: "Voir nos espaces",
-              href: "/espaces",
+              label: "Voir nos rénovations",
+              href: "/services/renovation",
               variant: "ghost",
             },
           ],

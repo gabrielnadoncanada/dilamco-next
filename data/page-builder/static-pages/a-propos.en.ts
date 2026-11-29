@@ -77,7 +77,7 @@ export const pageEn: PageTemplateData = {
             {
               kind: "stat",
               value: "5.0",
-              label: "Our Google rating, from 11 customer reviews",
+              label: "Our Google rating, from 10 customer reviews",
             },
             {
               kind: "stat",

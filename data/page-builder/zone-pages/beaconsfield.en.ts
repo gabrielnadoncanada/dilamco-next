@@ -154,6 +154,17 @@ export const zoneBeaconsfieldPageEn: PageTemplateData = {
               },
               footerCtaLabel: "See bathrooms",
             },
+            {
+              title: "Roofing",
+              href: "/services/renovation/toiture",
+              description:
+                "In homes built from 1951 to 1963, we redo the roof and the attic together",
+              image: {
+                src: "/images/generated/renovation/renovation-toiture-approach-01.webp",
+                alt: "Roof replacement in a Beaconsfield neighbourhood",
+              },
+              footerCtaLabel: "See roofing",
+            },
           ],
         },
       },

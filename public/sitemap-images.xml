@@ -239,6 +239,11 @@
       <image:caption>Bathroom renovated in a Beacon Hill home</image:caption>
       <image:title>Bathroom renovated in a Beacon Hill home</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-approach-01.webp</image:loc>
+      <image:caption>Roof replacement in a Beaconsfield neighbourhood</image:caption>
+      <image:title>Roof replacement in a Beaconsfield neighbourhood</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dilamco.com/en/areas/dollard-des-ormeaux</loc>
@@ -351,6 +356,11 @@
       <image:caption>Open kitchen in a detached Kirkland home</image:caption>
       <image:title>Open kitchen in a detached Kirkland home</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-hero-01.webp</image:loc>
+      <image:caption>New shingle roof on a Kirkland house</image:caption>
+      <image:title>New shingle roof on a Kirkland house</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dilamco.com/en/areas/laval</loc>
@@ -406,6 +416,11 @@
       <image:loc>https://dilamco.com/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp</image:loc>
       <image:caption>Open kitchen in a borough bungalow</image:caption>
       <image:title>Open kitchen in a borough bungalow</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-hero-01.webp</image:loc>
+      <image:caption>Pierrefonds bungalow with a new roof</image:caption>
+      <image:title>Pierrefonds bungalow with a new roof</image:title>
     </image:image>
   </url>
   <url>
@@ -701,48 +716,48 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-cuisine-01.webp</image:loc>
-      <image:caption>Custom kitchen projects</image:caption>
-      <image:title>Custom kitchen projects</image:title>
+      <image:caption>Kitchen renovation projects</image:caption>
+      <image:title>Kitchen renovation projects</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-bath-01.webp</image:loc>
-      <image:caption>Custom bathroom vanity projects</image:caption>
-      <image:title>Custom bathroom vanity projects</image:title>
+      <image:caption>Bathroom renovation projects</image:caption>
+      <image:title>Bathroom renovation projects</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-walkin-01.webp</image:loc>
-      <image:caption>Custom walk-in closet and storage projects</image:caption>
-      <image:title>Custom walk-in closet and storage projects</image:title>
+      <image:caption>Walk-in closet and storage projects</image:caption>
+      <image:title>Walk-in closet and storage projects</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-laundry-01.webp</image:loc>
-      <image:caption>Custom laundry room projects</image:caption>
-      <image:title>Custom laundry room projects</image:title>
+      <image:caption>Laundry room projects</image:caption>
+      <image:title>Laundry room projects</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-commercial-01.webp</image:loc>
-      <image:caption>Custom commercial projects</image:caption>
-      <image:title>Custom commercial projects</image:title>
+      <image:caption>Commercial fit-out projects</image:caption>
+      <image:title>Commercial fit-out projects</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dilamco.com/images/projects/cuisine-sur-mesure-laval-1.webp</image:loc>
-      <image:caption>Custom kitchen delivered in Laval</image:caption>
-      <image:title>Custom kitchen delivered in Laval</image:title>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-italienne-verre-01.webp</image:loc>
+      <image:caption>Renovated bathroom with a glass walk-in shower</image:caption>
+      <image:title>Renovated bathroom with a glass walk-in shower</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dilamco.com/images/projects/cuisine-sur-mesure-terrebonne-1.webp</image:loc>
-      <image:caption>Full-height cabinets installed in Terrebonne</image:caption>
-      <image:title>Full-height cabinets installed in Terrebonne</image:title>
+      <image:loc>https://dilamco.com/images/realisations/escalier-rampe-verre-finition-interieure-01.webp</image:loc>
+      <image:caption>Rebuilt staircase with a glass railing</image:caption>
+      <image:title>Rebuilt staircase with a glass railing</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dilamco.com/images/projects/cuisine-sur-mesure-repentigny-1.webp</image:loc>
-      <image:caption>Centre island in a custom kitchen in Repentigny</image:caption>
-      <image:title>Centre island in a custom kitchen in Repentigny</image:title>
+      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
+      <image:caption>New hardwood floor in a renovated room</image:caption>
+      <image:title>New hardwood floor in a renovated room</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dilamco.com/images/projects/Signature-Bouleau.webp</image:loc>
-      <image:caption>Birch cabinet boxes and drawers in a signature kitchen</image:caption>
-      <image:title>Birch cabinet boxes and drawers in a signature kitchen</image:title>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
+      <image:caption>Renovated white kitchen with a quartz island</image:caption>
+      <image:title>Renovated white kitchen with a quartz island</image:title>
     </image:image>
   </url>
   <url>
@@ -1866,48 +1881,48 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-cuisine-01.webp</image:loc>
-      <image:caption>Projets de cuisine sur mesure</image:caption>
-      <image:title>Projets de cuisine sur mesure</image:title>
+      <image:caption>Projets de rénovation de cuisine</image:caption>
+      <image:title>Projets de rénovation de cuisine</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-bath-01.webp</image:loc>
-      <image:caption>Projets de vanité de salle de bain sur mesure</image:caption>
-      <image:title>Projets de vanité de salle de bain sur mesure</image:title>
+      <image:caption>Projets de rénovation de salle de bain</image:caption>
+      <image:title>Projets de rénovation de salle de bain</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-walkin-01.webp</image:loc>
-      <image:caption>Projets de walk-in et rangement sur mesure</image:caption>
-      <image:title>Projets de walk-in et rangement sur mesure</image:title>
+      <image:caption>Projets de walk-in et de rangement</image:caption>
+      <image:title>Projets de walk-in et de rangement</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-laundry-01.webp</image:loc>
-      <image:caption>Projets de salle de lavage sur mesure</image:caption>
-      <image:title>Projets de salle de lavage sur mesure</image:title>
+      <image:caption>Projets de salle de lavage</image:caption>
+      <image:title>Projets de salle de lavage</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-commercial-01.webp</image:loc>
-      <image:caption>Projets commerciaux sur mesure</image:caption>
-      <image:title>Projets commerciaux sur mesure</image:title>
+      <image:caption>Projets d&amp;#x27;aménagement commercial</image:caption>
+      <image:title>Projets d&amp;#x27;aménagement commercial</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dilamco.com/images/projects/cuisine-sur-mesure-laval-1.webp</image:loc>
-      <image:caption>Cuisine sur mesure livrée à Laval</image:caption>
-      <image:title>Cuisine sur mesure livrée à Laval</image:title>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-italienne-verre-01.webp</image:loc>
+      <image:caption>Salle de bain rénovée avec douche à l&amp;#x27;italienne vitrée</image:caption>
+      <image:title>Salle de bain rénovée avec douche à l&amp;#x27;italienne vitrée</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dilamco.com/images/projects/cuisine-sur-mesure-terrebonne-1.webp</image:loc>
-      <image:caption>Armoires pleine hauteur posées à Terrebonne</image:caption>
-      <image:title>Armoires pleine hauteur posées à Terrebonne</image:title>
+      <image:loc>https://dilamco.com/images/realisations/escalier-rampe-verre-finition-interieure-01.webp</image:loc>
+      <image:caption>Escalier refait avec rampe en verre</image:caption>
+      <image:title>Escalier refait avec rampe en verre</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dilamco.com/images/projects/cuisine-sur-mesure-repentigny-1.webp</image:loc>
-      <image:caption>Îlot central d&amp;#x27;une cuisine sur mesure à Repentigny</image:caption>
-      <image:title>Îlot central d&amp;#x27;une cuisine sur mesure à Repentigny</image:title>
+      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
+      <image:caption>Plancher de bois franc neuf dans une pièce rénovée</image:caption>
+      <image:title>Plancher de bois franc neuf dans une pièce rénovée</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dilamco.com/images/projects/Signature-Bouleau.webp</image:loc>
-      <image:caption>Caissons et tiroirs en bouleau d&amp;#x27;une cuisine signature</image:caption>
-      <image:title>Caissons et tiroirs en bouleau d&amp;#x27;une cuisine signature</image:title>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
+      <image:caption>Cuisine blanche rénovée avec îlot en quartz</image:caption>
+      <image:title>Cuisine blanche rénovée avec îlot en quartz</image:title>
     </image:image>
   </url>
   <url>
@@ -2503,6 +2518,11 @@
       <image:caption>Salle de bain rénovée dans une maison de Beacon Hill</image:caption>
       <image:title>Salle de bain rénovée dans une maison de Beacon Hill</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-approach-01.webp</image:loc>
+      <image:caption>Réfection d&amp;#x27;un toit dans un quartier de Beaconsfield</image:caption>
+      <image:title>Réfection d&amp;#x27;un toit dans un quartier de Beaconsfield</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dilamco.com/zones/dollard-des-ormeaux</loc>
@@ -2615,6 +2635,11 @@
       <image:caption>Cuisine ouverte dans une maison détachée de Kirkland</image:caption>
       <image:title>Cuisine ouverte dans une maison détachée de Kirkland</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-hero-01.webp</image:loc>
+      <image:caption>Toiture neuve en bardeaux sur une maison de Kirkland</image:caption>
+      <image:title>Toiture neuve en bardeaux sur une maison de Kirkland</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dilamco.com/zones/laval</loc>
@@ -2670,6 +2695,11 @@
       <image:loc>https://dilamco.com/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp</image:loc>
       <image:caption>Cuisine ouverte dans un bungalow de l&amp;#x27;arrondissement</image:caption>
       <image:title>Cuisine ouverte dans un bungalow de l&amp;#x27;arrondissement</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-hero-01.webp</image:loc>
+      <image:caption>Bungalow de Pierrefonds avec une toiture neuve</image:caption>
+      <image:title>Bungalow de Pierrefonds avec une toiture neuve</image:title>
     </image:image>
   </url>
   <url>
