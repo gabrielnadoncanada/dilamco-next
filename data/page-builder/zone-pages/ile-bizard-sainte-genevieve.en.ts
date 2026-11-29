@@ -228,23 +228,13 @@ export const zoneIleBizardSainteGenevievePageEn: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "A project in L'Île-Bizard or Sainte-Geneviève?",
           intro:
             "We cross the bridge, survey the house and hand you a written price.",
-          actions: [
-            {
-              label: "Request a quote",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "See our projects",
-              href: "/projets",
-              variant: "ghost",
-            },
-          ],
+          city: "L'Île-Bizard–Sainte-Geneviève",
+          submitLabel: "Request my quote",
         },
       },
     },

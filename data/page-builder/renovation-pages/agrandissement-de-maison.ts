@@ -1,10 +1,11 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
 
 export const agrandissementMaisonPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Agrandissement de maison à Montréal — clé en main",
+    title: "Agrandissement de maison, Ouest-de-l'Île et Montréal",
     description:
       "Agrandissement résidentiel : zonage, permis, fondations, structure, enveloppe et raccordements. Entrepreneur général licencié RBQ.",
     path: "/services/renovation/agrandissement-de-maison",
@@ -220,6 +221,10 @@ export const agrandissementMaisonPage: PageTemplateData = {
               a: "Toujours. Ajouter de la surface change l'empreinte du bâtiment : il faut un permis de construction, avec les plans de structure, les coupes et les élévations.",
             },
             {
+              q: "Combien coûte le permis et combien de temps prend-il ?",
+              a: "Selon la ville, de 8 $ par tranche de 1 000 $ de travaux à Kirkland et à Dorval jusqu'à 14,75 $ à Beaconsfield, plus l'étude PIIA. L'analyse prend environ 30 jours, et au moins 4 mois à Beaconsfield si l'ajout se voit de la rue.",
+            },
+            {
               q: "Ai-je besoin d'un ingénieur ?",
               a: "Dans presque tous les cas. Les semelles, la charpente et la poutre de remplacement demandent un calcul de charges signé.",
             },
@@ -235,27 +240,18 @@ export const agrandissementMaisonPage: PageTemplateData = {
         },
       },
     },
+    zoneLinksBlock("fr", "Agrandissement de maison dans votre ville"),
     {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Faites valider votre projet d'agrandissement",
           intro:
             "On commence par lire le zonage et la fondation pour savoir ce qui est permis chez vous.",
-          actions: [
-            {
-              label: "Estimation gratuite",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Rénovation clé en main",
-              href: "/services/renovation",
-              variant: "ghost",
-            },
-          ],
+          service: "agrandissement",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

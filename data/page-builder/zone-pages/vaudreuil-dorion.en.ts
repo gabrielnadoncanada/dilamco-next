@@ -212,23 +212,13 @@ export const zoneVaudreuilDorionPageEn: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "A project in Vaudreuil-Dorion?",
           intro:
             "Send us the address and the list of work you would like done.",
-          actions: [
-            {
-              label: "Request a quote",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "See our service areas",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          city: "Vaudreuil-Dorion",
+          submitLabel: "Request my quote",
         },
       },
     },

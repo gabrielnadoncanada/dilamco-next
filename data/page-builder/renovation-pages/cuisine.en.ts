@@ -1,10 +1,11 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
 
 export const renovationCuisinePageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Kitchen renovation in Montreal — turnkey",
+    title: "Kitchen renovation in the West Island and Montreal",
     description:
       "Full kitchen renovation: demolition, plumbing, electrical, ventilation, cabinets, countertops. RBQ-licensed general contractor.",
     path: "/services/renovation/cuisine",
@@ -277,27 +278,18 @@ export const renovationCuisinePageEn: PageTemplateData = {
         },
       },
     },
+    zoneLinksBlock("en", "Kitchen renovation in your city"),
     {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Get your kitchen priced",
           intro:
             "We come to your home, take the measurements and hand you a detailed quote, at no charge.",
-          actions: [
-            {
-              label: "Free quote",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Turnkey renovation",
-              href: "/services/renovation",
-              variant: "ghost",
-            },
-          ],
+          service: "cuisine",
+          submitLabel: "Request my quote",
         },
       },
     },

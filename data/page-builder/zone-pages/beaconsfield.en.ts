@@ -221,23 +221,13 @@ export const zoneBeaconsfieldPageEn: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "A project in Beaconsfield?",
           intro:
             "We survey the lot, the trees and the house before giving you a price.",
-          actions: [
-            {
-              label: "Request a quote",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "See service areas",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          city: "Beaconsfield",
+          submitLabel: "Request my quote",
         },
       },
     },

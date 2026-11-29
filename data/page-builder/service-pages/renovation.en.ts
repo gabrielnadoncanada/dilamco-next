@@ -4,7 +4,7 @@ import { SITE } from "@/seo/schema/site";
 export const renovationPageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Turnkey renovation — general contractor in Montreal",
+    title: "Turnkey renovation in the West Island and Montreal",
     description:
       "Turnkey renovation: permits, coordinated trades, schedule and written contract. RBQ-licensed general contractor since 2004.",
     path: "/services/renovation",

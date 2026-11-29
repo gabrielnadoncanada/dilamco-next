@@ -1,4 +1,5 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
 
 export const renovationPortesFenetresPageEn: PageTemplateData = {
@@ -236,27 +237,18 @@ export const renovationPortesFenetresPageEn: PageTemplateData = {
         },
       },
     },
+    zoneLinksBlock("en", "Windows and doors in your city"),
     {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Windows or a door to replace?",
           intro:
             "We come measure your openings, then you get a written price for each one.",
-          actions: [
-            {
-              label: "Request a quote",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "See service areas",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          service: "portes-et-fenetres",
+          submitLabel: "Request my quote",
         },
       },
     },

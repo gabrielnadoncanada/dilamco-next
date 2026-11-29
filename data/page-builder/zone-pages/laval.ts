@@ -243,23 +243,13 @@ export const zoneLavalPage: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Une rénovation à Laval ?",
           intro:
             "Dites-nous le secteur et les travaux souhaités. On fixe la visite.",
-          actions: [
-            {
-              label: "Demander une soumission",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Voir nos réalisations",
-              href: "/projets",
-              variant: "ghost",
-            },
-          ],
+          city: "Laval",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

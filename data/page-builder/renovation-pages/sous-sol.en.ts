@@ -1,10 +1,11 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
 
 export const renovationSousSolPageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Basement finishing in Montreal — turnkey",
+    title: "Basement finishing in the West Island and Montreal",
     description:
       "Basement finishing: moisture, drainage, insulation, vapour barrier, egress, permit and plumbing. RBQ-licensed general contractor.",
     path: "/services/renovation/sous-sol",
@@ -279,27 +280,18 @@ export const renovationSousSolPageEn: PageTemplateData = {
         },
       },
     },
+    zoneLinksBlock("en", "Basement finishing in your city"),
     {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Have your basement assessed",
           intro:
             "We start by checking the moisture and the ceiling height, then we price the work.",
-          actions: [
-            {
-              label: "Free quote",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Service areas",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          service: "sous-sol",
+          submitLabel: "Request my quote",
         },
       },
     },

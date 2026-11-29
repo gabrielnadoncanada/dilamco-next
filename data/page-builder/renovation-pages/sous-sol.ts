@@ -1,10 +1,11 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
 
 export const renovationSousSolPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Finition de sous-sol à Montréal — clé en main",
+    title: "Finition de sous-sol, Ouest-de-l'Île et Montréal",
     description:
       "Finition de sous-sol : humidité, drainage, isolation, pare-vapeur, issue de secours, permis et plomberie. Entrepreneur général licencié RBQ.",
     path: "/services/renovation/sous-sol",
@@ -279,27 +280,18 @@ export const renovationSousSolPage: PageTemplateData = {
         },
       },
     },
+    zoneLinksBlock("fr", "Finition de sous-sol dans votre ville"),
     {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Faites évaluer votre sous-sol",
           intro:
             "On commence par vérifier l'humidité et la hauteur du plafond, puis on chiffre les travaux.",
-          actions: [
-            {
-              label: "Soumission gratuite",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Zones desservies",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          service: "sous-sol",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

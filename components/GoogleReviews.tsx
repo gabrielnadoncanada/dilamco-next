@@ -5,6 +5,7 @@ import { Container } from "./elements/container";
 import { Heading } from "./elements/heading";
 import { Reveal } from "./animations/Reveal";
 import { SITE } from "@/seo/schema/site";
+import { Stars } from "./ReviewProof";
 
 const COPY = {
   fr: {
@@ -20,30 +21,6 @@ const COPY = {
     cta: "See the reviews on Google",
   },
 } as const;
-
-function Stars({ rating, className }: { rating: number; className?: string }) {
-  // Étoiles monochromes (couleur primaire) — jamais de doré.
-  return (
-    <span
-      className={`inline-flex items-center gap-0.5 text-primary ${className ?? ""}`}
-      aria-hidden="true"
-    >
-      {Array.from({ length: 5 }).map((_, i) => (
-        <svg
-          key={i}
-          width="16"
-          height="16"
-          viewBox="0 0 20 20"
-          fill={i < Math.round(rating) ? "currentColor" : "none"}
-          stroke="currentColor"
-          strokeWidth="1.5"
-        >
-          <path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.73.99-5.79-4.21-4.1 5.82-.85z" />
-        </svg>
-      ))}
-    </span>
-  );
-}
 
 export default async function GoogleReviews() {
   const locale = (await getLocale()) === "en" ? "en" : "fr";

@@ -216,23 +216,13 @@ export const zoneDorvalPageEn: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "A project in Dorval?",
           intro:
             "We visit, we define the work, then we hand back a written price.",
-          actions: [
-            {
-              label: "Request a quote",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "See service areas",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          city: "Dorval",
+          submitLabel: "Request my quote",
         },
       },
     },

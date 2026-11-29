@@ -1,10 +1,11 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
 
 export const renovationCuisinePage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Rénovation de cuisine à Montréal — clé en main",
+    title: "Rénovation de cuisine, Ouest-de-l'Île et Montréal",
     description:
       "Rénovation de cuisine complète : démolition, plomberie, électricité, ventilation, armoires, comptoirs. Entrepreneur général licencié RBQ.",
     path: "/services/renovation/cuisine",
@@ -277,27 +278,18 @@ export const renovationCuisinePage: PageTemplateData = {
         },
       },
     },
+    zoneLinksBlock("fr", "Rénovation de cuisine dans votre ville"),
     {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Faites chiffrer votre cuisine",
           intro:
             "On passe chez vous, on mesure et on vous remet une soumission détaillée, sans frais.",
-          actions: [
-            {
-              label: "Soumission gratuite",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Rénovation clé en main",
-              href: "/services/renovation",
-              variant: "ghost",
-            },
-          ],
+          service: "cuisine",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

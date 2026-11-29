@@ -260,23 +260,13 @@ export const zoneIleBizardSainteGenevievePage: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Un projet sur l'île Bizard ou à Sainte-Geneviève ?",
           intro:
             "On traverse le pont, on relève la maison et on vous remet un prix.",
-          actions: [
-            {
-              label: "Demander une soumission",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Voir nos réalisations",
-              href: "/projets",
-              variant: "ghost",
-            },
-          ],
+          city: "L'Île-Bizard–Sainte-Geneviève",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

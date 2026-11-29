@@ -1,4 +1,5 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
 
 // Licence RBQ 8306-0806-27 : sous-catégorie 7 « Isolation, étanchéité,
@@ -239,27 +240,18 @@ export const renovationToiturePage: PageTemplateData = {
         },
       },
     },
+    zoneLinksBlock("fr", "Réfection de toiture dans votre ville"),
     {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Une toiture à refaire ou une fuite à régler ?",
           intro:
             "On inspecte le toit et l'entretoit, puis vous recevez un prix écrit.",
-          actions: [
-            {
-              label: "Demander une soumission",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Voir les zones desservies",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          service: "toiture",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

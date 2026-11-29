@@ -239,23 +239,13 @@ export const zoneDollardDesOrmeauxPage: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Un chantier à Dollard-des-Ormeaux ?",
           intro:
             "Dix minutes nous séparent de votre rue. On passe voir, puis on chiffre.",
-          actions: [
-            {
-              label: "Demander une soumission",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Voir les zones desservies",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          city: "Dollard-des-Ormeaux",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

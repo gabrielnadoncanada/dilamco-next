@@ -250,23 +250,13 @@ export const zoneBeaconsfieldPage: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Un projet à Beaconsfield ?",
           intro:
             "On relève le terrain, les arbres et la maison avant de donner un prix.",
-          actions: [
-            {
-              label: "Demander une soumission",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Voir les zones desservies",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          city: "Beaconsfield",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

@@ -1,10 +1,11 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
 
 export const agrandissementMaisonPageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Home addition in Montreal — turnkey general contractor",
+    title: "Home addition in the West Island and Montreal",
     description:
       "Residential addition: zoning, permit, foundation, structure, envelope and service connections. RBQ-licensed general contractor.",
     path: "/services/renovation/agrandissement-de-maison",
@@ -220,6 +221,10 @@ export const agrandissementMaisonPageEn: PageTemplateData = {
               a: "Always. Adding floor area changes the footprint of the building, so a building permit is required, with the structural drawings, the sections and the elevations.",
             },
             {
+              q: "What does the permit cost and how long does it take?",
+              a: "It depends on the city: from $8 per $1,000 of work in Kirkland and Dorval up to $14.75 in Beaconsfield, plus the PIIA review. The review takes about 30 days, and at least 4 months in Beaconsfield when the addition is visible from the street.",
+            },
+            {
               q: "Do I need an engineer?",
               a: "In nearly every case. Footings, framing and any replacement beam call for a sealed load calculation.",
             },
@@ -235,27 +240,18 @@ export const agrandissementMaisonPageEn: PageTemplateData = {
         },
       },
     },
+    zoneLinksBlock("en", "Home additions in your city"),
     {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Have your addition project checked",
           intro:
             "We start by reading the zoning and the foundation to see what is allowed at your address.",
-          actions: [
-            {
-              label: "Free estimate",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Turnkey renovation",
-              href: "/services/renovation",
-              variant: "ghost",
-            },
-          ],
+          service: "agrandissement",
+          submitLabel: "Request my quote",
         },
       },
     },

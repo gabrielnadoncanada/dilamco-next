@@ -237,23 +237,13 @@ export const zoneSaintLaurentPage: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Un plex ou un condo à rénover à Saint-Laurent ?",
           intro:
             "Donnez-nous l'adresse, l'étage et le type de bâtiment. On vient voir.",
-          actions: [
-            {
-              label: "Demander une soumission",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Voir nos services",
-              href: "/services/renovation",
-              variant: "ghost",
-            },
-          ],
+          city: "Saint-Laurent",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

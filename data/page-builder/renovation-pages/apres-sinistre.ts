@@ -1,4 +1,5 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
 
 export const renovationApresSinistrePage: PageTemplateData = {
@@ -207,6 +208,54 @@ export const renovationApresSinistrePage: PageTemplateData = {
       },
     },
     {
+      id: "prix",
+      content: {
+        type: "grid",
+        variant: "price-tiles",
+        props: {
+          heading: "Combien coûte la reconstruction d'un sous-sol inondé",
+          tiles: [
+            {
+              title: "Sous-sol reconstruit",
+              price: "35 000 $ à 85 000 $",
+              hint: "pour 350 à 1 100 pi², selon les finis choisis",
+              featured: true,
+              includes: [
+                "Isolant, pare-vapeur et gypse neufs",
+                "Plancher neuf posé",
+                "Portes, moulures et peinture",
+              ],
+            },
+            {
+              title: "Fournaise électrique",
+              price: "12 000 $ à 21 000 $",
+              hint: "à ajouter si l'eau a atteint l'appareil",
+              includes: [
+                "Ancienne fournaise retirée",
+                "Appareil neuf branché et mis en marche",
+              ],
+            },
+            {
+              title: "Grand sous-sol complet",
+              price: "100 000 $ et plus",
+              hint: "avec salle de bain et escalier refait",
+              includes: [
+                "Salle de bain complète",
+                "Escalier refait",
+                "Toute la surface finie",
+              ],
+            },
+          ],
+          note: "Prix avant taxes, tirés de nos soumissions de 2026 dans l'Ouest-de-l'Île. Le prix exact est écrit après la visite.",
+          action: {
+            label: "Demander une évaluation",
+            href: "/contact",
+            variant: "primary",
+          },
+        },
+      },
+    },
+    {
       id: "faq",
       content: {
         type: "faq",
@@ -238,27 +287,18 @@ export const renovationApresSinistrePage: PageTemplateData = {
         },
       },
     },
+    zoneLinksBlock("fr", "Reconstruction après sinistre dans votre ville"),
     {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Faites évaluer les dommages chez vous",
           intro:
             "On constate les dommages, on monte le devis, puis on reconstruit sous un seul contrat.",
-          actions: [
-            {
-              label: "Demander une évaluation",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Voir les zones desservies",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          service: "apres-sinistre",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

@@ -1,4 +1,5 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
 
 export const renovationApresSinistrePageEn: PageTemplateData = {
@@ -207,6 +208,54 @@ export const renovationApresSinistrePageEn: PageTemplateData = {
       },
     },
     {
+      id: "prix",
+      content: {
+        type: "grid",
+        variant: "price-tiles",
+        props: {
+          heading: "What rebuilding a flooded basement costs",
+          tiles: [
+            {
+              title: "Basement rebuilt",
+              price: "$35,000 to $85,000",
+              hint: "for 350 to 1,100 sq. ft., depending on the finishes",
+              featured: true,
+              includes: [
+                "New insulation, vapour barrier and drywall",
+                "New flooring installed",
+                "Doors, trim and paint",
+              ],
+            },
+            {
+              title: "Electric furnace",
+              price: "$12,000 to $21,000",
+              hint: "added if the water reached the unit",
+              includes: [
+                "Old furnace removed",
+                "New unit connected and started",
+              ],
+            },
+            {
+              title: "Large full basement",
+              price: "$100,000 and up",
+              hint: "with a bathroom and rebuilt stairs",
+              includes: [
+                "Full bathroom",
+                "Stairs rebuilt",
+                "Whole area finished",
+              ],
+            },
+          ],
+          note: "Prices before taxes, taken from our 2026 quotes in the West Island. The exact price is written after the site visit.",
+          action: {
+            label: "Request an assessment",
+            href: "/contact",
+            variant: "primary",
+          },
+        },
+      },
+    },
+    {
       id: "faq",
       content: {
         type: "faq",
@@ -238,27 +287,18 @@ export const renovationApresSinistrePageEn: PageTemplateData = {
         },
       },
     },
+    zoneLinksBlock("en", "Disaster rebuilds in your city"),
     {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Have the damage assessed at your home",
           intro:
             "We document the damage, build the quote, then rebuild under a single contract.",
-          actions: [
-            {
-              label: "Request an assessment",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "See our service areas",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          service: "apres-sinistre",
+          submitLabel: "Request my quote",
         },
       },
     },

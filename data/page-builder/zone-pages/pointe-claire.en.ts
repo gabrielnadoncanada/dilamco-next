@@ -218,23 +218,13 @@ export const zonePointeClairePageEn: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "A project in Pointe-Claire?",
           intro:
             "We confirm which rules apply at your address, then we price the work.",
-          actions: [
-            {
-              label: "Request a quote",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "See service areas",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          city: "Pointe-Claire",
+          submitLabel: "Request my quote",
         },
       },
     },

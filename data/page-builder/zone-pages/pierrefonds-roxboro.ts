@@ -241,6 +241,10 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
               a: "Le drain, le clapet antiretour, la pompe et l'état de la dalle, avant toute isolation. Après les crues de 2017 et de 2019, nous posons des matériaux qui supportent une remontée d'eau.",
             },
             {
+              q: "Combien coûte refaire un sous-sol inondé à Pierrefonds ?",
+              a: "Après la crue de juin 2026, nos soumissions allaient de 35 000 $ à 85 000 $ avant taxes pour 350 à 1 100 pi². Une fournaise à remplacer ou une salle de bain ajoutée peut porter le total au-delà de 100 000 $.",
+            },
+            {
               q: "Combien de temps dure un chantier de sous-sol dans l'arrondissement ?",
               a: "Quelques semaines pour une pièce simple, plus longtemps s'il faut corriger le drainage avant de refermer les murs. La date de début et la date de fin sont écrites au contrat.",
             },
@@ -260,23 +264,13 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Un projet à Pierrefonds-Roxboro ?",
           intro:
             "Notre bureau est à dix minutes de chez vous et la visite ne coûte rien.",
-          actions: [
-            {
-              label: "Demander une soumission",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Voir les zones desservies",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          city: "Pierrefonds-Roxboro",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

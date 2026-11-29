@@ -1,10 +1,11 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
 
 export const renovationSalleDeBainPageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Bathroom renovation in Montreal — turnkey",
+    title: "Bathroom renovation in the West Island and Montreal",
     description:
       "Full bathroom renovation: waterproofing, membrane, ventilation, plumbing, tiling and vanity. RBQ-licensed general contractor.",
     path: "/services/renovation/salle-de-bain",
@@ -277,27 +278,18 @@ export const renovationSalleDeBainPageEn: PageTemplateData = {
         },
       },
     },
+    zoneLinksBlock("en", "Bathroom renovation in your city"),
     {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Get your bathroom priced",
           intro:
             "We measure the room, check the ventilation and hand you a detailed quote.",
-          actions: [
-            {
-              label: "Free quote",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Turnkey renovation",
-              href: "/services/renovation",
-              variant: "ghost",
-            },
-          ],
+          service: "salle-de-bain",
+          submitLabel: "Request my quote",
         },
       },
     },

@@ -1,0 +1,13 @@
+{
+  "$schemaVersion": 1,
+  "type": "cta",
+  "variant": "band-quick-form",
+  "title": "CTA Band Quick Form",
+  "description": "Ink call-to-action band that closes a service or city page with a five-field quote request (name, phone, optional email, type of work, optional message).",
+  "propsModel": ["heading", "intro", "service", "city", "submitLabel"],
+  "kitchenSink": {
+    "group": "marketing",
+    "order": 215,
+    "viewport": "desktop"
+  }
+}

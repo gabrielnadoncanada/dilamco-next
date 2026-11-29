@@ -1,10 +1,11 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
 
 export const renovationPlancherPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Rénovation de plancher à Montréal — entrepreneur général",
+    title: "Rénovation de plancher, Ouest-de-l'Île et Montréal",
     description:
       "Rénovation de plancher : sous-plancher, planéité, niveaux, transitions et pose. Entrepreneur général licencié RBQ, contrat écrit.",
     path: "/services/renovation/plancher",
@@ -235,27 +236,18 @@ export const renovationPlancherPage: PageTemplateData = {
         },
       },
     },
+    zoneLinksBlock("fr", "Rénovation de plancher dans votre ville"),
     {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Un plancher à refaire ? Parlons-en.",
           intro:
             "On mesure les niveaux, on ouvre un coin du sous-plancher, puis on chiffre les travaux.",
-          actions: [
-            {
-              label: "Estimation gratuite",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Voir les zones desservies",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          service: "plancher",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

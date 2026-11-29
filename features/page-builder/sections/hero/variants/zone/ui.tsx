@@ -3,6 +3,7 @@ import { MapPin } from "lucide-react";
 
 import { AppLink as Link } from "@/components/AppLink";
 import { Heading } from "@/components/elements/heading";
+import { ReviewProof } from "@/components/ReviewProof";
 import { Button, ButtonArrow } from "@/components/ui/button";
 import type { HeroZoneProps } from "./schema";
 
@@ -74,6 +75,7 @@ export function HeroZone(props: HeroZoneProps) {
                 </Button>
               ) : null}
             </div>
+            <ReviewProof tone="inverse" className="mt-5" />
           </div>
 
           <div className="hidden lg:col-span-5 lg:block xl:col-start-8">

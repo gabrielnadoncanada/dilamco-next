@@ -214,23 +214,13 @@ export const zoneDollardDesOrmeauxPageEn: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "A job site in Dollard-des-Ormeaux?",
           intro:
             "Ten minutes separate us from your street. We come and look, then we price it.",
-          actions: [
-            {
-              label: "Request a quote",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "See service areas",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          city: "Dollard-des-Ormeaux",
+          submitLabel: "Request my quote",
         },
       },
     },

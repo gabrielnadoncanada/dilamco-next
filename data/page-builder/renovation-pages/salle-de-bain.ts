@@ -1,10 +1,11 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
 
 export const renovationSalleDeBainPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Rénovation de salle de bain à Montréal — clé en main",
+    title: "Rénovation de salle de bain, Ouest-de-l'Île et Montréal",
     description:
       "Rénovation de salle de bain complète : étanchéité, membrane, ventilation, plomberie, tuilage et vanité. Entrepreneur général licencié RBQ.",
     path: "/services/renovation/salle-de-bain",
@@ -277,27 +278,18 @@ export const renovationSalleDeBainPage: PageTemplateData = {
         },
       },
     },
+    zoneLinksBlock("fr", "Rénovation de salle de bain dans votre ville"),
     {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Faites chiffrer votre salle de bain",
           intro:
             "On mesure la pièce, on vérifie la ventilation et on vous remet une soumission détaillée.",
-          actions: [
-            {
-              label: "Soumission gratuite",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Rénovation clé en main",
-              href: "/services/renovation",
-              variant: "ghost",
-            },
-          ],
+          service: "salle-de-bain",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

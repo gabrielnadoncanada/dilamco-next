@@ -105,9 +105,9 @@ export const Footer = async ({
             <div className="grid grid-cols-2 gap-8 sm:grid-cols-4 lg:col-span-7">
               {menuItems.map((section, sectionIdx) => (
                 <div key={sectionIdx}>
-                  <h3 className="mb-4 text-label text-ink-muted">
+                  <p className="mb-4 text-label text-ink-muted">
                     {section.title}
-                  </h3>
+                  </p>
                   <ul className="space-y-2.5 text-sm">
                     {section.links.map((link, linkIdx) => (
                       <li key={linkIdx}>

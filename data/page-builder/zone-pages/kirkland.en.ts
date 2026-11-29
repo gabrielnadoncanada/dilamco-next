@@ -226,23 +226,13 @@ export const zoneKirklandPageEn: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "A project in Kirkland? Let's talk.",
           intro:
             "We check what the town allows at your address first, then we talk price.",
-          actions: [
-            {
-              label: "Request a quote",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "See service areas",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          city: "Kirkland",
+          submitLabel: "Request my quote",
         },
       },
     },

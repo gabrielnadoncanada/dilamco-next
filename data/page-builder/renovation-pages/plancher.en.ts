@@ -1,10 +1,11 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
 
 export const renovationPlancherPageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Flooring renovation in Montreal — general contractor",
+    title: "Flooring renovation in the West Island and Montreal",
     description:
       "Flooring renovation: subfloor, flatness, levels, transitions and installation. RBQ-licensed general contractor, written contract.",
     path: "/services/renovation/plancher",
@@ -235,27 +236,18 @@ export const renovationPlancherPageEn: PageTemplateData = {
         },
       },
     },
+    zoneLinksBlock("en", "Flooring renovation in your city"),
     {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "A floor to redo? Let's talk.",
           intro:
             "We measure the levels, open a corner of the subfloor, then price the work.",
-          actions: [
-            {
-              label: "Free estimate",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "See our service areas",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          service: "plancher",
+          submitLabel: "Request my quote",
         },
       },
     },

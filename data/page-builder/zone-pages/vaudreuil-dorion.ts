@@ -241,23 +241,13 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Un projet à Vaudreuil-Dorion ?",
           intro:
             "Envoyez-nous l'adresse et la liste des travaux que vous voulez faire.",
-          actions: [
-            {
-              label: "Demander une soumission",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Voir les zones desservies",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          city: "Vaudreuil-Dorion",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

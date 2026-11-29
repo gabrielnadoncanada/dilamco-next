@@ -218,23 +218,13 @@ export const zoneLavalPageEn: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "A renovation in Laval?",
           intro:
             "Tell us the sector and the work you want done. We book the visit.",
-          actions: [
-            {
-              label: "Request a quote",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "See our projects",
-              href: "/projets",
-              variant: "ghost",
-            },
-          ],
+          city: "Laval",
+          submitLabel: "Request my quote",
         },
       },
     },

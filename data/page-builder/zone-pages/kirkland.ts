@@ -251,23 +251,13 @@ export const zoneKirklandPage: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Un projet à Kirkland ? Parlons-en.",
           intro:
             "On vérifie d'abord ce que la Ville permet chez vous, puis on parle de prix.",
-          actions: [
-            {
-              label: "Demander une soumission",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Voir les zones desservies",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          city: "Kirkland",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

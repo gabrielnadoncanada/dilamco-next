@@ -315,3 +315,116 @@ export async function submitContactLead(
     message: "Votre demande a ete envoyee. Nous vous recontacterons sous peu.",
   };
 }
+
+// Formulaire court (bas des pages de service et de ville) : nom, téléphone,
+// type de travaux ; le reste est facultatif. Le formulaire complet reste sur
+// /contact. Messages dans la langue de la page (champ caché `locale`).
+const quickFormSchema = z.object({
+  nom: z.string().trim().min(2).max(120),
+  telephone: z.string().trim().min(7).max(40),
+  courriel: z.email().max(160).optional().or(z.literal("")),
+  espace: contactFormSchema.shape.espace,
+  ville: z.string().trim().max(120).optional().or(z.literal("")),
+  message: z.string().trim().max(2000).optional().or(z.literal("")),
+});
+
+const QUICK_COPY = {
+  fr: {
+    nom: "Entrez votre nom.",
+    telephone: "Entrez un numéro de téléphone valide.",
+    courriel: "Entrez un courriel valide ou laissez le champ vide.",
+    espace: "Choisissez le type de travaux.",
+    error: "Corrigez les champs indiqués.",
+    failed: "L'envoi a échoué. Appelez-nous ou réessayez dans un instant.",
+    success: "Merci, c'est reçu. On vous rappelle d'ici 24 à 48 heures ouvrables.",
+  },
+  en: {
+    nom: "Enter your name.",
+    telephone: "Enter a valid phone number.",
+    courriel: "Enter a valid email or leave it blank.",
+    espace: "Choose the type of work.",
+    error: "Fix the fields shown.",
+    failed: "Sending failed. Call us or try again in a moment.",
+    success: "Thanks, we got it. We'll call you back within 24 to 48 business hours.",
+  },
+} as const;
+
+export async function submitQuickLead(
+  _previousState: ContactFormState,
+  formData: FormData,
+): Promise<ContactFormState> {
+  const t = QUICK_COPY[getStringValue(formData, "locale") === "en" ? "en" : "fr"];
+  // Pot de miel : un robot remplit le champ caché, on fait semblant d'accepter.
+  if (getStringValue(formData, "site_web")) {
+    return { status: "success", message: t.success };
+  }
+
+  const parsed = quickFormSchema.safeParse({
+    nom: getStringValue(formData, "nom"),
+    telephone: getStringValue(formData, "telephone"),
+    courriel: getStringValue(formData, "courriel"),
+    espace: getStringValue(formData, "espace"),
+    ville: getStringValue(formData, "ville"),
+    message: getStringValue(formData, "message"),
+  });
+
+  if (!parsed.success) {
+    const keys = Object.keys(parsed.error.flatten().fieldErrors) as Array<
+      keyof typeof t
+    >;
+    return {
+      status: "error",
+      message: t.error,
+      fieldErrors: Object.fromEntries(keys.map((key) => [key, t[key]])),
+    };
+  }
+
+  const fromEmail = process.env.RESEND_FROM_EMAIL;
+  if (!process.env.RESEND_API_KEY || !fromEmail) {
+    return { status: "error", message: t.failed };
+  }
+
+  const data = parsed.data;
+  const page = getStringValue(formData, "page");
+  const lines: Array<[string, string]> = [
+    ["Nom", data.nom],
+    ["Telephone", data.telephone],
+    ["Courriel", data.courriel || "non fourni"],
+    ["Type de travaux", labelMap.espace[data.espace]],
+    ["Ville / secteur", data.ville || "non precisee"],
+    ["Page", page || "inconnue"],
+  ];
+  const attribution = leadAttributionLines(getStringValue(formData, "attribution"));
+
+  const resend = new Resend(process.env.RESEND_API_KEY);
+  const { error } = await resend.emails.send({
+    from: fromEmail,
+    to: [process.env.RESEND_CONTACT_TO_EMAIL ?? "ventes@dilamco.com"],
+    cc: ["gabriel@dilamco.com", "sean@dilamco.com"],
+    ...(data.courriel ? { replyTo: data.courriel } : {}),
+    subject: `Demande rapide - ${data.nom} - ${labelMap.espace[data.espace]}`,
+    text: [
+      "Demande rapide (formulaire court du site)",
+      "",
+      ...lines.map(([k, v]) => `${k}: ${v}`),
+      "",
+      "Message:",
+      data.message || "(aucun)",
+      "",
+      ...attribution,
+    ].join("\n"),
+    html: `
+      <div style="font-family: Arial, sans-serif; line-height: 1.5; color: #111827;">
+        <h2 style="margin-bottom: 16px;">Demande rapide (formulaire court du site)</h2>
+        ${lines.map(([k, v]) => `<p><strong>${k}:</strong> ${escapeHtml(v)}</p>`).join("")}
+        <p><strong>Message:</strong></p>
+        <p style="white-space: pre-wrap;">${escapeHtml(data.message || "(aucun)")}</p>
+        <hr style="margin: 24px 0; border: 0; border-top: 1px solid #e5e7eb;" />
+        ${attribution.map((line) => `<p style="color: #4b5563;">${escapeHtml(line)}</p>`).join("")}
+      </div>
+    `,
+  });
+
+  if (error) return { status: "error", message: t.failed };
+  return { status: "success", message: t.success };
+}

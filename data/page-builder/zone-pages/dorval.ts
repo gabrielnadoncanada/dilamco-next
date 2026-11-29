@@ -242,23 +242,13 @@ export const zoneDorvalPage: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Un projet à Dorval ?",
           intro:
             "On visite, on définit les travaux, puis on remet un prix écrit.",
-          actions: [
-            {
-              label: "Demander une soumission",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Voir les zones desservies",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          city: "Dorval",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

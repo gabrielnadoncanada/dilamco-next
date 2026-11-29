@@ -268,23 +268,13 @@ export const zoneRiveSudPage: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Un projet d'envergure sur la Rive-Sud ?",
           intro:
             "Donnez-nous l'adresse, l'ampleur des travaux et l'échéance. On répond franchement.",
-          actions: [
-            {
-              label: "Demander une soumission",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Voir les zones desservies",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          city: "Rive-Sud",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

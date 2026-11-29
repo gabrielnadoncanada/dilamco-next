@@ -1,4 +1,5 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
 
 // RBQ licence 8306-0806-27: subclass 7 "Insulation, waterproofing, roofing
@@ -239,27 +240,18 @@ export const renovationToiturePageEn: PageTemplateData = {
         },
       },
     },
+    zoneLinksBlock("en", "Roof replacement in your city"),
     {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "A roof to replace or a leak to fix?",
           intro:
             "We inspect the roof and the attic, then you get a written price.",
-          actions: [
-            {
-              label: "Request a quote",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "See service areas",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          service: "toiture",
+          submitLabel: "Request my quote",
         },
       },
     },

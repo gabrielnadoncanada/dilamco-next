@@ -1,4 +1,5 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
 
 export const renovationPortesFenetresPage: PageTemplateData = {
@@ -236,27 +237,18 @@ export const renovationPortesFenetresPage: PageTemplateData = {
         },
       },
     },
+    zoneLinksBlock("fr", "Portes et fenêtres dans votre ville"),
     {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Des fenêtres ou une porte à remplacer ?",
           intro:
             "On passe mesurer vos ouvertures, puis vous recevez un prix écrit pour chacune.",
-          actions: [
-            {
-              label: "Demander une soumission",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Voir les zones desservies",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          service: "portes-et-fenetres",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

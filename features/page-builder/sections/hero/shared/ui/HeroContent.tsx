@@ -1,6 +1,7 @@
 import { AppLink as Link } from "@/components/AppLink";
 
 import { Heading } from "@/components/elements/heading";
+import { ReviewProof } from "@/components/ReviewProof";
 import { Badge } from "@/components/ui/badge";
 import { Button, ButtonArrow } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -135,6 +136,11 @@ export function HeroContent({
             </Button>
           ) : null}
         </div>
+      ) : null}
+
+      {/* Note Google sous les actions : la preuve est là où l'on décide. */}
+      {actions?.length ? (
+        <ReviewProof tone={tone} className="mt-5" />
       ) : null}
     </div>
   );

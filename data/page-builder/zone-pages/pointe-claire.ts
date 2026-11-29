@@ -244,23 +244,13 @@ export const zonePointeClairePage: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "Un projet à Pointe-Claire ?",
           intro:
             "On vérifie quelles règles s'appliquent à votre adresse, puis on chiffre.",
-          actions: [
-            {
-              label: "Demander une soumission",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "Voir les zones desservies",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          city: "Pointe-Claire",
+          submitLabel: "Demander ma soumission",
         },
       },
     },

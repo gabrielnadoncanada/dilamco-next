@@ -218,23 +218,13 @@ export const zoneRiveSudPageEn: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "A substantial project on the South Shore?",
           intro:
             "Give us the address, the size of the work and the timeline. We answer you straight.",
-          actions: [
-            {
-              label: "Request a quote",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "See our service areas",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          city: "Rive-Sud",
+          submitLabel: "Request my quote",
         },
       },
     },

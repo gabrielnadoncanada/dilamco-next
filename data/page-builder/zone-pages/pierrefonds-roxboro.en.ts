@@ -216,6 +216,10 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
               a: "The drain, the backflow valve, the pump and the slab, before any insulation goes back. After the 2017 and 2019 floods we use materials that can take water coming up.",
             },
             {
+              q: "What does rebuilding a flooded basement cost in Pierrefonds?",
+              a: "After the June 2026 flood, our quotes ran from $35,000 to $85,000 before taxes for 350 to 1,100 sq. ft. A furnace to replace or an added bathroom can push the total past $100,000.",
+            },
+            {
               q: "How long does a basement job take in the borough?",
               a: "A few weeks for a simple room, longer if the drainage has to be corrected before the walls close. The start date and the end date are written into the contract.",
             },
@@ -235,23 +239,13 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
       id: "cta",
       content: {
         type: "cta",
-        variant: "band-split-actions",
+        variant: "band-quick-form",
         props: {
           heading: "A project in Pierrefonds-Roxboro?",
           intro:
             "Our office is ten minutes from your door and the visit costs nothing.",
-          actions: [
-            {
-              label: "Request a quote",
-              href: "/contact",
-              variant: "primary",
-            },
-            {
-              label: "See service areas",
-              href: "/zones",
-              variant: "ghost",
-            },
-          ],
+          city: "Pierrefonds-Roxboro",
+          submitLabel: "Request my quote",
         },
       },
     },
