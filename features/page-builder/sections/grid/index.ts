@@ -7,6 +7,7 @@ import { gridLinkCardsSlider } from "./variants/link-cards-slider";
 import { gridBento } from "./variants/bento";
 import { gridPriceTiles } from "./variants/price-tiles";
 import { gridImageCardsMeta } from "./variants/image-cards-meta";
+import { gridGoogleReviews } from "./variants/google-reviews";
 
 export const gridDefs = [
   gridImageCardsBadgesCta,
@@ -18,4 +19,5 @@ export const gridDefs = [
   gridBento,
   gridPriceTiles,
   gridImageCardsMeta,
+  gridGoogleReviews,
 ] as const;

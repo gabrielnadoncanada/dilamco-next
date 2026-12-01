@@ -1,6 +1,76 @@
 // Google Ads (Search) landing page, EN version of construction.ts. Same
 // structure, same facts, same sources (see the FR file header).
 import type { PageTemplateData } from "@/features/page-builder";
+import type { LandingServiceVariants } from "./types";
+
+export const serviceVariantsEn: LandingServiceVariants = {
+  "salle-de-bain": {
+    heading: "Bathroom renovation in the West Island",
+    description:
+      "Plumbing, ventilation, waterproofing, tile and vanity. A licensed general contractor handles it all, permit included.",
+    pricePoint: "Full bathroom: $15,000 to $35,000",
+    image: {
+      src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
+      alt: "Curbless shower with a glass panel",
+    },
+  },
+  cuisine: {
+    heading: "Kitchen renovation in the West Island",
+    description:
+      "Demolition, plumbing, wiring, cabinets and countertops, coordinated by one licensed general contractor.",
+    pricePoint: "Full kitchen: $25,000 to $50,000",
+    image: {
+      src: "/images/realisations/cuisine-blanche-ilot-quartz-01.webp",
+      alt: "White kitchen with a quartz island",
+    },
+  },
+  "sous-sol": {
+    heading: "Basements, French drains and finishing in the West Island",
+    description:
+      "French drains, backwater valves, insulation and finishing. We deal with the water before closing the walls.",
+    pricePoint: "Full basement: $40,000 to $80,000",
+  },
+  "apres-sinistre": {
+    heading: "Rebuilding after water damage or a fire",
+    description:
+      "We document the damage for your insurer, apply for the permit and restore the house.",
+    pricePoint: "Rebuilt basement: $35,000 to $85,000",
+  },
+  toiture: {
+    heading: "Roof replacement in the West Island",
+    description:
+      "Shingles or flat roof, decking, ventilation and attic insulation, by a contractor licensed for roofing.",
+  },
+  "portes-et-fenetres": {
+    heading: "Window and door replacement in the West Island",
+    description:
+      "Windows, patio door, entry door and basement window, measured, sealed and finished inside and out.",
+  },
+  agrandissement: {
+    heading: "Home additions in the West Island",
+    description:
+      "Zoning, plans, city permit, foundation and structure, coordinated by a licensed general contractor.",
+  },
+  plancher: {
+    heading: "Hardwood and ceramic floor installation",
+    description:
+      "We check the subfloor, correct the levels, then install and finish the transitions between rooms.",
+    image: {
+      src: "/images/realisations/plancher-bois-franc-neuf-01.webp",
+      alt: "New hardwood floor",
+    },
+  },
+  "renovation-complete": {
+    heading: "Renovating several rooms with one contractor",
+    description:
+      "One contract, one schedule and one person in charge for the kitchen, bathrooms and basement.",
+  },
+  commercial: {
+    heading: "Office and small store renovations",
+    description:
+      "Floors, ceilings, paint and washrooms, with an RBQ general contractor licence for every type of building.",
+  },
+};
 
 export const pageEn: PageTemplateData = {
   template: "landing",
@@ -34,10 +104,20 @@ export const pageEn: PageTemplateData = {
           form: {
             heading: "Request your free quote",
             intro:
-              "Your name, phone and type of work are enough. We call you back to book the visit.",
+              "Three fields, thirty seconds. We call you back to book the visit.",
             submitLabel: "Request my quote",
-            serviceQueryParam: "travaux",
+            note: "No commitment. Your number is only used to call you back about this project.",
           },
+        },
+      },
+    },
+    {
+      id: "avis",
+      content: {
+        type: "grid",
+        variant: "google-reviews",
+        props: {
+          heading: "What our clients say about us",
         },
       },
     },

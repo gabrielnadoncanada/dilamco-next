@@ -8,7 +8,81 @@
 // 2004 (registre), cautionnement de 40 000 $ (à propos), note Google (SITE.reviews),
 // fourchette d'une salle de bain complète 15 000 $ à 35 000 $ (page salle de bain),
 // rappel sous 24 à 48 heures ouvrables (contact).
+//
+// Variantes du hero par type de travaux : fourchettes reprises des pages
+// services (salle de bain, cuisine, sous-sol, après sinistre) ; aucune
+// fourchette inventée pour les autres. Photos réelles seulement.
 import type { PageTemplateData } from "@/features/page-builder";
+import type { LandingServiceVariants } from "./types";
+
+export const serviceVariants: LandingServiceVariants = {
+  "salle-de-bain": {
+    heading: "Rénovation de salle de bain dans l'Ouest-de-l'Île",
+    description:
+      "Plomberie, ventilation, étanchéité, céramique et vanité. Un entrepreneur général licencié s'occupe de tout, permis compris.",
+    pricePoint: "Salle de bain complète : 15 000 $ à 35 000 $",
+    image: {
+      src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
+      alt: "Douche de plain-pied avec paroi de verre",
+    },
+  },
+  cuisine: {
+    heading: "Rénovation de cuisine dans l'Ouest-de-l'Île",
+    description:
+      "Démolition, plomberie, électricité, armoires et comptoirs, coordonnés par un seul entrepreneur général licencié.",
+    pricePoint: "Cuisine complète : 25 000 $ à 50 000 $",
+    image: {
+      src: "/images/realisations/cuisine-blanche-ilot-quartz-01.webp",
+      alt: "Cuisine blanche avec îlot de quartz",
+    },
+  },
+  "sous-sol": {
+    heading: "Sous-sol, drain français et finition dans l'Ouest-de-l'Île",
+    description:
+      "Drain français, clapets antiretour, isolation et finition. On règle l'eau avant de fermer les murs.",
+    pricePoint: "Sous-sol complet : 40 000 $ à 80 000 $",
+  },
+  "apres-sinistre": {
+    heading: "Reconstruction après un dégât d'eau ou un incendie",
+    description:
+      "On documente les dommages pour votre assureur, on demande le permis et on remet la maison en état.",
+    pricePoint: "Sous-sol reconstruit : 35 000 $ à 85 000 $",
+  },
+  toiture: {
+    heading: "Réfection de toiture dans l'Ouest-de-l'Île",
+    description:
+      "Bardeaux ou toit plat, pontage, ventilation et isolation de l'entretoit, par un entrepreneur licencié pour les couvertures.",
+  },
+  "portes-et-fenetres": {
+    heading: "Remplacement de portes et fenêtres dans l'Ouest-de-l'Île",
+    description:
+      "Fenêtres, porte patio, porte d'entrée et fenêtre de sous-sol, mesurées, posées étanches et finies dedans comme dehors.",
+  },
+  agrandissement: {
+    heading: "Agrandissement de maison dans l'Ouest-de-l'Île",
+    description:
+      "Zonage, plans, permis de la Ville, fondation et structure, coordonnés par un entrepreneur général licencié.",
+  },
+  plancher: {
+    heading: "Pose de plancher de bois franc ou de céramique",
+    description:
+      "On vérifie le sous-plancher, on corrige les niveaux, puis on pose et on finit les transitions entre les pièces.",
+    image: {
+      src: "/images/realisations/plancher-bois-franc-neuf-01.webp",
+      alt: "Plancher de bois franc neuf",
+    },
+  },
+  "renovation-complete": {
+    heading: "Rénovation de plusieurs pièces avec un seul entrepreneur",
+    description:
+      "Un seul contrat, un seul échéancier et un seul responsable pour la cuisine, les salles de bain et le sous-sol.",
+  },
+  commercial: {
+    heading: "Rénovation de bureaux et de petits commerces",
+    description:
+      "Planchers, plafonds, peinture et salles de bain, avec une licence RBQ d'entrepreneur général pour tout type de bâtiment.",
+  },
+};
 
 export const page: PageTemplateData = {
   template: "landing",
@@ -42,10 +116,20 @@ export const page: PageTemplateData = {
           form: {
             heading: "Demandez votre soumission gratuite",
             intro:
-              "Nom, téléphone et type de travaux suffisent. On vous rappelle pour fixer la visite.",
+              "Trois champs, trente secondes. On vous rappelle pour fixer la visite.",
             submitLabel: "Demander ma soumission",
-            serviceQueryParam: "travaux",
+            note: "Sans engagement. Votre numéro sert seulement à vous rappeler pour ce projet.",
           },
+        },
+      },
+    },
+    {
+      id: "avis",
+      content: {
+        type: "grid",
+        variant: "google-reviews",
+        props: {
+          heading: "Ce que nos clients en disent",
         },
       },
     },

@@ -17,9 +17,10 @@ export const HeroLeadFormSchema = z.object({
     /** Ce qui se passe après l'envoi (délai de rappel, visite). */
     intro: z.string().min(1).optional(),
     submitLabel: z.string().min(1),
+    /** Type de travaux présélectionné (posé par `?travaux=`, voir data/page-builder/landing-pages). */
     service: z.enum(QUICK_FORM_SERVICES).optional(),
-    /** Paramètre d'URL qui présélectionne le type de travaux (groupe d'annonces). */
-    serviceQueryParam: z.string().min(1).optional(),
+    /** Phrase de réassurance sous le bouton (engagement, usage des coordonnées). */
+    note: z.string().min(1).optional(),
   }),
 });
 

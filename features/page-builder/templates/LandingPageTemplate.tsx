@@ -37,13 +37,18 @@ export async function LandingPageTemplate(props: {
             height={25}
             className="block h-5 w-auto md:h-[22px]"
           />
-          <a
-            href={`tel:${SITE.telephone}`}
-            className="inline-flex h-10 items-center gap-2 rounded-full bg-primary px-4 text-sm font-semibold text-primary-foreground transition-ui focus-ring hover:bg-primary-deep"
-          >
-            <Phone aria-hidden className="size-4" strokeWidth={2.25} />
-            {phoneDisplay}
-          </a>
+          <div className="flex items-center gap-4">
+            <p className="hidden text-sm text-muted-foreground sm:block">
+              {isEn ? "Mon. to Fri., 8 a.m. to 5 p.m." : "Lun. au ven., 8 h à 17 h"}
+            </p>
+            <a
+              href={`tel:${SITE.telephone}`}
+              className="inline-flex h-10 items-center gap-2 rounded-full bg-primary px-4 text-sm font-semibold text-primary-foreground transition-ui focus-ring hover:bg-primary-deep"
+            >
+              <Phone aria-hidden className="size-4" strokeWidth={2.25} />
+              {phoneDisplay}
+            </a>
+          </div>
         </div>
       </header>
 

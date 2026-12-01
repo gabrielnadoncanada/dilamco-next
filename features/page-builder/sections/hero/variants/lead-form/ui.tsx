@@ -88,9 +88,10 @@ export function HeroLeadForm(props: HeroLeadFormProps) {
             idPrefix="landing"
             layout="stacked"
             showFullFormLink={false}
+            optionalFields={false}
             submitLabel={props.form.submitLabel}
             service={props.form.service}
-            serviceQueryParam={props.form.serviceQueryParam}
+            note={props.form.note}
           />
         </div>
       </div>

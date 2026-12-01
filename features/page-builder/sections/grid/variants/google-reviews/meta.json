@@ -1,0 +1,13 @@
+{
+  "$schemaVersion": 1,
+  "type": "grid",
+  "variant": "google-reviews",
+  "title": "Grid Google Reviews",
+  "description": "Social proof band: Google rating, review count and the written reviews copied from the Google Business Profile (SITE.reviews), with a link to verify them on Google. Only the heading is page data.",
+  "propsModel": ["heading"],
+  "kitchenSink": {
+    "group": "marketing",
+    "order": 190,
+    "viewport": "desktop"
+  }
+}

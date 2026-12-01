@@ -44,7 +44,11 @@ import {
   getBlogPost,
   getBlogPostPageBySlug,
 } from "@/data/page-builder/blog-posts";
-import { LANDING_PAGE_KEYS, getLandingPage } from "@/data/page-builder/landing-pages";
+import {
+  LANDING_PAGE_KEYS,
+  getLandingPage,
+  getLandingVariantServices,
+} from "@/data/page-builder/landing-pages";
 import { BLOG_SLUG_EN, ZONE_EN } from "@/seo/i18n-path";
 
 // Garde-fou build-time : chaque page page-builder (FR + EN) doit passer les
@@ -93,6 +97,15 @@ const ENTRIES: Entry[] = [
   ...collect("blogue", PUBLIC_BLOG_POST_SLUGS, getBlogPostPageBySlug),
   ...collect("landing", LANDING_PAGE_KEYS, (k, l) =>
     getLandingPage(k as (typeof LANDING_PAGE_KEYS)[number], l),
+  ),
+  // Chaque variante `?travaux=` du hero doit aussi passer le schéma.
+  ...LANDING_PAGE_KEYS.flatMap((key) =>
+    (["fr", "en"] as const).flatMap((locale) =>
+      getLandingVariantServices(key, locale).map((service) => ({
+        label: `landing/${key}?travaux=${service} [${locale}]`,
+        page: getLandingPage(key, locale, service),
+      })),
+    ),
   ),
 ];
 

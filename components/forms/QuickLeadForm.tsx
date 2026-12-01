@@ -1,10 +1,10 @@
 "use client";
 
-import { useActionState, useEffect, useRef } from "react";
+import { useActionState } from "react";
 import { useFormStatus } from "react-dom";
 import { useLocale } from "next-intl";
 import { usePathname } from "next/navigation";
-import { CircleCheck } from "lucide-react";
+import { CircleCheck, Phone } from "lucide-react";
 
 import { submitQuickLead, type ContactFormState } from "@/lib/contact-actions";
 import { useLeadSubmitTracking } from "@/lib/use-lead-submit-tracking";
@@ -15,7 +15,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
-
+import { SITE } from "@/seo/schema/site";
 import { QUICK_FORM_SERVICES, type QuickFormService } from "@/lib/quick-form-services";
 
 const COPY = {
@@ -28,6 +28,7 @@ const COPY = {
     message: "Votre projet en une phrase (facultatif)",
     sending: "Envoi en cours…",
     fullForm: "Formulaire complet avec photos",
+    urgent: "Pressé ? Appelez-nous au",
     services: {
       cuisine: "Cuisine",
       "salle-de-bain": "Salle de bain",
@@ -51,6 +52,7 @@ const COPY = {
     message: "Your project in one sentence (optional)",
     sending: "Sending…",
     fullForm: "Full form with photos",
+    urgent: "In a hurry? Call us at",
     services: {
       cuisine: "Kitchen",
       "salle-de-bain": "Bathroom",
@@ -68,10 +70,6 @@ const COPY = {
 } as const;
 
 const initialState: ContactFormState = { status: "idle" };
-
-function isQuickFormService(value: string | null): value is QuickFormService {
-  return value !== null && (QUICK_FORM_SERVICES as readonly string[]).includes(value);
-}
 
 function SubmitButton({
   label,
@@ -99,9 +97,6 @@ function SubmitButton({
  * Formulaire court (nom, téléphone, type de travaux ; courriel et message
  * facultatifs) branché sur `submitQuickLead`. Partagé par la bande CTA des
  * pages de service et de ville et par le hero de la page d'atterrissage.
- *
- * `serviceQueryParam` : nom d'un paramètre d'URL qui présélectionne le type de
- * travaux (ex. `?travaux=salle-de-bain` depuis un groupe d'annonces).
  */
 export function QuickLeadForm(props: {
   submitLabel: string;
@@ -109,7 +104,13 @@ export function QuickLeadForm(props: {
   city?: string;
   idPrefix?: string;
   showFullFormLink?: boolean;
-  serviceQueryParam?: string;
+  /** Réassurance sous le bouton (engagement, usage des coordonnées). */
+  note?: string;
+  /**
+   * Courriel et message facultatifs. Retirés sur la page d'atterrissage : trois
+   * champs suffisent pour rappeler, le détail se prend au téléphone.
+   */
+  optionalFields?: boolean;
   /** Deux colonnes dès `sm` (bande CTA) ou une seule (carte étroite du hero). */
   layout?: "two-columns" | "stacked";
   className?: string;
@@ -117,6 +118,7 @@ export function QuickLeadForm(props: {
   const {
     idPrefix = "quick",
     showFullFormLink = true,
+    optionalFields = true,
     layout = "two-columns",
   } = props;
   const locale = useLocale() === "en" ? "en" : "fr";
@@ -124,17 +126,9 @@ export function QuickLeadForm(props: {
   const pathname = usePathname();
   const [state, action] = useActionState(submitQuickLead, initialState);
   useLeadSubmitTracking(state, idPrefix);
-  const selectRef = useRef<HTMLSelectElement>(null);
   const errors = state.status === "error" ? state.fieldErrors ?? {} : {};
   const twoCols = layout === "two-columns";
-
-  useEffect(() => {
-    if (!props.serviceQueryParam || !selectRef.current) return;
-    const value = new URLSearchParams(window.location.search).get(
-      props.serviceQueryParam,
-    );
-    if (isQuickFormService(value)) selectRef.current.value = value;
-  }, [props.serviceQueryParam]);
+  const phoneDisplay = SITE.telephone.replace(/^\+1-/, "");
 
   const field = (name: string) => ({
     id: `${idPrefix}-${name}`,
@@ -151,13 +145,22 @@ export function QuickLeadForm(props: {
 
   if (state.status === "success") {
     return (
-      <p
-        role="status"
-        className={cn("flex items-start gap-3 py-6 text-base font-medium", props.className)}
-      >
-        <CircleCheck aria-hidden className="mt-0.5 size-5 shrink-0 text-primary" />
-        {state.message}
-      </p>
+      <div role="status" className={cn("py-6", props.className)}>
+        <p className="flex items-start gap-3 text-base font-medium">
+          <CircleCheck aria-hidden className="mt-0.5 size-5 shrink-0 text-primary" />
+          {state.message}
+        </p>
+        <p className="mt-4 pl-8 text-sm text-muted-foreground">
+          {t.urgent}{" "}
+          <a
+            href={`tel:${SITE.telephone}`}
+            className="inline-flex items-center gap-1 rounded-sm font-semibold text-foreground underline underline-offset-4 transition-ui focus-ring"
+          >
+            <Phone aria-hidden className="size-3.5" strokeWidth={2.25} />
+            {phoneDisplay}
+          </a>
+        </p>
+      </div>
     );
   }
 
@@ -200,7 +203,6 @@ export function QuickLeadForm(props: {
         <Label htmlFor={`${idPrefix}-espace`}>{t.espace}</Label>
         <select
           {...field("espace")}
-          ref={selectRef}
           required
           defaultValue={props.service ?? ""}
           className={cn(
@@ -220,15 +222,19 @@ export function QuickLeadForm(props: {
         </select>
         {errorText("espace")}
       </div>
-      <div className="space-y-2">
-        <Label htmlFor={`${idPrefix}-courriel`}>{t.courriel}</Label>
-        <Input {...field("courriel")} type="email" autoComplete="email" />
-        {errorText("courriel")}
-      </div>
-      <div className={cn("space-y-2", twoCols && "sm:col-span-2")}>
-        <Label htmlFor={`${idPrefix}-message`}>{t.message}</Label>
-        <Textarea {...field("message")} rows={3} />
-      </div>
+      {optionalFields ? (
+        <>
+          <div className="space-y-2">
+            <Label htmlFor={`${idPrefix}-courriel`}>{t.courriel}</Label>
+            <Input {...field("courriel")} type="email" autoComplete="email" />
+            {errorText("courriel")}
+          </div>
+          <div className={cn("space-y-2", twoCols && "sm:col-span-2")}>
+            <Label htmlFor={`${idPrefix}-message`}>{t.message}</Label>
+            <Textarea {...field("message")} rows={3} />
+          </div>
+        </>
+      ) : null}
 
       {state.status === "error" ? (
         <p role="alert" className={cn("text-sm text-destructive", twoCols && "sm:col-span-2")}>
@@ -252,6 +258,11 @@ export function QuickLeadForm(props: {
           </Link>
         ) : null}
       </div>
+      {props.note ? (
+        <p className={cn("text-xs text-muted-foreground", twoCols && "sm:col-span-2")}>
+          {props.note}
+        </p>
+      ) : null}
     </form>
   );
 }
