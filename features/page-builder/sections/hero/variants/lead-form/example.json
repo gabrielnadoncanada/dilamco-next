@@ -1,0 +1,21 @@
+{
+  "eyebrow": "Ouest-de-l'Île · Montréal",
+  "heading": "Votre rénovation confiée à un seul entrepreneur général",
+  "description": "Salle de bain, cuisine, sous-sol, toiture ou agrandissement : on gère le permis, les corps de métier et le chantier.",
+  "points": [
+    "Licence RBQ depuis 2004",
+    "Soumission écrite, poste par poste",
+    "Rappel sous 24 à 48 heures ouvrables"
+  ],
+  "callLabel": "Appeler le",
+  "image": {
+    "src": "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
+    "alt": "Douche de plain-pied avec paroi de verre"
+  },
+  "form": {
+    "heading": "Demandez votre soumission gratuite",
+    "intro": "Trois champs suffisent. On vous rappelle pour fixer la visite.",
+    "submitLabel": "Demander ma soumission",
+    "serviceQueryParam": "travaux"
+  }
+}

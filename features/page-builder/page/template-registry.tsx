@@ -3,6 +3,7 @@ import { blockRegistry } from "../model/block-registry";
 import type { BuilderTemplatePage, TemplatePageDefinition } from "./definitions";
 import { BuilderPageTemplate } from "../templates/BuilderPageTemplate";
 import { ServiceBuilderPageTemplate } from "../templates/ServiceBuilderPageTemplate";
+import { LandingPageTemplate } from "../templates/LandingPageTemplate";
 import { validateTemplatePage } from "./validate-template-page";
 
 export type BuilderTemplateDefinition = {
@@ -35,6 +36,12 @@ export const pageTemplateRegistry: PageTemplateRegistry = {
         data={page}
         blockRegistry={blockRegistry}
       />
+    ),
+  },
+  landing: {
+    blockRegistry,
+    render: (page) => (
+      <LandingPageTemplate data={page} blockRegistry={blockRegistry} />
     ),
   },
 };

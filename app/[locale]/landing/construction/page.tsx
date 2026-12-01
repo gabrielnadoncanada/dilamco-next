@@ -1,56 +1,34 @@
 import type { Metadata } from "next";
+import { hasLocale } from "next-intl";
+import { setRequestLocale } from "next-intl/server";
 
-import {
-  ConstructionHeader,
-  ConstructionHero,
-  ConstructionTrustBar,
-  ConstructionAnchorNav,
-  ConstructionPainSolution,
-  ConstructionServices,
-  ConstructionWhy,
-  ConstructionProcess,
-  ConstructionGallery,
-  ConstructionCtaBand,
-  ConstructionGuarantees,
-  ConstructionFaq,
-  ConstructionFormSection,
-  ConstructionFooter,
-  ConstructionStickyCta,
-} from "./_components";
+import { renderTemplatePage } from "@/features/page-builder/page/template-registry";
+import { getLandingPage } from "@/data/page-builder/landing-pages";
+import { createPageMetadata } from "@/lib/metadata";
+import { routing, type AppLocale } from "@/i18n/routing";
 
-export const metadata: Metadata = {
-  title: "Rénovation et construction clé en main au Grand Montréal | Dilamco",
-  description:
-    "Entrepreneur résidentiel RBQ. Rénovation cuisine, salle de bain, rallonges et plus — délais et budget respectés. Estimation gratuite sous 24 h.",
-  robots: { index: false, follow: false },
-  alternates: { canonical: undefined },
-};
+// noindex hérité de app/[locale]/landing/layout.tsx (createPageMetadata ne
+// définit pas `robots`, la valeur du segment parent s'applique).
 
-export default function ConstructionLandingPage() {
-  return (
-    <main className="min-h-screen bg-background text-foreground">
-      <ConstructionHeader />
+function resolveLocale(value: string): AppLocale {
+  return hasLocale(routing.locales, value) ? value : routing.defaultLocale;
+}
 
-      <ConstructionHero />
-      <ConstructionTrustBar />
-      <ConstructionAnchorNav />
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const locale = resolveLocale((await params).locale);
+  return createPageMetadata(getLandingPage("construction", locale).metadata, locale);
+}
 
-      <ConstructionPainSolution />
-      <ConstructionServices />
-      <ConstructionWhy />
-      <ConstructionProcess />
-
-      <ConstructionGallery />
-
-      <ConstructionCtaBand />
-
-      <ConstructionGuarantees />
-      <ConstructionFaq />
-
-      <ConstructionFormSection />
-      <ConstructionFooter />
-
-      <ConstructionStickyCta />
-    </main>
-  );
+export default async function ConstructionLandingPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const locale = resolveLocale((await params).locale);
+  setRequestLocale(locale);
+  return renderTemplatePage(getLandingPage("construction", locale));
 }

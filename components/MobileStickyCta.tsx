@@ -9,13 +9,22 @@ import { SITE } from "@/seo/schema/site";
 import { cn } from "@/lib/utils";
 
 const PHONE_HREF = `tel:${SITE.telephone.replace(/[^+\d]/g, "")}`;
+const quoteClassName =
+  "inline-flex h-12 flex-1 items-center justify-center gap-2 rounded-full bg-primary px-5 text-sm font-semibold text-primary-foreground shadow-[0_12px_30px_-12px_rgb(37_59_47/70%)] transition-ui focus-ring hover:bg-primary-deep";
 
 /**
  * Barre d'action collante, mobile seulement : « Appeler » + « Soumission ».
  * Apparaît après le hero, se retire à l'approche du pied de page pour ne pas
  * masquer le bouton final. Masquée sur la page contact (le formulaire y est).
  */
-export function MobileStickyCta({ hidden = false }: { hidden?: boolean }) {
+export function MobileStickyCta({
+  hidden = false,
+  quoteHref,
+}: {
+  hidden?: boolean;
+  /** Ancre locale (ex. « #soumission » sur une page d'atterrissage) au lieu de /contact. */
+  quoteHref?: `#${string}`;
+}) {
   const locale = useLocale();
   const [visible, setVisible] = useState(false);
 
@@ -57,13 +66,16 @@ export function MobileStickyCta({ hidden = false }: { hidden?: boolean }) {
           <Phone className="size-4" strokeWidth={2.25} />
           {t.call}
         </a>
-        <Link
-          href="/contact"
-          className="inline-flex h-12 flex-1 items-center justify-center gap-2 rounded-full bg-primary px-5 text-sm font-semibold text-primary-foreground shadow-[0_12px_30px_-12px_rgb(37_59_47/70%)] transition-ui focus-ring hover:bg-primary-deep"
-        >
-          {t.quote}
-          <ArrowUpRight className="size-4" strokeWidth={2.25} />
-        </Link>
+        {quoteHref ? (
+          <a href={quoteHref} className={quoteClassName}>
+            {t.quote}
+          </a>
+        ) : (
+          <Link href="/contact" className={quoteClassName}>
+            {t.quote}
+            <ArrowUpRight className="size-4" strokeWidth={2.25} />
+          </Link>
+        )}
       </div>
     </div>
   );

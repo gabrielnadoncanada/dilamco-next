@@ -44,6 +44,7 @@ import {
   getBlogPost,
   getBlogPostPageBySlug,
 } from "@/data/page-builder/blog-posts";
+import { LANDING_PAGE_KEYS, getLandingPage } from "@/data/page-builder/landing-pages";
 import { BLOG_SLUG_EN, ZONE_EN } from "@/seo/i18n-path";
 
 // Garde-fou build-time : chaque page page-builder (FR + EN) doit passer les
@@ -90,6 +91,9 @@ const ENTRIES: Entry[] = [
   ),
   ...collect("zones", PUBLIC_ZONE_PAGE_SLUGS, getZonePageBySlug),
   ...collect("blogue", PUBLIC_BLOG_POST_SLUGS, getBlogPostPageBySlug),
+  ...collect("landing", LANDING_PAGE_KEYS, (k, l) =>
+    getLandingPage(k as (typeof LANDING_PAGE_KEYS)[number], l),
+  ),
 ];
 
 describe("pages page-builder", () => {

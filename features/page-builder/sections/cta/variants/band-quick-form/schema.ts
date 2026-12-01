@@ -1,18 +1,7 @@
 import { z } from "zod";
+import { QUICK_FORM_SERVICES } from "@/lib/quick-form-services";
 
-/** Types de travaux proposés dans le formulaire court (sous-ensemble de lib/contact-actions). */
-export const QUICK_FORM_SERVICES = [
-  "cuisine",
-  "salle-de-bain",
-  "sous-sol",
-  "agrandissement",
-  "plancher",
-  "portes-et-fenetres",
-  "toiture",
-  "apres-sinistre",
-  "renovation-complete",
-  "autre",
-] as const;
+export { QUICK_FORM_SERVICES };
 
 export const CtaBandQuickFormSchema = z.object({
   heading: z.string().min(1),

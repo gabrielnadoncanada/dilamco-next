@@ -4,6 +4,7 @@ import { heroSplitImage } from "./variants/split-image";
 import { heroFeatureListImage } from "./variants/feature-list-image";
 import { heroZone } from "./variants/zone";
 import { heroCenteredMeta } from "./variants/centered-meta";
+import { heroLeadForm } from "./variants/lead-form";
 
 export const heroDefs = [
   heroImageOverlay,
@@ -12,4 +13,5 @@ export const heroDefs = [
   heroFeatureListImage,
   heroZone,
   heroCenteredMeta,
+  heroLeadForm,
 ] as const;

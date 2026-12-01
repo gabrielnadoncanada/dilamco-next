@@ -1,0 +1,13 @@
+{
+  "$schemaVersion": 1,
+  "type": "hero",
+  "variant": "lead-form",
+  "title": "Hero Lead Form",
+  "description": "Landing-page hero for paid traffic: real photo in an ink panel, promise, 2-3 verifiable points, call button and Google rating on the left; short quote form (name, phone, type of work) on the right in the first screen.",
+  "propsModel": ["eyebrow", "heading", "description", "points", "callLabel", "image", "form"],
+  "kitchenSink": {
+    "group": "marketing",
+    "order": 115,
+    "viewport": "desktop"
+  }
+}
