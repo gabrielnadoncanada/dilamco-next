@@ -11,7 +11,7 @@ import { SITE } from "@/seo/schema/site";
 export const page: PageTemplateData = {
   template: "default",
   metadata: {
-    title: "Entrepreneur général Ouest-de-l'Île — zones desservies",
+    title: "Zones desservies, ville par ville",
     description:
       "Entrepreneur général basé à Pierrefonds-Roxboro : Ouest-de-l'Île, Montréal, Laval, Vaudreuil-Soulanges et Rive-Sud sur demande. Voir les zones desservies.",
     path: "/zones",
@@ -49,7 +49,7 @@ export const page: PageTemplateData = {
           },
           caption: "Salle de montre à Dorval",
           badges: ["Ouest-de-l'Île", "Montréal", "Laval"],
-          heading: "Entrepreneur général dans l'Ouest-de-l'Île, ville par ville",
+          heading: "Onze secteurs desservis, ville par ville",
           description:
             "Nous rénovons dans l'Ouest-de-l'Île, à Montréal, à Laval, dans Vaudreuil-Soulanges et sur la Rive-Sud.",
           actions: [

@@ -30,7 +30,7 @@ import { SITE } from "@/seo/schema/site";
 export const zoneDorvalPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Agrandissement et rénovation à Dorval",
+    title: "Entrepreneur général à Dorval",
     description:
       "Agrandissement et rénovation de bungalows d'après-guerre à Dorval : permis de la Cité, PIIA du Bord-du-Lac, un seul entrepreneur RBQ responsable.",
     path: "/zones/dorval",

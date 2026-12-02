@@ -4,7 +4,7 @@ import { SITE } from "@/seo/schema/site";
 export const renovationPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Rénovation clé en main, Ouest-de-l'Île et Montréal",
+    title: "Entrepreneur général, rénovation clé en main",
     description:
       "Rénovation clé en main : permis, corps de métier coordonnés, échéancier et contrat écrit. Entrepreneur général licencié RBQ depuis 2004.",
     path: "/services/renovation",

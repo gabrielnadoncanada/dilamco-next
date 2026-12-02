@@ -36,7 +36,7 @@ import { SITE } from "@/seo/schema/site";
 export const zoneIleBizardSainteGenevievePage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Agrandissement et rénovation à L'Île-Bizard",
+    title: "Entrepreneur général à L'Île-Bizard",
     description:
       "Agrandissement de maison, sous-sol et reconstruction après inondation à L'Île-Bizard–Sainte-Geneviève. Entrepreneur général RBQ, permis inclus.",
     path: "/zones/ile-bizard-sainte-genevieve",

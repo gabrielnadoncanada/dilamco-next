@@ -33,7 +33,7 @@ import { SITE } from "@/seo/schema/site";
 export const zoneVaudreuilDorionPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Rénovation et agrandissement à Vaudreuil-Dorion",
+    title: "Entrepreneur général à Vaudreuil-Dorion",
     description:
       "Rénovation de cuisine, agrandissement de maison et sous-sol à Vaudreuil-Dorion. Entrepreneur général RBQ, permis déposés auprès de la Ville.",
     path: "/zones/vaudreuil-dorion",

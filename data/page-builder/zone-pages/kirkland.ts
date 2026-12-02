@@ -32,7 +32,7 @@ import { SITE } from "@/seo/schema/site";
 export const zoneKirklandPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Agrandissement et rénovation à Kirkland",
+    title: "Entrepreneur général à Kirkland",
     description:
       "Agrandissement de maison, salle de bain, cuisine et sous-sol à Kirkland. Entrepreneur en rénovation licencié RBQ : permis et chantier gérés pour vous.",
     path: "/zones/kirkland",
@@ -46,7 +46,7 @@ export const zoneKirklandPage: PageTemplateData = {
   service: {
     name: "Entrepreneur général à Kirkland",
     description:
-      "Rénovation résidentielle, agrandissement, cuisine, salle de bain et sous-sol à Kirkland, par un entrepreneur général licencié RBQ établi dans l'Ouest-de-l'Île.",
+      "Rénovation résidentielle, agrandissement, cuisine, salle de bain et sous-sol à Kirkland, par un entrepreneur général licencié RBQ établi à Pierrefonds-Roxboro.",
     url: SITE.url + "/zones/kirkland",
     serviceType: "Rénovation résidentielle",
     areaServed: [

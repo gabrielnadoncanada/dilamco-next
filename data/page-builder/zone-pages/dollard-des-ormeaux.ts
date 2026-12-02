@@ -29,7 +29,7 @@ import { SITE } from "@/seo/schema/site";
 export const zoneDollardDesOrmeauxPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Agrandissement et rénovation à Dollard-des-Ormeaux",
+    title: "Entrepreneur général à Dollard-des-Ormeaux",
     description:
       "Agrandissement de maison, cuisine, salle de bain et sous-sol à Dollard-des-Ormeaux. Entrepreneur général RBQ basé à Pierrefonds, à dix minutes.",
     path: "/zones/dollard-des-ormeaux",
@@ -46,7 +46,7 @@ export const zoneDollardDesOrmeauxPage: PageTemplateData = {
   service: {
     name: "Entrepreneur général à Dollard-des-Ormeaux",
     description:
-      "Rénovation résidentielle complète à Dollard-des-Ormeaux : cuisine, salle de bain, sous-sol, agrandissement et transformation, par un entrepreneur général licencié RBQ de l'Ouest-de-l'Île.",
+      "Rénovation résidentielle complète à Dollard-des-Ormeaux : cuisine, salle de bain, sous-sol, agrandissement et transformation, par un entrepreneur général licencié RBQ.",
     url: SITE.url + "/zones/dollard-des-ormeaux",
     serviceType: "Rénovation résidentielle",
     areaServed: [

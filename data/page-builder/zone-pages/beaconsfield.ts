@@ -33,7 +33,7 @@ import { SITE } from "@/seo/schema/site";
 export const zoneBeaconsfieldPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Agrandissement et rénovation à Beaconsfield",
+    title: "Entrepreneur général à Beaconsfield",
     description:
       "Agrandissement de maison et rénovation majeure à Beaconsfield par un entrepreneur licencié RBQ : cuisine, sous-sol, zonage 720 et permis d'abattage.",
     path: "/zones/beaconsfield",
@@ -47,7 +47,7 @@ export const zoneBeaconsfieldPage: PageTemplateData = {
   service: {
     name: "Entrepreneur général à Beaconsfield",
     description:
-      "Rénovation résidentielle majeure, agrandissement, cuisine, salle de bain et sous-sol à Beaconsfield, par un entrepreneur général licencié RBQ de l'Ouest-de-l'Île.",
+      "Rénovation résidentielle majeure, agrandissement, cuisine, salle de bain et sous-sol à Beaconsfield, par un entrepreneur général licencié RBQ.",
     url: SITE.url + "/zones/beaconsfield",
     serviceType: "Rénovation résidentielle",
     areaServed: [
