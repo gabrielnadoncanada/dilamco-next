@@ -118,7 +118,8 @@ export const page: PageTemplateData = {
                 src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
                 alt: "Salle de bain rénovée avec douche à l'italienne vitrée",
               },
-              caption: "Salle de bain refaite au complet",
+              caption: "Salle de bain refaite, Rive-Sud",
+              href: "/zones/rive-sud",
             },
             {
               kind: "image",
@@ -143,7 +144,8 @@ export const page: PageTemplateData = {
                 src: "/images/realisations/cuisine-blanche-ilot-quartz-01.webp",
                 alt: "Cuisine blanche rénovée avec îlot en quartz",
               },
-              caption: "Cuisine refaite avec îlot",
+              caption: "Cuisine avec îlot, Rive-Sud",
+              href: "/zones/rive-sud",
             },
             {
               kind: "text",

@@ -208,6 +208,58 @@ export const zoneRiveSudPage: PageTemplateData = {
       },
     },
     {
+      id: "realisations",
+      content: {
+        type: "grid",
+        variant: "bento",
+        props: {
+          heading: "Des chantiers qu'on a livrés sur la Rive-Sud",
+          tiles: [
+            {
+              kind: "image",
+              span: "wide",
+              image: {
+                src: "/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp",
+                alt: "Cuisine à aire ouverte avec îlot rénovée sur la Rive-Sud",
+              },
+              caption: "Cuisine à aire ouverte",
+            },
+            {
+              kind: "image",
+              span: "tall",
+              image: {
+                src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
+                alt: "Douche à l'italienne vitrée dans une salle de bain de la Rive-Sud",
+              },
+              caption: "Douche à l'italienne vitrée",
+            },
+            {
+              kind: "image",
+              image: {
+                src: "/images/realisations/cuisine-armoires-vitrees-dosseret-01.webp",
+                alt: "Armoires vitrées et dosseret dans une cuisine de la Rive-Sud",
+              },
+              caption: "Armoires vitrées et dosseret",
+            },
+            {
+              kind: "image",
+              image: {
+                src: "/images/realisations/salle-de-bain-vanite-miroir-del-quartz-01.webp",
+                alt: "Vanité en quartz et miroir DEL dans une salle de bain de la Rive-Sud",
+              },
+              caption: "Vanité en quartz et miroir DEL",
+            },
+            {
+              kind: "text",
+              title: "Voir nos autres projets",
+              description: "Cuisines, salles de bain et finition intérieure livrées par notre équipe.",
+              href: "/projets",
+            },
+          ],
+        },
+      },
+    },
+    {
       id: "voisins",
       content: {
         type: "grid",

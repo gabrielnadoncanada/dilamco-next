@@ -118,7 +118,8 @@ export const pageEn: PageTemplateData = {
                 src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
                 alt: "Renovated bathroom with a glass walk-in shower",
               },
-              caption: "Full bathroom renovation",
+              caption: "Bathroom redone, South Shore",
+              href: "/zones/rive-sud",
             },
             {
               kind: "image",
@@ -143,7 +144,8 @@ export const pageEn: PageTemplateData = {
                 src: "/images/realisations/cuisine-blanche-ilot-quartz-01.webp",
                 alt: "Renovated white kitchen with a quartz island",
               },
-              caption: "Kitchen redone with an island",
+              caption: "Kitchen with an island, South Shore",
+              href: "/zones/rive-sud",
             },
             {
               kind: "text",

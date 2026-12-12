@@ -158,6 +158,58 @@ export const zoneRiveSudPageEn: PageTemplateData = {
       },
     },
     {
+      id: "realisations",
+      content: {
+        type: "grid",
+        variant: "bento",
+        props: {
+          heading: "Projects we delivered on the South Shore",
+          tiles: [
+            {
+              kind: "image",
+              span: "wide",
+              image: {
+                src: "/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp",
+                alt: "Open-concept kitchen with an island renovated on the South Shore",
+              },
+              caption: "Open-concept kitchen",
+            },
+            {
+              kind: "image",
+              span: "tall",
+              image: {
+                src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
+                alt: "Glass walk-in shower in a South Shore bathroom",
+              },
+              caption: "Glass walk-in shower",
+            },
+            {
+              kind: "image",
+              image: {
+                src: "/images/realisations/cuisine-armoires-vitrees-dosseret-01.webp",
+                alt: "Glass-front cabinets and backsplash in a South Shore kitchen",
+              },
+              caption: "Glass-front cabinets and backsplash",
+            },
+            {
+              kind: "image",
+              image: {
+                src: "/images/realisations/salle-de-bain-vanite-miroir-del-quartz-01.webp",
+                alt: "Quartz vanity and LED mirror in a South Shore bathroom",
+              },
+              caption: "Quartz vanity and LED mirror",
+            },
+            {
+              kind: "text",
+              title: "See our other projects",
+              description: "Kitchens, bathrooms and interior finishing delivered by our team.",
+              href: "/projets",
+            },
+          ],
+        },
+      },
+    },
+    {
       id: "voisins",
       content: {
         type: "grid",
