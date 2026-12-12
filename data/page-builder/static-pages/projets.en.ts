@@ -128,7 +128,8 @@ export const pageEn: PageTemplateData = {
                 src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
                 alt: "Rebuilt staircase with a glass railing",
               },
-              caption: "Staircase and interior finishing",
+              caption: "Staircase redone, Vaudreuil-Dorion",
+              href: "/zones/vaudreuil-dorion",
             },
             {
               kind: "image",
@@ -136,7 +137,8 @@ export const pageEn: PageTemplateData = {
                 src: "/images/realisations/plancher-bois-franc-neuf-01.webp",
                 alt: "New hardwood floor in a renovated room",
               },
-              caption: "Hardwood floor installed",
+              caption: "Hardwood floor, Vaudreuil-Dorion",
+              href: "/zones/vaudreuil-dorion",
             },
             {
               kind: "image",

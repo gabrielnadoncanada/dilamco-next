@@ -185,6 +185,50 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
       },
     },
     {
+      id: "realisations",
+      content: {
+        type: "grid",
+        variant: "bento",
+        props: {
+          heading: "Un chantier qu'on a livré à Vaudreuil-Dorion",
+          tiles: [
+            {
+              kind: "image",
+              span: "tall",
+              image: {
+                src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
+                alt: "Escalier avec rampe en verre dans une maison de Vaudreuil-Dorion",
+              },
+              caption: "Escalier avec rampe en verre",
+            },
+            {
+              kind: "image",
+              span: "wide",
+              image: {
+                src: "/images/realisations/mur-bois-accent-plafond-haut-01.webp",
+                alt: "Mur d'accent en bois sous un plafond haut à Vaudreuil-Dorion",
+              },
+              caption: "Mur d'accent en bois",
+            },
+            {
+              kind: "image",
+              image: {
+                src: "/images/realisations/plancher-bois-franc-neuf-01.webp",
+                alt: "Plancher de bois franc posé dans une maison de Vaudreuil-Dorion",
+              },
+              caption: "Plancher de bois franc",
+            },
+            {
+              kind: "text",
+              title: "Voir tous nos projets",
+              description: "D'autres chantiers livrés à Montréal, dans l'Ouest-de-l'Île et sur la Rive-Sud.",
+              href: "/projets",
+            },
+          ],
+        },
+      },
+    },
+    {
       id: "voisins",
       content: {
         type: "grid",

@@ -128,7 +128,8 @@ export const page: PageTemplateData = {
                 src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
                 alt: "Escalier refait avec rampe en verre",
               },
-              caption: "Escalier et finition intérieure",
+              caption: "Escalier refait, Vaudreuil-Dorion",
+              href: "/zones/vaudreuil-dorion",
             },
             {
               kind: "image",
@@ -136,7 +137,8 @@ export const page: PageTemplateData = {
                 src: "/images/realisations/plancher-bois-franc-neuf-01.webp",
                 alt: "Plancher de bois franc neuf dans une pièce rénovée",
               },
-              caption: "Plancher de bois franc posé",
+              caption: "Bois franc posé, Vaudreuil-Dorion",
+              href: "/zones/vaudreuil-dorion",
             },
             {
               kind: "image",

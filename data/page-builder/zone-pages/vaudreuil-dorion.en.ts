@@ -156,6 +156,50 @@ export const zoneVaudreuilDorionPageEn: PageTemplateData = {
       },
     },
     {
+      id: "realisations",
+      content: {
+        type: "grid",
+        variant: "bento",
+        props: {
+          heading: "A project we delivered in Vaudreuil-Dorion",
+          tiles: [
+            {
+              kind: "image",
+              span: "tall",
+              image: {
+                src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
+                alt: "Staircase with a glass railing in a Vaudreuil-Dorion house",
+              },
+              caption: "Staircase with a glass railing",
+            },
+            {
+              kind: "image",
+              span: "wide",
+              image: {
+                src: "/images/realisations/mur-bois-accent-plafond-haut-01.webp",
+                alt: "Wood accent wall under a high ceiling in Vaudreuil-Dorion",
+              },
+              caption: "Wood accent wall",
+            },
+            {
+              kind: "image",
+              image: {
+                src: "/images/realisations/plancher-bois-franc-neuf-01.webp",
+                alt: "Hardwood floor installed in a Vaudreuil-Dorion house",
+              },
+              caption: "Hardwood floor",
+            },
+            {
+              kind: "text",
+              title: "See all our projects",
+              description: "More job sites delivered in Montreal, the West Island and the South Shore.",
+              href: "/projets",
+            },
+          ],
+        },
+      },
+    },
+    {
       id: "voisins",
       content: {
         type: "grid",
