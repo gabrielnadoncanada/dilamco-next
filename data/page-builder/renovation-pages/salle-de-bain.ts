@@ -240,7 +240,7 @@ export const renovationSalleDeBainPage: PageTemplateData = {
               title: "Voir d'autres salles de bain",
               description:
                 "Douches sans seuil, vanités doubles et rangements de salle de bain.",
-              href: "/espaces/salle-de-bain",
+              href: "/projets",
             },
           ],
         },

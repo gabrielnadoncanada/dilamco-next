@@ -240,7 +240,7 @@ export const renovationCuisinePage: PageTemplateData = {
               title: "Voir d'autres cuisines",
               description:
                 "Îlots, rangements pleine hauteur et comptoirs déjà livrés.",
-              href: "/espaces/cuisine",
+              href: "/projets",
             },
           ],
         },

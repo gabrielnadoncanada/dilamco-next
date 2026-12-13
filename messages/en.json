@@ -9,42 +9,16 @@
     "en": "EN"
   },
   "nav": {
-    "espaces": "Spaces",
     "services": "Services",
     "projets": "Projects",
-    "materiaux": "Materials",
-    "zones": "Areas",
-    "armoires": "Custom cabinetry"
+    "zones": "Areas"
   },
   "footer": {
-    "espaces": "SPACES",
     "services": "SERVICES",
     "copyright": "© 2026 Dilamco (9139-1250 Québec inc.). RBQ licence 8306-0806-27. All rights reserved.",
     "privacy": "Privacy policy",
     "terms": "Terms of use",
-    "zones": "AREAS",
-    "armoires": "CABINETRY"
-  },
-  "projectDetail": {
-    "breadcrumbHome": "Home",
-    "breadcrumbProjects": "Projects",
-    "scope": "Project scope",
-    "constraints": "Constraints",
-    "solution": "Our solution",
-    "results": "Results",
-    "materials": "Materials",
-    "relatedServices": "Related services",
-    "otherProjectsSpace": "Other {label} projects",
-    "similarProject": "Have a similar project in mind?",
-    "viewProject": "View project",
-    "eyebrow": "Project",
-    "viewSpace": "View {label} space",
-    "ctaText": "Tell us about your project in {city}. On-site visit, then a detailed quote, free of charge.",
-    "listingHeading": "Custom {label} projects",
-    "listingIntro": "Completed {label} projects in Montréal, Laval and Greater Montréal.",
-    "comingSoon": "Our {label} projects are coming soon.",
-    "discussProject": "Discuss your project",
-    "allProjects": "All projects"
+    "zones": "AREAS"
   },
   "cta": {
     "heading": "Tell us about your project",

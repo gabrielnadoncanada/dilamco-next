@@ -31,22 +31,12 @@ async function walkHtml(dir) {
 // Traduction des segments pour l'EN (synchronisé avec i18n/routing.ts).
 const EN_SEGMENT = {
   blogue: "blog",
-  espaces: "spaces",
   projets: "projects",
-  materiaux: "materials",
   "a-propos": "about",
   processus: "process",
   "politique-de-confidentialite": "privacy-policy",
   "conditions-dutilisation": "terms-of-use",
   zones: "areas",
-};
-const SPACE_EN = {
-  cuisine: "kitchen",
-  "salle-de-bain": "bathroom",
-  "walk-in": "walk-in",
-  "salle-de-lavage": "laundry-room",
-  "sous-sol": "basement",
-  commercial: "commercial",
 };
 const RENOVATION_EN = {
   cuisine: "kitchen",
@@ -57,28 +47,10 @@ const RENOVATION_EN = {
   "apres-sinistre": "water-damage",
   "portes-et-fenetres": "windows-and-doors",
   toiture: "roofing",
+  commercial: "commercial",
 };
-const MATERIAL_EN = {
-  contreplaque: "plywood",
-  "bois-massif": "solid-wood",
-  comparatif: "comparison",
-  couleurs: "colours",
-  quincaillerie: "hardware",
-  mdf: "mdf",
-  melamine: "melamine",
-};
-// Slugs de projets traduits. Clé = `${espace FR}/${slug FR}`.
-const PROJECT_SLUG_EN = {
-  "salle-de-bain/vanite-sur-mesure-laval": "custom-vanity-laval",
-  "cuisine/cuisine-sur-mesure-montreal": "custom-kitchen-montreal",
-  "cuisine/cuisine-sur-mesure-pierrefonds": "custom-kitchen-pierrefonds",
-  "cuisine/cuisine-sur-mesure-plateau-mont-royal":
-    "custom-kitchen-plateau-mont-royal",
-  "cuisine/cuisine-sur-mesure-rive-sud": "custom-kitchen-south-shore",
-  "commercial/amenagement-sur-mesure-bureau-centre-ville-montreal":
-    "custom-office-downtown-montreal",
-};
-
+// Villes : identiques FR/EN sauf rive-sud (synchronisé avec seo/i18n-path.ts).
+const ZONE_EN = { "rive-sud": "south-shore" };
 // Slugs d'articles traduits : lus dans la source unique (pas de copie à la main).
 const BLOG_SLUG_EN = JSON.parse(
   await fs.readFile(path.join(process.cwd(), "seo", "blog-slugs.json"), "utf8"),
@@ -90,23 +62,16 @@ function fileToRoute(fp) {
   // FR à la racine (on retire /fr).
   if (r === "/fr") return "/";
   if (r.startsWith("/fr/")) return r.slice(3);
-  // EN : on traduit le premier segment + la valeur d'espace.
+  // EN : on traduit le premier segment et les slugs traduits.
   if (r === "/en" || r === "/en/index") return "/en";
   if (r.startsWith("/en/")) {
     const segs = r.slice(4).split("/");
     const head = segs[0];
-    if ((head === "espaces" || head === "projets") && segs[1]) {
-      // Slug de projet (3e segment) traduit AVANT l'espace (clé = espace FR).
-      if (head === "projets" && segs[2]) {
-        segs[2] = PROJECT_SLUG_EN[`${segs[1]}/${segs[2]}`] ?? segs[2];
-      }
-      segs[1] = SPACE_EN[segs[1]] ?? segs[1];
-    }
     if (head === "services" && segs[1] === "renovation" && segs[2]) {
       segs[2] = RENOVATION_EN[segs[2]] ?? segs[2];
     }
-    if (head === "materiaux" && segs[1]) {
-      segs[1] = MATERIAL_EN[segs[1]] ?? segs[1];
+    if (head === "zones" && segs[1]) {
+      segs[1] = ZONE_EN[segs[1]] ?? segs[1];
     }
     if (head === "blogue" && segs[1]) {
       segs[1] = BLOG_SLUG_EN[segs[1]] ?? segs[1];

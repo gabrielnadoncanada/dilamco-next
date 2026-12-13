@@ -217,30 +217,6 @@ export const page: PageTemplateData = {
       },
     },
     {
-      id: "armoires",
-      content: {
-        type: "split",
-        variant: "list-actions-image-card",
-        props: {
-          heading: "Les armoires sur mesure, incluses dans le même contrat",
-          intro:
-            "Notre licence couvre aussi les armoires et les comptoirs. Pas de fournisseur de plus à gérer : tout est dans la même soumission.",
-          items: [
-            { title: "Mesurées après la démolition", description: "On prend les dimensions quand les murs sont à leur place définitive, pas avant." },
-            { title: "Cuisine, salle de bain, walk-in", description: "Armoires de cuisine, vanités et rangements intégrés, selon la pièce à rénover." },
-          ],
-          actions: [
-            { label: "Voir les espaces", href: "/espaces", variant: "primary" },
-            { label: "Nos matériaux", href: "/materiaux", variant: "ghost" },
-          ],
-          image: {
-            src: "/images/realisations/ilot-bleu-marine-interieur-bouleau-01.webp",
-            alt: "Armoires de cuisine sur mesure installées par Dilamco",
-          },
-        },
-      },
-    },
-    {
       id: "faq",
       content: {
         type: "faq",

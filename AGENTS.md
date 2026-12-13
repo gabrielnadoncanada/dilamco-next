@@ -17,9 +17,9 @@
 ### Traduction des slugs d'URL (FR = source, EN = /en traduit)
 
 FR est la source interne. Les segments d'URL traduits en EN vivent dans
-`seo/i18n-path.ts` (`SPACE_EN`, `RENOVATION_EN`, `MATERIAL_EN`, `PROJECT_SLUG_EN`
-+ `localizePath`). Les slugs internes restent **toujours FR** (espaces, matériaux,
-rénovations, projets) ; seule l'URL EN est traduite au niveau routing.
+`seo/i18n-path.ts` (`RENOVATION_EN`, `ZONE_EN`, `BLOG_SLUG_EN` + `localizePath`).
+Les slugs internes restent **toujours FR** (rénovations, zones, articles) ; seule
+l'URL EN est traduite au niveau routing.
 ⚠️ Pour ajouter/modifier un slug traduisible, mettre à jour **5 endroits** :
 
 1. `seo/i18n-path.ts` — map + `localizePath` (source des canonical/hreflang)
@@ -44,6 +44,14 @@ article = une ligne dans ce JSON + `<slug>.ts` / `<slug>.en.ts` dans
 `hero.centered-meta` → `prose.toc-aside` → FAQ → liens → CTA, Open Graph
 `article`, JSON-LD BlogPosting) est dérivée par `features/blog/build-post-page.ts`.
 Changer un slug déjà publié = redirection 308 dans `next.config.ts`.
+
+### Section armoires retirée (2026-12-13)
+
+`/espaces`, `/materiaux`, `/services/design|fabrication|installation` et
+`/projets/<pièce>/*` n'existent plus : 301 vers la page de rénovation la plus
+proche dans `next.config.ts`. La page commerciale vit sous
+`/services/renovation/commercial`. `tests/page-builder-pages.test.ts` refuse tout
+lien vers ces anciennes URL. Ne pas recréer de page centrée sur les armoires.
 
 ### Métadonnées
 

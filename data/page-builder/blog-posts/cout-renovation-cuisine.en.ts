@@ -320,14 +320,9 @@ export const post: BlogPost = {
         description: "What we do, step by step",
       },
       {
-        title: "Custom kitchens",
-        href: "/espaces/cuisine",
-        description: "Cabinets, islands and storage",
-      },
-      {
-        title: "Materials comparison",
-        href: "/materiaux/comparatif",
-        description: "Plywood, MDF, melamine",
+        title: "Check an RBQ licence",
+        href: "/blogue/verifier-licence-rbq-entrepreneur",
+        description: "Before you sign with a contractor",
       },
       {
         title: "Our projects",

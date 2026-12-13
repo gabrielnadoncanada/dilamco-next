@@ -52,8 +52,8 @@ export const renovationSousSolPageEn: PageTemplateData = {
               variant: "primary",
             },
             {
-              label: "See basement layouts",
-              href: "/espaces/sous-sol",
+              label: "See our work",
+              href: "/projets",
               variant: "ghost",
             },
           ],
@@ -228,10 +228,10 @@ export const renovationSousSolPageEn: PageTemplateData = {
             },
             {
               kind: "text",
-              title: "See basement layouts",
+              title: "Flooded basement?",
               description:
-                "Theatre, bar, wine room or office: what a basement can become.",
-              href: "/espaces/sous-sol",
+                "We rebuild after water damage and work with your insurer.",
+              href: "/services/renovation/apres-sinistre",
             },
             {
               kind: "text",

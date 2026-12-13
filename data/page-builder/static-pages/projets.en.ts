@@ -46,64 +46,6 @@ export const pageEn: PageTemplateData = {
     },
 
     {
-      id: "categories",
-      content: {
-        type: "grid",
-        variant: "image-cards-slider-lightbox",
-        props: {
-          heading: "Browse the projects by room",
-          items: [
-            {
-              title: "Kitchens",
-              href: "/projets/cuisine",
-              footerCtaLabel: "View kitchens",
-              image: {
-                src: "/images/generated/spaces/espaces-card-cuisine-01.webp",
-                alt: "Kitchen renovation projects",
-              },
-            },
-            {
-              title: "Bathrooms & vanities",
-              href: "/projets/salle-de-bain",
-              footerCtaLabel: "View bathrooms",
-              image: {
-                src: "/images/generated/spaces/espaces-card-bath-01.webp",
-                alt: "Bathroom renovation projects",
-              },
-            },
-            {
-              title: "Walk-in closets & storage",
-              href: "/projets/walk-in",
-              footerCtaLabel: "View walk-ins",
-              image: {
-                src: "/images/generated/spaces/espaces-card-walkin-01.webp",
-                alt: "Walk-in closet and storage projects",
-              },
-            },
-            {
-              title: "Laundry rooms",
-              href: "/projets/salle-de-lavage",
-              footerCtaLabel: "View laundry rooms",
-              image: {
-                src: "/images/generated/spaces/espaces-card-laundry-01.webp",
-                alt: "Laundry room projects",
-              },
-            },
-            {
-              title: "Commercial",
-              href: "/projets/commercial",
-              footerCtaLabel: "View commercial",
-              image: {
-                src: "/images/generated/spaces/espaces-card-commercial-01.webp",
-                alt: "Commercial fit-out projects",
-              },
-            },
-          ],
-        },
-      },
-    },
-
-    {
       id: "galerie",
       content: {
         type: "grid",

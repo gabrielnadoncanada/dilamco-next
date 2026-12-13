@@ -240,7 +240,7 @@ export const renovationCuisinePageEn: PageTemplateData = {
               title: "See more kitchens",
               description:
                 "Islands, full-height storage and countertops already delivered.",
-              href: "/espaces/cuisine",
+              href: "/projets",
             },
           ],
         },

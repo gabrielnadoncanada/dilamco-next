@@ -217,30 +217,6 @@ export const pageEn: PageTemplateData = {
       },
     },
     {
-      id: "armoires",
-      content: {
-        type: "split",
-        variant: "list-actions-image-card",
-        props: {
-          heading: "Custom cabinets, included in the same contract",
-          intro:
-            "Our licence also covers cabinets and countertops. You have no extra supplier to manage: everything is in the same quote.",
-          items: [
-            { title: "Measured after demolition", description: "We take the dimensions once the walls are in their final position, not before." },
-            { title: "Kitchen, bathroom, walk-in", description: "Kitchen cabinets, vanities and built-in storage, depending on the room being renovated." },
-          ],
-          actions: [
-            { label: "See the spaces", href: "/espaces", variant: "primary" },
-            { label: "Our materials", href: "/materiaux", variant: "ghost" },
-          ],
-          image: {
-            src: "/images/realisations/ilot-bleu-marine-interieur-bouleau-01.webp",
-            alt: "Custom kitchen cabinets installed by Dilamco",
-          },
-        },
-      },
-    },
-    {
       id: "faq",
       content: {
         type: "faq",

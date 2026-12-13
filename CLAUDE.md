@@ -1,6 +1,6 @@
 # Dilamco
 
-Site vitrine de Dilamco, **entrepreneur général en rénovation résidentielle** (licence RBQ 8306-0806-27, depuis 2004, base à Pierrefonds-Roxboro / Ouest-de-l'Île), avec une division armoires sur mesure. Next.js bilingue FR/EN. FR est la langue source, EN vit sous `/en` avec des segments d'URL traduits.
+Site vitrine de Dilamco, **entrepreneur général en rénovation résidentielle** (licence RBQ 8306-0806-27, depuis 2004, base à Pierrefonds-Roxboro / Ouest-de-l'Île) ; les armoires et comptoirs sont fournis dans le contrat de rénovation, sans section dédiée sur le site (retirée le 2026-12-13, voir `AGENTS.md`). Next.js bilingue FR/EN. FR est la langue source, EN vit sous `/en` avec des segments d'URL traduits.
 
 **Positionnement (pivot 2026-09-18, demandé par le propriétaire Sean Diffley)** : le site vend un entrepreneur général — permis, coordination des corps de métier, contrat écrit, échéancier — pas un cuisiniste. Jamais « cuisiniste », « ébéniste », « atelier », « fabricant », « artisan » (pas d'atelier : armoires fournies par une usine partenaire). Jamais de promesse de maison neuve ni de garantie GCR (licence sans catégorie 1.1). La boutique de caissons en stock a été **retirée** (branche `backup/boutique`, tag `boutique-backup-2026-09-18`, snapshot `D:/laragon/www/d-co/_boutique-backup/`) ; `/boutique/*` redirige en 301.
 
@@ -25,11 +25,10 @@ Next.js 16 App Router · React 19 · TypeScript · next-intl v4 (routing localis
 ## Structure
 
 ```text
-app/[locale]/            routes localisées (services, zones, espaces, materiaux, projets, ...)
+app/[locale]/            routes localisées (services, services/renovation, zones, projets, blogue, ...)
 features/page-builder/   système de blocs piloté par registre — la cible de toute migration
-data/page-builder/**     contenu ET métadonnées des pages (renovation-, service-, zone-, space-, material-, static-pages)
-data/project-pages/      pages projets
-components/              ui, elements, navbar, footer, animations, projets
+data/page-builder/**     contenu ET métadonnées des pages (renovation-, service-, zone-, blog-posts, landing-, static-pages)
+components/              ui, elements, navbar, footer, animations
 lib/seo                  helpers SEO
 seo/i18n-path.ts         maps de traduction des segments d'URL (source des canonical/hreflang) + ZONE_EN
 seo/schema/site.ts       identité (RBQ, adresse, avis) + builders.ts (GeneralContractor, Service, FAQ)
@@ -55,7 +54,7 @@ Le site migre de l'ancien système de pages statiques (`createStaticPage`, modul
 
 **`DESIGN.md` est la source unique** : tokens (couleurs, `--title-1…5`, `--r-control/card/panel`, durées), rôles (`text-lead`, `text-label`, `text-numeral`, `rounded-card`, `transition-ui`, `focus-ring`, `icon-pill`), états par composant. Titres via `<Heading variant>` uniquement (jamais de taille en `className` : tailwind-merge supprime l'interligne ; idem `text-lead`/`text-label` ne se combinent pas avec une couleur dans `cn()`). En-têtes de section via `SectionHeader`. Références du client : Dribbble « Construction Agency » et « NexaCargo » ; rigueur de système : Vercel Geist. Primaire `#253b2f` intouchable, jamais de doré ni de serif. `PRODUCT.md` décrit le registre/persona pour la skill `impeccable`.
 
-**Une composition par famille de page** (zone, rénovation, espace, matériau, à propos, processus, projets, hubs) : recettes dans `docs/redaction-web.md`. Le test `tests/duplicate-content.test.ts` interdit toute phrase ≥ 60 caractères partagée entre deux pages de même langue ; les FAQ génériques (licence, garantie) n'existent que sur l'accueil et à propos.
+**Une composition par famille de page** (zone, rénovation, à propos, processus, projets, hubs) : recettes dans `docs/redaction-web.md`. Le test `tests/duplicate-content.test.ts` interdit toute phrase ≥ 60 caractères partagée entre deux pages de même langue ; les FAQ génériques (licence, garantie) n'existent que sur l'accueil et à propos.
 
 **Rythme des sections** : `PageRenderer` alterne automatiquement fond de page ↔ `muted` (#edf1ec) avec un filet supérieur ; ne pas forcer `frame.surface` dans les données sauf besoin précis, et jamais de fond vert plein sur une section entière.
 

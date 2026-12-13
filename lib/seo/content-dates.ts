@@ -5,7 +5,7 @@ const DATES = contentDates as Record<string, string>;
 
 /**
  * Date (YYYY-MM-DD) du dernier commit de contenu pour un `path` de page builder
- * (ex. "/espaces/walk-in"). Générée au build par scripts/build-content-dates.mjs.
+ * (ex. "/zones/kirkland"). Générée au build par scripts/build-content-dates.mjs.
  * `undefined` si le path n'est pas daté (aucune date affichée → jamais inventée).
  */
 export function getContentDate(path: string): string | undefined {

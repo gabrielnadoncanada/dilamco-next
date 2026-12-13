@@ -10,7 +10,7 @@ import { cn } from "@/lib/utils";
 /**
  * Bascule FR/EN en pilule segmentée. `usePathname` (next-intl) renvoie le
  * pathname INTERNE sans préfixe de locale — pour une route dynamique c'est le
- * TEMPLATE (`/materiaux/[slug]`), pas le chemin concret. On passe donc
+ * TEMPLATE (`/zones/[slug]`), pas le chemin concret. On passe donc
  * `params` (useParams) pour que next-intl substitue les segments dynamiques.
  */
 export function LocaleSwitcher({ className }: { className?: string }) {

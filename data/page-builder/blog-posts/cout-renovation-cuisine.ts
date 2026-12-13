@@ -321,14 +321,9 @@ export const post: BlogPost = {
         description: "Ce qu'on fait, étape par étape",
       },
       {
-        title: "Cuisines sur mesure",
-        href: "/espaces/cuisine",
-        description: "Armoires, îlots et rangements",
-      },
-      {
-        title: "Comparatif des matériaux",
-        href: "/materiaux/comparatif",
-        description: "Contreplaqué, MDF, mélamine",
+        title: "Vérifier une licence RBQ",
+        href: "/blogue/verifier-licence-rbq-entrepreneur",
+        description: "Avant de signer avec un entrepreneur",
       },
       {
         title: "Nos réalisations",

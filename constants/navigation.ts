@@ -1,20 +1,12 @@
 import {
   Hammer,
-  LayoutGrid,
-  Ruler,
-  Wrench,
   Layers,
   Building2,
-  DoorOpen,
   Bath,
   ChefHat,
-  Shirt,
   Sofa,
   Briefcase,
   HardHat,
-  ScanSearch,
-  Palette,
-  Settings2,
   Info,
   MapPin,
   Droplets,
@@ -97,7 +89,7 @@ export const MAIN_NAV: MenuItem[] = [
           },
           {
             label: "Commercial",
-            url: "/espaces/commercial/",
+            url: "/services/renovation/commercial/",
             icon: Briefcase,
             description: "Bureaux, commerces et améliorations locatives.",
           },
@@ -188,83 +180,6 @@ export const MAIN_NAV: MenuItem[] = [
     url: "/projets/",
   },
   {
-    title: "Armoires sur mesure",
-    groups: [
-      {
-        title: "Espaces sur mesure",
-        links: [
-          {
-            label: "Cuisine sur mesure",
-            url: "/espaces/cuisine/",
-            icon: ChefHat,
-            description: "Armoires et cuisine sur mesure, intégrées au chantier.",
-          },
-          {
-            label: "Salle de bain & vanités",
-            url: "/espaces/salle-de-bain/",
-            icon: Bath,
-            description: "Vanités sur mesure, posées avec la plomberie.",
-          },
-          {
-            label: "Walk-in & rangement",
-            url: "/espaces/walk-in/",
-            icon: DoorOpen,
-          },
-          {
-            label: "Salle de lavage",
-            url: "/espaces/salle-de-lavage/",
-            icon: Shirt,
-          },
-          {
-            label: "Aménagement de sous-sol",
-            url: "/espaces/sous-sol/",
-            icon: Sofa,
-            description: "Cinéma maison, bar, cave à vin et bibliothèque sur mesure.",
-          },
-          {
-            label: "Tous les espaces",
-            url: "/espaces/",
-            icon: LayoutGrid,
-          },
-        ],
-      },
-      {
-        title: "Méthode et matériaux",
-        links: [
-          {
-            label: "Design",
-            url: "/services/design/",
-            icon: Ruler,
-          },
-          {
-            label: "Fabrication",
-            url: "/services/fabrication/",
-            icon: Settings2,
-            description: "Vos armoires produites par notre usine partenaire.",
-          },
-          {
-            label: "Installation",
-            url: "/services/installation/",
-            icon: Wrench,
-            description: "Pose, ajustement des portes et retouches à la livraison.",
-          },
-          {
-            label: "Matériaux",
-            url: "/materiaux/",
-            icon: Palette,
-            description: "Contreplaqué, quincaillerie, finis et comparatif.",
-          },
-          {
-            label: "Comparatif des matériaux",
-            url: "/materiaux/comparatif/",
-            icon: ScanSearch,
-            description: "Comparer selon usage, entretien et durabilité.",
-          },
-        ],
-      },
-    ],
-  },
-  {
     title: "À propos",
     groups: [
       {
@@ -315,6 +230,7 @@ export const FOOTER_NAV: FooterNavSection[] = [
         url: "/services/renovation/portes-et-fenetres/",
       },
       { text: "Toiture", url: "/services/renovation/toiture/" },
+      { text: "Commercial", url: "/services/renovation/commercial/" },
     ],
   },
   {
@@ -330,18 +246,9 @@ export const FOOTER_NAV: FooterNavSection[] = [
     ],
   },
   {
-    title: "Armoires",
-    links: [
-      { text: "Cuisines", url: "/espaces/cuisine/" },
-      { text: "Vanités", url: "/espaces/salle-de-bain/" },
-      { text: "Walk-in", url: "/espaces/walk-in/" },
-      { text: "Matériaux", url: "/materiaux/" },
-      { text: "Projets", url: "/projets/" },
-    ],
-  },
-  {
     title: "À propos",
     links: [
+      { text: "Projets", url: "/projets/" },
       { text: "Notre approche", url: "/a-propos/" },
       { text: "Processus", url: "/processus/" },
       { text: "Blogue", url: "/blogue/" },

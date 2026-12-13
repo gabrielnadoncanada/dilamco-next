@@ -20,15 +20,6 @@ export const pageTemplateRegistry: PageTemplateRegistry = {
       <BuilderPageTemplate data={page} blockRegistry={blockRegistry} />
     ),
   },
-  spaces: {
-    blockRegistry,
-    render: (page) => (
-      <ServiceBuilderPageTemplate
-        data={page}
-        blockRegistry={blockRegistry}
-      />
-    ),
-  },
   services: {
     blockRegistry,
     render: (page) => (

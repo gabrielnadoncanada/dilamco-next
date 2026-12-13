@@ -1,20 +1,12 @@
 import {
   Hammer,
-  LayoutGrid,
-  Ruler,
-  Wrench,
   Layers,
   Building2,
-  DoorOpen,
   Bath,
   ChefHat,
-  Shirt,
   Sofa,
   Briefcase,
   HardHat,
-  ScanSearch,
-  Palette,
-  Settings2,
   Info,
   MapPin,
   Droplets,
@@ -97,7 +89,7 @@ export const MAIN_NAV_EN: MenuItem[] = [
           },
           {
             label: "Commercial",
-            url: "/espaces/commercial/",
+            url: "/services/renovation/commercial/",
             icon: Briefcase,
             description: "Offices, retail and tenant improvements.",
           },
@@ -188,83 +180,6 @@ export const MAIN_NAV_EN: MenuItem[] = [
     url: "/projets/",
   },
   {
-    title: "Custom cabinetry",
-    groups: [
-      {
-        title: "Custom spaces",
-        links: [
-          {
-            label: "Custom kitchens",
-            url: "/espaces/cuisine/",
-            icon: ChefHat,
-            description: "Custom cabinets and kitchens, integrated with the job site.",
-          },
-          {
-            label: "Bathrooms & vanities",
-            url: "/espaces/salle-de-bain/",
-            icon: Bath,
-            description: "Custom vanities, installed with the plumbing.",
-          },
-          {
-            label: "Walk-in & storage",
-            url: "/espaces/walk-in/",
-            icon: DoorOpen,
-          },
-          {
-            label: "Laundry room",
-            url: "/espaces/salle-de-lavage/",
-            icon: Shirt,
-          },
-          {
-            label: "Basement fit-out",
-            url: "/espaces/sous-sol/",
-            icon: Sofa,
-            description: "Home theatre, bar, wine cellar and custom built-ins.",
-          },
-          {
-            label: "All spaces",
-            url: "/espaces/",
-            icon: LayoutGrid,
-          },
-        ],
-      },
-      {
-        title: "Method and materials",
-        links: [
-          {
-            label: "Design",
-            url: "/services/design/",
-            icon: Ruler,
-          },
-          {
-            label: "Fabrication",
-            url: "/services/fabrication/",
-            icon: Settings2,
-            description: "Your cabinets built by our partner factory.",
-          },
-          {
-            label: "Installation",
-            url: "/services/installation/",
-            icon: Wrench,
-            description: "Install, door adjustment and touch-ups at hand-over.",
-          },
-          {
-            label: "Materials",
-            url: "/materiaux/",
-            icon: Palette,
-            description: "Plywood, hardware, finishes and comparison.",
-          },
-          {
-            label: "Materials comparison",
-            url: "/materiaux/comparatif/",
-            icon: ScanSearch,
-            description: "Compare by use, upkeep and durability.",
-          },
-        ],
-      },
-    ],
-  },
-  {
     title: "About",
     groups: [
       {
@@ -312,6 +227,7 @@ export const FOOTER_NAV_EN: FooterNavSection[] = [
         url: "/services/renovation/portes-et-fenetres/",
       },
       { text: "Roofing", url: "/services/renovation/toiture/" },
+      { text: "Commercial", url: "/services/renovation/commercial/" },
     ],
   },
   {
@@ -327,18 +243,9 @@ export const FOOTER_NAV_EN: FooterNavSection[] = [
     ],
   },
   {
-    title: "Cabinetry",
-    links: [
-      { text: "Kitchens", url: "/espaces/cuisine/" },
-      { text: "Vanities", url: "/espaces/salle-de-bain/" },
-      { text: "Walk-in", url: "/espaces/walk-in/" },
-      { text: "Materials", url: "/materiaux/" },
-      { text: "Projects", url: "/projets/" },
-    ],
-  },
-  {
     title: "About",
     links: [
+      { text: "Projects", url: "/projets/" },
       { text: "Our approach", url: "/a-propos/" },
       { text: "Process", url: "/processus/" },
       { text: "Blog", url: "/blogue/" },

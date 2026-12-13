@@ -46,64 +46,6 @@ export const page: PageTemplateData = {
     },
 
     {
-      id: "categories",
-      content: {
-        type: "grid",
-        variant: "image-cards-slider-lightbox",
-        props: {
-          heading: "Voir les projets par type de pièce",
-          items: [
-            {
-              title: "Cuisines",
-              href: "/projets/cuisine",
-              footerCtaLabel: "Voir les cuisines",
-              image: {
-                src: "/images/generated/spaces/espaces-card-cuisine-01.webp",
-                alt: "Projets de rénovation de cuisine",
-              },
-            },
-            {
-              title: "Salles de bain & vanités",
-              href: "/projets/salle-de-bain",
-              footerCtaLabel: "Voir les salles de bain",
-              image: {
-                src: "/images/generated/spaces/espaces-card-bath-01.webp",
-                alt: "Projets de rénovation de salle de bain",
-              },
-            },
-            {
-              title: "Walk-in & rangement",
-              href: "/projets/walk-in",
-              footerCtaLabel: "Voir les walk-in",
-              image: {
-                src: "/images/generated/spaces/espaces-card-walkin-01.webp",
-                alt: "Projets de walk-in et de rangement",
-              },
-            },
-            {
-              title: "Salles de lavage",
-              href: "/projets/salle-de-lavage",
-              footerCtaLabel: "Voir les salles de lavage",
-              image: {
-                src: "/images/generated/spaces/espaces-card-laundry-01.webp",
-                alt: "Projets de salle de lavage",
-              },
-            },
-            {
-              title: "Commercial",
-              href: "/projets/commercial",
-              footerCtaLabel: "Voir le commercial",
-              image: {
-                src: "/images/generated/spaces/espaces-card-commercial-01.webp",
-                alt: "Projets d'aménagement commercial",
-              },
-            },
-          ],
-        },
-      },
-    },
-
-    {
       id: "galerie",
       content: {
         type: "grid",

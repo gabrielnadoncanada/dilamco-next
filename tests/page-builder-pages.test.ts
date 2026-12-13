@@ -20,18 +20,6 @@ import { validateTemplatePage } from "@/features/page-builder/page/validate-temp
 import type { PageTemplateData } from "@/features/page-builder";
 import { getStaticPage, type StaticPageKey } from "@/data/page-builder/static-pages";
 import {
-  PUBLIC_SPACE_PAGE_SLUGS,
-  getSpacePageBySlug,
-} from "@/data/page-builder/space-pages";
-import {
-  PUBLIC_MATERIAL_PAGE_SLUGS,
-  getMaterialPageBySlug,
-} from "@/data/page-builder/material-pages";
-import {
-  PUBLIC_SERVICE_PAGE_SLUGS,
-  getServicePageBySlug,
-} from "@/data/page-builder/service-pages";
-import {
   PUBLIC_RENOVATION_PAGE_TYPES,
   getRenovationPageByType,
 } from "@/data/page-builder/renovation-pages";
@@ -56,10 +44,8 @@ import { BLOG_SLUG_EN, ZONE_EN } from "@/seo/i18n-path";
 // tard et bien moins lisiblement.
 const STATIC_KEYS: StaticPageKey[] = [
   "home",
-  "espaces",
   "a-propos",
   "contact",
-  "materiaux",
   "processus",
   "projets",
   "services",
@@ -85,9 +71,6 @@ function collect(
 
 const ENTRIES: Entry[] = [
   ...collect("static", STATIC_KEYS, (k, l) => getStaticPage(k as StaticPageKey, l)),
-  ...collect("espaces", PUBLIC_SPACE_PAGE_SLUGS, getSpacePageBySlug),
-  ...collect("materiaux", PUBLIC_MATERIAL_PAGE_SLUGS, getMaterialPageBySlug),
-  ...collect("services", PUBLIC_SERVICE_PAGE_SLUGS, getServicePageBySlug),
   ...collect(
     "services/renovation",
     PUBLIC_RENOVATION_PAGE_TYPES,
@@ -132,8 +115,15 @@ describe("pages page-builder", () => {
       if (meta.path !== "/") {
         expect(meta.title, `${label} contient « | Dilamco »`).not.toMatch(/\|\s*Dilamco/);
       }
-      // Plus aucun lien vers la boutique retirée.
-      expect(JSON.stringify(page)).not.toContain("/boutique");
+      // Plus aucun lien vers la boutique ni vers la section armoires retirées.
+      const json = JSON.stringify(page);
+      expect(json).not.toContain("/boutique");
+      expect(json, `${label} lie /espaces`).not.toMatch(/"\/espaces/);
+      expect(json, `${label} lie /materiaux`).not.toMatch(/"\/materiaux/);
+      expect(json, `${label} lie /projets/<pièce>`).not.toMatch(/"\/projets\//);
+      expect(json, `${label} lie un service armoires`).not.toMatch(
+        /"\/services\/(design|fabrication|installation)/,
+      );
     },
   );
 

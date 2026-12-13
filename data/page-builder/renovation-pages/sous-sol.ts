@@ -52,8 +52,8 @@ export const renovationSousSolPage: PageTemplateData = {
               variant: "primary",
             },
             {
-              label: "Voir les aménagements",
-              href: "/espaces/sous-sol",
+              label: "Voir nos réalisations",
+              href: "/projets",
               variant: "ghost",
             },
           ],
@@ -228,10 +228,10 @@ export const renovationSousSolPage: PageTemplateData = {
             },
             {
               kind: "text",
-              title: "Voir les aménagements",
+              title: "Sous-sol inondé ?",
               description:
-                "Cinéma, bar, cellier ou bureau : ce qu'un sous-sol peut devenir.",
-              href: "/espaces/sous-sol",
+                "On reconstruit après un dégât d'eau, avec votre assureur.",
+              href: "/services/renovation/apres-sinistre",
             },
             {
               kind: "text",

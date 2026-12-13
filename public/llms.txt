@@ -2,7 +2,7 @@
 
 > Entrepreneur général en rénovation résidentielle et commerciale dans l'Ouest-de-l'Île de Montréal, le Grand Montréal, Laval et Vaudreuil-Soulanges. Licence RBQ 8306-0806-27 (valide, délivrée le 2004-09-07), en activité depuis 2004. Basé à Pierrefonds-Roxboro (18625 rue Larocque, H9K 1P1). Téléphone : 514-820-0773. Courriel : info@dilamco.com.
 
-Dilamco (raison sociale 9139-1250 Québec inc., aussi connu sous « Dilamco Construction ») agit comme entrepreneur général unique : estimation gratuite, soumission détaillée, contrat écrit avec échéancier, permis municipaux, coordination de tous les corps de métier, inspection et garantie de travaux. Division armoires sur mesure intégrée (armoires fabriquées pour Dilamco par une usine partenaire, installées par ses équipes).
+Dilamco (raison sociale 9139-1250 Québec inc., aussi connu sous « Dilamco Construction ») agit comme entrepreneur général unique : estimation gratuite, soumission détaillée, contrat écrit avec échéancier, permis municipaux, coordination de tous les corps de métier, inspection et garantie de travaux. Les armoires et comptoirs d'une cuisine ou d'une salle de bain rénovée sont fournis dans le même contrat (sous-catégorie RBQ 12).
 
 ## Licence RBQ : travaux autorisés
 
@@ -20,9 +20,9 @@ Registre de la RBQ, consulté le 2026-11-24. Cautionnement de licence de 40 000 
 - [Agrandissement de maison](https://dilamco.com/services/renovation/agrandissement-de-maison)
 - [Rénovation de plancher](https://dilamco.com/services/renovation/plancher)
 - [Portes et fenêtres](https://dilamco.com/services/renovation/portes-et-fenetres)
+- [Toiture](https://dilamco.com/services/renovation/toiture)
 - [Reconstruction après sinistre (dégât d'eau, feu)](https://dilamco.com/services/renovation/apres-sinistre)
-- [Aménagement commercial](https://dilamco.com/espaces/commercial)
-- [Armoires et cuisines sur mesure](https://dilamco.com/espaces)
+- [Rénovation et aménagement commercial](https://dilamco.com/services/renovation/commercial)
 
 ## Zones desservies
 

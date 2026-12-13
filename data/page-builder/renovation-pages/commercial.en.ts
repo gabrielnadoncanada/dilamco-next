@@ -1,24 +1,26 @@
 import type { PageTemplateData } from "@/features/page-builder";
 import { SITE } from "@/seo/schema/site";
 
-export const commercialPageEn: PageTemplateData = {
-  template: "spaces",
+export const renovationCommercialPageEn: PageTemplateData = {
+  template: "services",
   metadata: {
     title: "Commercial construction and fit-outs in Montréal",
     description:
       "Commercial construction and fit-outs in Montréal: offices, retail, leasehold improvements and multi-unit buildings, by a licensed general contractor.",
-    path: "/espaces/commercial",
+    path: "/services/renovation/commercial",
     ogAlt: "Dilamco commercial construction and fit-outs",
   },
   breadcrumbs: [
     { name: "Home", url: SITE.url + "/" },
-    { name: "Commercial", url: SITE.url + "/espaces/commercial" },
+    { name: "Services", url: SITE.url + "/services" },
+    { name: "Renovation", url: SITE.url + "/services/renovation" },
+    { name: "Commercial", url: SITE.url + "/services/renovation/commercial" },
   ],
   service: {
     name: "Commercial construction and fit-outs",
     description:
       "Renovation and fit-out of offices, retail spaces and multi-unit buildings, leasehold improvements and built-in cabinetry, by a licensed general contractor (RBQ).",
-    url: SITE.url + "/espaces/commercial",
+    url: SITE.url + "/services/renovation/commercial",
     serviceType: "Commercial construction and fit-outs",
   },
   blocks: [
@@ -40,7 +42,7 @@ export const commercialPageEn: PageTemplateData = {
             },
             {
               label: "See our work",
-              href: "/projets/commercial",
+              href: "/projets",
               variant: "ghost",
             },
           ],
@@ -87,8 +89,7 @@ export const commercialPageEn: PageTemplateData = {
                 src: "/images/generated/spaces/space-commercial-project-01.webp",
                 alt: "Commercial unit delivered ready to occupy in downtown Montréal",
               },
-              caption: "See this project",
-              href: "/projets/commercial/amenagement-sur-mesure-bureau-centre-ville-montreal",
+              caption: "Montréal",
             },
             {
               kind: "image",
@@ -194,7 +195,7 @@ export const commercialPageEn: PageTemplateData = {
             },
             {
               label: "See our work",
-              href: "/projets/commercial",
+              href: "/projets",
               variant: "ghost",
             },
           ],

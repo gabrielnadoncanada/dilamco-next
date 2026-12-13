@@ -3,10 +3,8 @@ import type { AppLocale } from "@/i18n/routing";
 
 // --- Sources FR (existantes) ---
 import { page as home } from "./home";
-import { page as espaces } from "./espaces";
 import { page as aPropos } from "./a-propos";
 import { page as contact } from "./contact";
-import { page as materiaux } from "./materiaux";
 import { page as processus } from "./processus";
 import { page as projets } from "./projets";
 import { page as services } from "./services";
@@ -16,10 +14,8 @@ import { renovationPage as servicesRenovation } from "@/data/page-builder/servic
 
 // --- Traductions EN ---
 import { pageEn as homeEn } from "./home.en";
-import { pageEn as espacesEn } from "./espaces.en";
 import { pageEn as aProposEn } from "./a-propos.en";
 import { pageEn as contactEn } from "./contact.en";
-import { pageEn as materiauxEn } from "./materiaux.en";
 import { pageEn as processusEn } from "./processus.en";
 import { pageEn as projetsEn } from "./projets.en";
 import { pageEn as servicesEn } from "./services.en";
@@ -29,10 +25,8 @@ import { renovationPageEn as servicesRenovationEn } from "@/data/page-builder/se
 
 const fr = {
   home,
-  espaces,
   "a-propos": aPropos,
   contact,
-  materiaux,
   processus,
   projets,
   services,
@@ -43,10 +37,8 @@ const fr = {
 
 const en: Partial<Record<keyof typeof fr, PageTemplateData>> = {
   home: homeEn,
-  espaces: espacesEn,
   "a-propos": aProposEn,
   contact: contactEn,
-  materiaux: materiauxEn,
   processus: processusEn,
   projets: projetsEn,
   services: servicesEn,

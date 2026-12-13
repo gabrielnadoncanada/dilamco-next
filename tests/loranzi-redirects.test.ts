@@ -23,13 +23,13 @@ describe("loranziRedirect", () => {
     for (const path of [
       "/",
       "/en",
-      "/espaces/cuisine",
-      "/en/spaces/kitchen",
       "/services/renovation/cuisine",
+      "/en/services/renovation/kitchen",
+      "/services/renovation/commercial",
       "/blogue/cout-renovation-cuisine",
-      "/projets/cuisine/cuisine-sur-mesure-laval",
-      "/espaces/salle-de-bain",
-      "/espaces/walk-in",
+      "/projets",
+      "/zones/rive-sud",
+      "/en/areas/south-shore",
       "/contact",
     ]) {
       expect(loranziRedirect(path)).toBeNull();

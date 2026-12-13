@@ -240,7 +240,7 @@ export const renovationSalleDeBainPageEn: PageTemplateData = {
               title: "See more bathrooms",
               description:
                 "Curbless showers, double vanities and bathroom storage.",
-              href: "/espaces/salle-de-bain",
+              href: "/projets",
             },
           ],
         },

@@ -138,7 +138,7 @@ export function localBusinessJsonLd(locale?: SchemaLocale): JsonLd {
       "Reconstruction après sinistre",
       "Réfection de toiture",
       "Remplacement de portes et fenêtres",
-      "Armoires sur mesure",
+      "Rénovation commerciale",
     ],
     // sameAs dupliqué sur le LocalBusiness (Google recommande le cross-référencement GBP).
     sameAs: SITE.sameAs,

@@ -4,7 +4,7 @@ const redirectRules = [
   // Boutique (caissons en stock) : redirigée vers Loranzi (loranzi.com) le
   // 2026-11-26. Voir lib/loranzi-redirects.ts, appliqué
   // par middleware.ts (une règle par produit : trop pour next.config).
-  { source: "/landing/alto", destination: "/espaces/walk-in" },
+  { source: "/landing/alto", destination: "/services/renovation" },
 
   // Legacy language / home pages
   // NB: pas de règle "/en" -> "/" : /en est désormais la vraie home anglaise.
@@ -15,8 +15,8 @@ const redirectRules = [
   // Contact / about
   { source: "/en/contact-us", destination: "/en/contact" },
   { source: "/about-us", destination: "/a-propos" },
-  { source: "/en/about-us", destination: "/en/a-propos" },
-  { source: "/en/about-us.aspx", destination: "/en/a-propos" },
+  { source: "/en/about-us", destination: "/en/about" },
+  { source: "/en/about-us.aspx", destination: "/en/about" },
   { source: "/fr/a-propos", destination: "/a-propos" },
 
   // Récupération de backlinks — anciennes pages .aspx encore liées mais en 404.
@@ -29,22 +29,22 @@ const redirectRules = [
   { source: "/en/faqs.aspx", destination: "/en/contact" },
   { source: "/fr/faqs.aspx", destination: "/contact" },
   { source: "/en/news.aspx", destination: "/en" },
-  { source: "/fr/disaster-recovery.aspx", destination: "/services/renovation" },
-  { source: "/fr/commercial.aspx", destination: "/espaces/commercial" },
+  { source: "/fr/disaster-recovery.aspx", destination: "/services/renovation/apres-sinistre" },
+  { source: "/fr/commercial.aspx", destination: "/services/renovation/commercial" },
 
   // Main projects / portfolio
   { source: "/projects", destination: "/projets" },
-  { source: "/en/past-projects.aspx", destination: "/en/projets" },
+  { source: "/en/past-projects.aspx", destination: "/en/projects" },
   { source: "/fr/projets-accomplis.aspx", destination: "/projets" },
 
   // Project category: wardrobes / walk-ins
   {
     source: "/en/projects/category/wardrobes-and-walk-ins",
-    destination: "/en/espaces/walk-in",
+    destination: "/en/services/renovation",
   },
   {
     source: "/en/projects/category/wardrobes-and-walk-ins/feed",
-    destination: "/en/espaces/walk-in",
+    destination: "/en/services/renovation",
   },
 
   // Old project detail pages -> closest current hub
@@ -60,15 +60,15 @@ const redirectRules = [
   // Closets / cabinets
   {
     source: "/custom-cabinets-closets",
-    destination: "/espaces/walk-in",
+    destination: "/services/renovation",
   },
   {
     source: "/en/custom-cabinets-closets",
-    destination: "/en/espaces/walk-in",
+    destination: "/en/services/renovation",
   },
   {
     source: "/fr/armoires-placards-sur-mesure",
-    destination: "/espaces/walk-in",
+    destination: "/services/renovation",
   },
 
   // Residential renovation generic
@@ -145,86 +145,36 @@ const redirectRules = [
     destination: "/en/services/renovation/home-extension",
   },
 
-  // Anciennes URLs EN matériaux avec slug FR -> nouveau slug EN traduit
-  // (contreplaque->plywood…). mdf et melamine inchangés (pas de redirect).
-  {
-    source: "/en/materials/contreplaque",
-    destination: "/en/materials/plywood",
-  },
-  {
-    source: "/en/materials/bois-massif",
-    destination: "/en/materials/solid-wood",
-  },
-  {
-    source: "/en/materials/comparatif",
-    destination: "/en/materials/comparison",
-  },
-  {
-    source: "/en/materials/couleurs",
-    destination: "/en/materials/colours",
-  },
-  {
-    source: "/en/materials/quincaillerie",
-    destination: "/en/materials/hardware",
-  },
-
-  // Anciennes URLs EN projets avec slug FR -> nouveau slug EN traduit.
-  {
-    source: "/en/projects/bathroom/vanite-sur-mesure-laval",
-    destination: "/en/projects/bathroom/custom-vanity-laval",
-  },
-  {
-    source: "/en/projects/kitchen/cuisine-sur-mesure-montreal",
-    destination: "/en/projects/kitchen/custom-kitchen-montreal",
-  },
-  {
-    source: "/en/projects/kitchen/cuisine-sur-mesure-pierrefonds",
-    destination: "/en/projects/kitchen/custom-kitchen-pierrefonds",
-  },
-  {
-    source: "/en/projects/kitchen/cuisine-sur-mesure-plateau-mont-royal",
-    destination: "/en/projects/kitchen/custom-kitchen-plateau-mont-royal",
-  },
-  {
-    source: "/en/projects/kitchen/cuisine-sur-mesure-rive-sud",
-    destination: "/en/projects/kitchen/custom-kitchen-south-shore",
-  },
-  {
-    source:
-      "/en/projects/commercial/amenagement-sur-mesure-bureau-centre-ville-montreal",
-    destination: "/en/projects/commercial/custom-office-downtown-montreal",
-  },
-
-  // Doors / windows -> no exact page in new sitemap, closest renovation hub
+  // Doors / windows -> page portes et fenêtres
   {
     source: "/residential/doors-windows",
-    destination: "/services/renovation",
+    destination: "/services/renovation/portes-et-fenetres",
   },
   {
     source: "/en/residential/doors-windows",
-    destination: "/en/services/renovation",
+    destination: "/en/services/renovation/windows-and-doors",
   },
   {
     source: "/fr/residentiel/portes-fenetres",
-    destination: "/services/renovation",
+    destination: "/services/renovation/portes-et-fenetres",
   },
 
   // Commercial
   {
     source: "/commercial-construction-renovation",
-    destination: "/espaces/commercial",
+    destination: "/services/renovation/commercial",
   },
   {
     source: "/en/commercial-construction-renovation",
-    destination: "/en/espaces/commercial",
+    destination: "/en/services/renovation/commercial",
   },
   {
     source: "/en/commercial.aspx",
-    destination: "/en/espaces/commercial",
+    destination: "/en/services/renovation/commercial",
   },
   {
     source: "/fr/construction-renovation-commerciale",
-    destination: "/espaces/commercial",
+    destination: "/services/renovation/commercial",
   },
 
   // Localized legacy path
@@ -266,7 +216,7 @@ const redirectRules = [
   },
   {
     source: "/spaces",
-    destination: "/espaces/cuisine",
+    destination: "/services/renovation",
   },
   {
     source: "/realisation/harmonie-blanche",
@@ -278,20 +228,20 @@ const redirectRules = [
   },
   {
     source: "/space/salles-de-bain",
-    destination: "/espaces/salle-de-bain",
+    destination: "/services/renovation/salle-de-bain",
   },
   {
     source: "/space/garde-robes-et-walk-ins",
-    destination: "/espaces/walk-in",
+    destination: "/services/renovation",
   },
   // Anciennes catégories /space/* encore vues dans Search Console
   {
     source: "/space/cuisines",
-    destination: "/espaces/cuisine",
+    destination: "/services/renovation/cuisine",
   },
   {
     source: "/space/salles-de-lavage",
-    destination: "/espaces/salle-de-lavage",
+    destination: "/services/renovation",
   },
   // Anciennes pages boutique /collections (supprimées : remplacées par les
   // collections unifiées /armoires-cuisine, /vanites…) -> pilier cuisine.
@@ -310,6 +260,83 @@ const redirectRules = [
   {
     source: "/en/shop/collections/:slug*",
     destination: "/en/shop/kitchen-cabinets",
+  },
+
+  // Section armoires retirée le 2026-12-13 (repositionnement entrepreneur
+  // général) : espaces, matériaux, design/fabrication/installation et fiches
+  // projets « cuisine sur mesure » -> page de rénovation la plus proche.
+  // Les règles précises passent avant les attrape-tout.
+  { source: "/espaces", destination: "/services/renovation" },
+  { source: "/espaces/cuisine", destination: "/services/renovation/cuisine" },
+  {
+    source: "/espaces/salle-de-bain",
+    destination: "/services/renovation/salle-de-bain",
+  },
+  { source: "/espaces/sous-sol", destination: "/services/renovation/sous-sol" },
+  {
+    source: "/espaces/commercial",
+    destination: "/services/renovation/commercial",
+  },
+  { source: "/espaces/:path*", destination: "/services/renovation" },
+  { source: "/en/spaces", destination: "/en/services/renovation" },
+  {
+    source: "/en/spaces/kitchen",
+    destination: "/en/services/renovation/kitchen",
+  },
+  {
+    source: "/en/spaces/bathroom",
+    destination: "/en/services/renovation/bathroom",
+  },
+  {
+    source: "/en/spaces/basement",
+    destination: "/en/services/renovation/basement",
+  },
+  {
+    source: "/en/spaces/commercial",
+    destination: "/en/services/renovation/commercial",
+  },
+  { source: "/en/spaces/:path*", destination: "/en/services/renovation" },
+  { source: "/en/espaces/:path*", destination: "/en/services/renovation" },
+  { source: "/materiaux", destination: "/services/renovation/cuisine" },
+  { source: "/materiaux/:path*", destination: "/services/renovation/cuisine" },
+  { source: "/en/materials", destination: "/en/services/renovation/kitchen" },
+  {
+    source: "/en/materials/:path*",
+    destination: "/en/services/renovation/kitchen",
+  },
+  {
+    source: "/services/:slug(design|fabrication|installation)",
+    destination: "/services/renovation/cuisine",
+  },
+  {
+    source: "/en/services/:slug(design|fabrication|installation)",
+    destination: "/en/services/renovation/kitchen",
+  },
+  { source: "/projets/cuisine/:path*", destination: "/services/renovation/cuisine" },
+  {
+    source: "/projets/salle-de-bain/:path*",
+    destination: "/services/renovation/salle-de-bain",
+  },
+  {
+    source: "/projets/commercial/:path*",
+    destination: "/services/renovation/commercial",
+  },
+  { source: "/projets/:path+", destination: "/projets" },
+  {
+    source: "/en/projects/kitchen/:path*",
+    destination: "/en/services/renovation/kitchen",
+  },
+  {
+    source: "/en/projects/bathroom/:path*",
+    destination: "/en/services/renovation/bathroom",
+  },
+  {
+    source: "/en/projects/commercial/:path*",
+    destination: "/en/services/renovation/commercial",
+  },
+  {
+    source: "/en/projects/:path+",
+    destination: "/en/projects",
   },
 
   // Filet de sécurité : toute ancienne fiche /realisation/* -> hub projets
@@ -429,11 +456,6 @@ const nextConfig = {
         destination: "https://dilamco.com/:path*",
         permanent: true,
       },
-      // FR est servi sans préfixe (localePrefix "as-needed") : next-intl redirige
-      // /fr/... en 307 (temporaire), et Google garde ces URL indexées. On force
-      // une 308 permanente ici, avant le middleware.
-      { source: "/fr", destination: "/", permanent: true },
-      { source: "/fr/:path*", destination: "/:path*", permanent: true },
       // Site frère retiré : entrepreneurgeneralmontreal.com fondu dans dilamco.
       // Audit backlinks 2026-06-28 : il portait 146 liens de navigation sitewide
       // (concentration anormale) sans valeur propre (36 backlinks, spam score 50).
@@ -466,7 +488,14 @@ const nextConfig = {
         destination: "https://g.page/r/CSNoRO8NxEUQEBM/review",
         permanent: false,
       },
+      // Règles précises AVANT le générique /fr/:path* : sinon les anciennes
+      // pages /fr/*.aspx (backlinks) étaient réécrites en /*.aspx -> 404.
       ...expandRedirects(redirectRules),
+      // FR est servi sans préfixe (localePrefix "as-needed") : next-intl redirige
+      // /fr/... en 307 (temporaire), et Google garde ces URL indexées. On force
+      // une 308 permanente ici, avant le middleware.
+      { source: "/fr", destination: "/", permanent: true },
+      { source: "/fr/:path*", destination: "/:path*", permanent: true },
     ];
   },
 };

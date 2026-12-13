@@ -2,29 +2,7 @@
 
 import type { ComponentProps, ReactNode } from "react";
 import { Link } from "@/i18n/navigation";
-import {
-  SPACE_EN,
-  MATERIAL_EN,
-  RENOVATION_EN,
-  PROJECT_SLUG_EN,
-  ZONE_EN,
-  BLOG_SLUG_EN,
-} from "@/seo/i18n-path";
-
-// Templates explicites par espace (valeur traduite via routing.ts).
-const SPACE_TEMPLATES = Object.keys(SPACE_EN).flatMap((s) => [
-  `/espaces/${s}`,
-  `/projets/${s}`,
-]);
-
-// Templates littéraux par projet (slug traduit via routing.ts). Énumérés car
-// routing.ts ne déclare que les valeurs littérales : un [slug] générique ne
-// serait pas résolu par next-intl. Clé = `${espace FR}/${slug FR}`.
-const PROJECT_TEMPLATES = Object.keys(PROJECT_SLUG_EN).map((k) => `/projets/${k}`);
-
-// Templates littéraux par matériau (slug traduit via routing.ts) : doivent
-// gagner le match avant un éventuel générique, comme les espaces.
-const MATERIAL_TEMPLATES = Object.keys(MATERIAL_EN).map((m) => `/materiaux/${m}`);
+import { RENOVATION_EN, ZONE_EN, BLOG_SLUG_EN } from "@/seo/i18n-path";
 
 // Templates littéraux par type de rénovation (slug traduit via routing.ts).
 // Énumérés (pas de générique [type]) car routing.ts ne déclare que les valeurs
@@ -40,17 +18,10 @@ const ZONE_TEMPLATES = Object.keys(ZONE_EN).map((z) => `/zones/${z}`);
 const BLOG_TEMPLATES = Object.keys(BLOG_SLUG_EN).map((s) => `/blogue/${s}`);
 
 // Pathnames internes connus (doivent rester synchronisés avec i18n/routing.ts).
-// Les plus spécifiques (espaces) en premier pour gagner le match.
 const TEMPLATES = [
   "/",
-  ...PROJECT_TEMPLATES,
-  ...SPACE_TEMPLATES,
-  "/espaces",
   "/projets",
-  "/materiaux",
-  ...MATERIAL_TEMPLATES,
   "/services",
-  "/services/[slug]",
   "/services/renovation",
   ...RENOVATION_TEMPLATES,
   "/zones",
@@ -68,8 +39,8 @@ const TEMPLATES = [
 
 type IntlHref = ComponentProps<typeof Link>["href"];
 
-// Convertit un chemin concret ("/espaces/cuisine") en href typé next-intl
-// ({ pathname: "/espaces/[space]", params: { space: "cuisine" } }).
+// Convertit un chemin concret ("/zones/rive-sud") en href typé next-intl
+// (template littéral, ou { pathname, params } pour un template dynamique).
 // Renvoie null si aucun template ne correspond (lien externe/inconnu).
 function toIntlHref(path: string): IntlHref | null {
   const clean = (path.split(/[?#]/)[0] || "/").replace(/\/+$/, "") || "/";

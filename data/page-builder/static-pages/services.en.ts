@@ -36,9 +36,9 @@ export const pageEn: PageTemplateData = {
         type: "hero",
         variant: "centered",
         props: {
-          heading: "Residential and commercial renovation, plus custom cabinets",
+          heading: "Residential and commercial renovation by a general contractor",
           description:
-            "A licensed general contractor renovates your rooms and supplies your cabinets, under the same contract.",
+            "Permits, trades and schedule coordinated by one licensed contractor, under one contract.",
           actions: [
             {
               label: "Free estimate",
@@ -152,7 +152,7 @@ export const pageEn: PageTemplateData = {
             },
             {
               title: "Commercial fit-out",
-              href: "/espaces/commercial",
+              href: "/services/renovation/commercial",
               description:
                 "We fit out offices and storefronts, under RBQ category 1.3.",
               image: {
@@ -160,39 +160,6 @@ export const pageEn: PageTemplateData = {
                 alt: "Commercial fit-out delivered ready to occupy",
               },
               footerCtaLabel: "See commercial",
-            },
-            {
-              title: "Cabinet design",
-              href: "/services/design",
-              description:
-                "We draw your cabinets and choose the finishes with you.",
-              image: {
-                src: "/images/generated/services/service-design-hero-01.webp",
-                alt: "Custom cabinet design session",
-              },
-              footerCtaLabel: "See the design",
-            },
-            {
-              title: "Cabinet production",
-              href: "/services/fabrication",
-              description:
-                "Your cabinets are produced by our partner factory.",
-              image: {
-                src: "/images/generated/services/service-fabrication-hero-01.webp",
-                alt: "Custom cabinet boxes and fronts",
-              },
-              footerCtaLabel: "See production",
-            },
-            {
-              title: "Installation",
-              href: "/services/installation",
-              description:
-                "We set the cabinets, align the doors and hook everything up.",
-              image: {
-                src: "/images/generated/services/service-installation-hero-01.webp",
-                alt: "Custom cabinets installed during a renovation",
-              },
-              footerCtaLabel: "See the installation",
             },
           ],
         },

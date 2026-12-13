@@ -13,22 +13,12 @@ function splitLocale(path) {
 // Traduction des segments pour l'EN (synchronisé avec i18n/routing.ts).
 const EN_SEGMENT = {
   blogue: "blog",
-  espaces: "spaces",
   projets: "projects",
-  materiaux: "materials",
   "a-propos": "about",
   processus: "process",
   "politique-de-confidentialite": "privacy-policy",
   "conditions-dutilisation": "terms-of-use",
   zones: "areas",
-};
-const SPACE_EN = {
-  cuisine: "kitchen",
-  "salle-de-bain": "bathroom",
-  "walk-in": "walk-in",
-  "salle-de-lavage": "laundry-room",
-  "sous-sol": "basement",
-  commercial: "commercial",
 };
 const RENOVATION_EN = {
   cuisine: "kitchen",
@@ -39,59 +29,25 @@ const RENOVATION_EN = {
   "apres-sinistre": "water-damage",
   "portes-et-fenetres": "windows-and-doors",
   toiture: "roofing",
+  commercial: "commercial",
 };
-const MATERIAL_EN = {
-  contreplaque: "plywood",
-  "bois-massif": "solid-wood",
-  comparatif: "comparison",
-  couleurs: "colours",
-  quincaillerie: "hardware",
-  mdf: "mdf",
-  melamine: "melamine",
-};
-// Hubs de projets « coquilles » (moins de 3 réalisations) : noindex + hors sitemap.
-// À garder synchronisé avec app/[locale]/projets/[space]/page.tsx (règle projects.length >= 3).
-// Seul /projets/cuisine (≥ 3 projets) reste indexé.
-const THIN_PROJECT_HUBS = new Set([
-  "/projets/walk-in",
-  "/projets/salle-de-lavage",
-  "/projets/salle-de-bain",
-  "/projets/commercial",
-]);
-// Slugs de projets traduits. Clé = `${espace FR}/${slug FR}`.
-const PROJECT_SLUG_EN = {
-  "salle-de-bain/vanite-sur-mesure-laval": "custom-vanity-laval",
-  "cuisine/cuisine-sur-mesure-montreal": "custom-kitchen-montreal",
-  "cuisine/cuisine-sur-mesure-pierrefonds": "custom-kitchen-pierrefonds",
-  "cuisine/cuisine-sur-mesure-plateau-mont-royal":
-    "custom-kitchen-plateau-mont-royal",
-  "cuisine/cuisine-sur-mesure-rive-sud": "custom-kitchen-south-shore",
-  "commercial/amenagement-sur-mesure-bureau-centre-ville-montreal":
-    "custom-office-downtown-montreal",
-};
-
+// Villes : identiques FR/EN sauf rive-sud (synchronisé avec seo/i18n-path.ts).
+const ZONE_EN = { "rive-sud": "south-shore" };
 // Slugs d'articles traduits : lus dans la source unique (pas de copie à la main).
 // eslint-disable-next-line @typescript-eslint/no-require-imports -- config CommonJS
 const BLOG_SLUG_EN = require("./seo/blog-slugs.json");
 
-// FR à la racine (jamais /fr), EN sous /en avec segments + valeur d'espace traduits.
+// FR à la racine (jamais /fr), EN sous /en avec segments et slugs traduits.
 function localizedUrl(slug, locale) {
   if (locale !== "en") return `${SITE}${slug === "/" ? "" : slug}`;
   if (slug === "/") return `${SITE}/en`;
   const segs = slug.replace(/^\/+/, "").split("/");
   const head = segs[0];
-  if ((head === "espaces" || head === "projets") && segs[1]) {
-    // Slug de projet (3e segment) traduit AVANT l'espace (clé = espace FR).
-    if (head === "projets" && segs[2]) {
-      segs[2] = PROJECT_SLUG_EN[`${segs[1]}/${segs[2]}`] ?? segs[2];
-    }
-    segs[1] = SPACE_EN[segs[1]] ?? segs[1];
-  }
   if (head === "services" && segs[1] === "renovation" && segs[2]) {
     segs[2] = RENOVATION_EN[segs[2]] ?? segs[2];
   }
-  if (head === "materiaux" && segs[1]) {
-    segs[1] = MATERIAL_EN[segs[1]] ?? segs[1];
+  if (head === "zones" && segs[1]) {
+    segs[1] = ZONE_EN[segs[1]] ?? segs[1];
   }
   if (head === "blogue" && segs[1]) {
     segs[1] = BLOG_SLUG_EN[segs[1]] ?? segs[1];
@@ -135,18 +91,10 @@ module.exports = {
     // Landings : noindex, hors sitemap (toutes locales).
     if (slug === "/landing" || slug.startsWith("/landing/")) return null;
 
-    // Hubs projets « coquilles » (< 3 réalisations) : noindex + hors sitemap.
-    if (THIN_PROJECT_HUBS.has(slug)) return null;
-
     let priority = 0.7;
     let changefreq = "weekly";
     if (slug === "/") {
       priority = 1.0;
-    } else if (slug.startsWith("/espaces/")) {
-      priority = 0.9;
-      changefreq = "monthly";
-    } else if (slug === "/espaces") {
-      priority = 0.8;
     } else if (slug.startsWith("/services/")) {
       priority = 0.85;
       changefreq = "monthly";
@@ -157,14 +105,6 @@ module.exports = {
       priority = 0.8;
     } else if (slug === "/projets") {
       priority = 0.75;
-    } else if (slug.startsWith("/projets/")) {
-      priority = 0.7;
-      changefreq = "monthly";
-    } else if (slug.startsWith("/materiaux/")) {
-      priority = 0.65;
-      changefreq = "monthly";
-    } else if (slug === "/materiaux") {
-      priority = 0.7;
     } else if (slug.startsWith("/blogue/")) {
       priority = 0.6;
       changefreq = "monthly";

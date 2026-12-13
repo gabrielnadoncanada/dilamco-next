@@ -36,9 +36,9 @@ export const page: PageTemplateData = {
         type: "hero",
         variant: "centered",
         props: {
-          heading: "Rénovation résidentielle, commerciale et armoires sur mesure",
+          heading: "Rénovation résidentielle et commerciale par un entrepreneur général",
           description:
-            "Un entrepreneur général licencié rénove vos pièces et fournit vos armoires, sous le même contrat.",
+            "Permis, corps de métier et échéancier coordonnés par un seul entrepreneur licencié, sous un seul contrat.",
           actions: [
             {
               label: "Estimation gratuite",
@@ -152,7 +152,7 @@ export const page: PageTemplateData = {
             },
             {
               title: "Aménagement commercial",
-              href: "/espaces/commercial",
+              href: "/services/renovation/commercial",
               description:
                 "Nous aménageons bureaux et commerces, sous la catégorie RBQ 1.3.",
               image: {
@@ -160,39 +160,6 @@ export const page: PageTemplateData = {
                 alt: "Aménagement commercial livré prêt à occuper",
               },
               footerCtaLabel: "Voir le commercial",
-            },
-            {
-              title: "Design d'armoires",
-              href: "/services/design",
-              description:
-                "Nous dessinons vos armoires et choisissons les finis avec vous.",
-              image: {
-                src: "/images/generated/services/service-design-hero-01.webp",
-                alt: "Séance de design d'armoires sur mesure",
-              },
-              footerCtaLabel: "Voir le design",
-            },
-            {
-              title: "Production des armoires",
-              href: "/services/fabrication",
-              description:
-                "Vos armoires sont produites par notre usine partenaire.",
-              image: {
-                src: "/images/generated/services/service-fabrication-hero-01.webp",
-                alt: "Caissons et façades d'armoires sur mesure",
-              },
-              footerCtaLabel: "Voir la production",
-            },
-            {
-              title: "Installation",
-              href: "/services/installation",
-              description:
-                "Nous posons les armoires, ajustons les portes et branchons tout.",
-              image: {
-                src: "/images/generated/services/service-installation-hero-01.webp",
-                alt: "Installation d'armoires sur mesure pendant un chantier",
-              },
-              footerCtaLabel: "Voir l'installation",
             },
           ],
         },
