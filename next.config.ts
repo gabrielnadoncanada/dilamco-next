@@ -266,6 +266,9 @@ const redirectRules = [
   // général) : espaces, matériaux, design/fabrication/installation et fiches
   // projets « cuisine sur mesure » -> page de rénovation la plus proche.
   // Les règles précises passent avant les attrape-tout.
+  // Ancienne URL EN non traduite, publiée dans le sitemap et le hreflang
+  // jusqu'au 2026-12-13.
+  { source: "/en/areas/rive-sud", destination: "/en/areas/south-shore" },
   { source: "/espaces", destination: "/services/renovation" },
   { source: "/espaces/cuisine", destination: "/services/renovation/cuisine" },
   {
