@@ -17,8 +17,6 @@
 //   logements étroits et profonds sur deux ou trois étages, collés les uns aux
 //   autres, escalier extérieur au-dessus du petit espace vert en façade :
 //   https://fr.wikipedia.org/wiki/Architecture_%C3%A0_Montr%C3%A9al
-// - Projets publiés : /projets/cuisine/cuisine-sur-mesure-montreal et
-//   /projets/cuisine/cuisine-sur-mesure-plateau-mont-royal.
 // - Licence RBQ 8306-0806-27 (registre RBQ).
 
 import type { PageTemplateData } from "@/features/page-builder";
@@ -180,29 +178,6 @@ export const zoneMontrealPage: PageTemplateData = {
                 alt: "Fenêtres remplacées sur la façade d'un plex montréalais",
               },
               footerCtaLabel: "Voir les portes et fenêtres",
-            },
-          ],
-        },
-      },
-    },
-    {
-      id: "projets-locaux",
-      content: {
-        type: "grid",
-        variant: "link-cards-compact",
-        props: {
-          heading: "Nos projets à Montréal",
-          columns: "2",
-          items: [
-            {
-              title: "Cuisine sur mesure, Montréal",
-              href: "/projets/cuisine/cuisine-sur-mesure-montreal",
-              ctaLabel: "Voir le projet",
-            },
-            {
-              title: "Cuisine sur mesure, Plateau-Mont-Royal",
-              href: "/projets/cuisine/cuisine-sur-mesure-plateau-mont-royal",
-              ctaLabel: "Voir le projet",
             },
           ],
         },

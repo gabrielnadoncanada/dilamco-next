@@ -158,24 +158,6 @@ export const zoneLavalPageEn: PageTemplateData = {
       },
     },
     {
-      id: "projets-locaux",
-      content: {
-        type: "grid",
-        variant: "link-cards-compact",
-        props: {
-          heading: "A project in Laval",
-          columns: "2",
-          items: [
-            {
-              title: "Custom vanity, Laval",
-              href: "/projets/salle-de-bain/vanite-sur-mesure-laval",
-              ctaLabel: "See the project",
-            },
-          ],
-        },
-      },
-    },
-    {
       id: "voisins",
       content: {
         type: "grid",

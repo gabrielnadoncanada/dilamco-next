@@ -210,24 +210,6 @@ export const zoneRiveSudPageEn: PageTemplateData = {
       },
     },
     {
-      id: "projets-locaux",
-      content: {
-        type: "grid",
-        variant: "link-cards-compact",
-        props: {
-          heading: "Our cabinetry project on the South Shore",
-          columns: "2",
-          items: [
-            {
-              title: "Custom kitchen, South Shore",
-              href: "/projets/cuisine/cuisine-sur-mesure-rive-sud",
-              ctaLabel: "See the project",
-            },
-          ],
-        },
-      },
-    },
-    {
       id: "voisins",
       content: {
         type: "grid",

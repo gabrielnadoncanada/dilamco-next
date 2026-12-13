@@ -184,7 +184,7 @@ export const post: BlogPost = {
     },
     {
       type: "p",
-      text: "A firm price takes a visit: we measure the room, look at the plumbing under the floor or in the basement, check where the fan vents and note the tile you like. You then get an itemized quote, before taxes, with the schedule. Before comparing, [check the RBQ licence](/blogue/verifier-licence-rbq-entrepreneur) of each contractor, and browse our [custom bathrooms](/espaces/salle-de-bain) to settle on a style.",
+      text: "A firm price takes a visit: we measure the room, look at the plumbing under the floor or in the basement, check where the fan vents and note the tile you like. You then get an itemized quote, before taxes, with the schedule. Before comparing, [check the RBQ licence](/blogue/verifier-licence-rbq-entrepreneur) of each contractor, and browse our [past projects](/projets) to settle on a style.",
     },
   ],
   faq: {
@@ -217,9 +217,9 @@ export const post: BlogPost = {
         description: "What we do, step by step",
       },
       {
-        title: "Bathrooms and vanities",
-        href: "/espaces/salle-de-bain",
-        description: "Custom vanities and storage",
+        title: "Check an RBQ licence",
+        href: "/blogue/verifier-licence-rbq-entrepreneur",
+        description: "Before you sign with a contractor",
       },
       {
         title: "Kitchen renovation cost",

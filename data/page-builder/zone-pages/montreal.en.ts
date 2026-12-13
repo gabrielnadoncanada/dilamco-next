@@ -165,29 +165,6 @@ export const zoneMontrealPageEn: PageTemplateData = {
       },
     },
     {
-      id: "projets-locaux",
-      content: {
-        type: "grid",
-        variant: "link-cards-compact",
-        props: {
-          heading: "Our projects in Montreal",
-          columns: "2",
-          items: [
-            {
-              title: "Custom kitchen, Montreal",
-              href: "/projets/cuisine/cuisine-sur-mesure-montreal",
-              ctaLabel: "See the project",
-            },
-            {
-              title: "Custom kitchen, Plateau-Mont-Royal",
-              href: "/projets/cuisine/cuisine-sur-mesure-plateau-mont-royal",
-              ctaLabel: "See the project",
-            },
-          ],
-        },
-      },
-    },
-    {
       id: "voisins",
       content: {
         type: "grid",

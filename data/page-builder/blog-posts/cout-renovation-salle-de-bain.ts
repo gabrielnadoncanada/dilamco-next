@@ -209,7 +209,7 @@ export const post: BlogPost = {
     },
     {
       type: "p",
-      text: "Un prix ferme exige une visite : on mesure la pièce, on regarde la plomberie sous le plancher ou au sous-sol, on vérifie où sort le ventilateur et on note la céramique que vous aimez. Vous recevez ensuite une soumission poste par poste, avant taxes, avec l'échéancier. Avant de comparer, [vérifiez la licence RBQ](/blogue/verifier-licence-rbq-entrepreneur) de chaque entrepreneur, et voyez nos [salles de bain sur mesure](/espaces/salle-de-bain) pour situer le style.",
+      text: "Un prix ferme exige une visite : on mesure la pièce, on regarde la plomberie sous le plancher ou au sous-sol, on vérifie où sort le ventilateur et on note la céramique que vous aimez. Vous recevez ensuite une soumission poste par poste, avant taxes, avec l'échéancier. Avant de comparer, [vérifiez la licence RBQ](/blogue/verifier-licence-rbq-entrepreneur) de chaque entrepreneur, et voyez nos [réalisations](/projets) pour situer le style.",
     },
   ],
   faq: {
@@ -242,9 +242,9 @@ export const post: BlogPost = {
         description: "Ce qu'on fait, étape par étape",
       },
       {
-        title: "Salles de bain et vanités",
-        href: "/espaces/salle-de-bain",
-        description: "Vanités et rangements sur mesure",
+        title: "Vérifier une licence RBQ",
+        href: "/blogue/verifier-licence-rbq-entrepreneur",
+        description: "Avant de signer avec un entrepreneur",
       },
       {
         title: "Coût d'une rénovation de cuisine",

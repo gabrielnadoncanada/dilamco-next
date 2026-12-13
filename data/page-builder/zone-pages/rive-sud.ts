@@ -260,29 +260,6 @@ export const zoneRiveSudPage: PageTemplateData = {
       },
     },
     {
-      id: "projets-locaux",
-      content: {
-        type: "grid",
-        variant: "link-cards-compact",
-        props: {
-          heading: "Nos projets d'armoires sur la Rive-Sud",
-          columns: "2",
-          items: [
-            {
-              title: "Cuisine sur mesure, Rive-Sud",
-              href: "/projets/cuisine/cuisine-sur-mesure-rive-sud",
-              ctaLabel: "Voir le projet",
-            },
-            {
-              title: "Armoires de cuisine sur mesure, Brossard",
-              href: "/projets/cuisine/cuisine-sur-mesure-brossard",
-              ctaLabel: "Voir le projet",
-            },
-          ],
-        },
-      },
-    },
-    {
       id: "voisins",
       content: {
         type: "grid",

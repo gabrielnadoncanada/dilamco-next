@@ -118,11 +118,11 @@ describe("pages page-builder", () => {
       // Plus aucun lien vers la boutique ni vers la section armoires retirées.
       const json = JSON.stringify(page);
       expect(json).not.toContain("/boutique");
-      expect(json, `${label} lie /espaces`).not.toMatch(/"\/espaces/);
-      expect(json, `${label} lie /materiaux`).not.toMatch(/"\/materiaux/);
-      expect(json, `${label} lie /projets/<pièce>`).not.toMatch(/"\/projets\//);
+      expect(json, `${label} lie /espaces`).not.toMatch(/["(]\/espaces/);
+      expect(json, `${label} lie /materiaux`).not.toMatch(/["(]\/materiaux/);
+      expect(json, `${label} lie /projets/<pièce>`).not.toMatch(/["(]\/projets\//);
       expect(json, `${label} lie un service armoires`).not.toMatch(
-        /"\/services\/(design|fabrication|installation)/,
+        /["(]\/services\/(design|fabrication|installation)/,
       );
     },
   );
