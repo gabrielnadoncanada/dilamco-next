@@ -763,6 +763,11 @@
       <image:title>Roof being replaced</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-drain-fondation-hero-01.webp</image:loc>
+      <image:caption>New French drain along a house foundation</image:caption>
+      <image:title>New French drain along a house foundation</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-commercial-01.webp</image:loc>
       <image:caption>Commercial fit-out delivered ready to occupy</image:caption>
       <image:title>Commercial fit-out delivered ready to occupy</image:title>
@@ -891,6 +896,19 @@
       <image:loc>https://dilamco.com/images/generated/renovation/renovation-plancher-approach-01.webp</image:loc>
       <image:caption>Subfloor preparation before a flooring installation</image:caption>
       <image:title>Subfloor preparation before a flooring installation</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/en/services/renovation/french-drain-foundation</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-drain-fondation-hero-01.webp</image:loc>
+      <image:caption>Trench along a foundation with a membrane and a new drain</image:caption>
+      <image:title>Trench along a foundation with a membrane and a new drain</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-drain-fondation-approach-01.webp</image:loc>
+      <image:caption>Foundation crack prepared for injection in a basement</image:caption>
+      <image:title>Foundation crack prepared for injection in a basement</image:title>
     </image:image>
   </url>
   <url>
@@ -1047,6 +1065,11 @@
       <image:title>Toit en cours de réfection</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-drain-fondation-hero-01.webp</image:loc>
+      <image:caption>Drain français neuf le long d&amp;#x27;une fondation</image:caption>
+      <image:title>Drain français neuf le long d&amp;#x27;une fondation</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/espaces-card-commercial-01.webp</image:loc>
       <image:caption>Aménagement commercial livré prêt à occuper</image:caption>
       <image:title>Aménagement commercial livré prêt à occuper</image:title>
@@ -1170,6 +1193,19 @@
       <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
       <image:caption>Cuisine blanche avec îlot en quartz</image:caption>
       <image:title>Cuisine blanche avec îlot en quartz</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/services/renovation/drain-francais-fondation</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-drain-fondation-hero-01.webp</image:loc>
+      <image:caption>Tranchée le long d&amp;#x27;une fondation avec membrane et drain neuf</image:caption>
+      <image:title>Tranchée le long d&amp;#x27;une fondation avec membrane et drain neuf</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-drain-fondation-approach-01.webp</image:loc>
+      <image:caption>Fissure de fondation préparée pour l&amp;#x27;injection au sous-sol</image:caption>
+      <image:title>Fissure de fondation préparée pour l&amp;#x27;injection au sous-sol</image:title>
     </image:image>
   </url>
   <url>

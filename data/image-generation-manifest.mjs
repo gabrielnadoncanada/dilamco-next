@@ -20,9 +20,10 @@ const asset = ({
   targets,
   size = "1536x1024",
   quality = "high",
+  model = "gpt-image-1.5",
 }) => ({
   id,
-  model: "gpt-image-1.5",
+  model,
   size,
   quality,
   prompt: prompt(promptText),
@@ -357,6 +358,24 @@ export const imageManifest = [
     promptText:
       "On-site window replacement in a Quebec brick house, installer setting a new white PVC window into a prepared rough opening, self-adhering membrane folded over the sill, shims and level visible, low-expansion foam can on the sill, tidy work area, documentary renovation photo, medium close shot.",
     pages: ["/services/renovation/portes-et-fenetres/"],
+    targets: [],
+  }),
+  asset({
+    id: "renovation-drain-fondation-hero-01",
+    model: "gpt-image-2",
+    output: "/images/generated/renovation/renovation-drain-fondation-hero-01.webp",
+    promptText:
+      "Documentary renovation photo beside a 1970s West Island Montreal brick bungalow during French drain replacement, narrow trench dug along the poured concrete foundation wall, black dimpled waterproofing membrane fastened to the wall, new perforated drain pipe wrapped in white geotextile sock laid at the bottom of the trench on clean crushed stone, small excavator parked on plywood sheets protecting the lawn, overcast autumn daylight, tidy job site, wide editorial shot, no people facing camera.",
+    pages: ["/services/renovation/drain-francais-fondation/"],
+    targets: [],
+  }),
+  asset({
+    id: "renovation-drain-fondation-approach-01",
+    model: "gpt-image-2",
+    output: "/images/generated/renovation/renovation-drain-fondation-approach-01.webp",
+    promptText:
+      "Close documentary photo inside an unfinished Quebec basement, concrete foundation wall with a vertical crack being repaired by injection, row of small plastic injection ports glued along the crack, sealed surface paste, a cartridge injection tool resting on a step ladder, bare concrete slab, work light, realistic renovation detail, medium close shot, no people.",
+    pages: ["/services/renovation/drain-francais-fondation/"],
     targets: [],
   }),
   asset({

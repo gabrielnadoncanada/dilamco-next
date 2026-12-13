@@ -13,6 +13,7 @@ import {
   Grid2x2,
   Home,
   Newspaper,
+  Shovel,
 } from "lucide-react";
 import type { MenuItem } from "@/components/navbar/navbar.types";
 import type { Brand, FooterNavSection, LegalLink } from "@/types/navigation";
@@ -86,6 +87,12 @@ export const MAIN_NAV_EN: MenuItem[] = [
             url: "/services/renovation/toiture/",
             icon: Home,
             description: "Shingles, flat roofs, attic and gutters.",
+          },
+          {
+            label: "French drain and foundation",
+            url: "/services/renovation/drain-francais-fondation/",
+            icon: Shovel,
+            description: "Drain, membrane, cracks and backwater valves.",
           },
           {
             label: "Commercial",
@@ -227,6 +234,10 @@ export const FOOTER_NAV_EN: FooterNavSection[] = [
         url: "/services/renovation/portes-et-fenetres/",
       },
       { text: "Roofing", url: "/services/renovation/toiture/" },
+      {
+        text: "French drain and foundation",
+        url: "/services/renovation/drain-francais-fondation/",
+      },
       { text: "Commercial", url: "/services/renovation/commercial/" },
     ],
   },

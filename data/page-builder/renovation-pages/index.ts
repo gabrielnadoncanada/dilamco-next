@@ -4,6 +4,7 @@ import { agrandissementMaisonPage } from "./agrandissement-de-maison";
 import { renovationApresSinistrePage } from "./apres-sinistre";
 import { renovationCommercialPage } from "./commercial";
 import { renovationCuisinePage } from "./cuisine";
+import { renovationDrainFondationPage } from "./drain-francais-fondation";
 import { renovationPlancherPage } from "./plancher";
 import { renovationPortesFenetresPage } from "./portes-et-fenetres";
 import { renovationSalleDeBainPage } from "./salle-de-bain";
@@ -13,6 +14,7 @@ import { agrandissementMaisonPageEn } from "./agrandissement-de-maison.en";
 import { renovationApresSinistrePageEn } from "./apres-sinistre.en";
 import { renovationCommercialPageEn } from "./commercial.en";
 import { renovationCuisinePageEn } from "./cuisine.en";
+import { renovationDrainFondationPageEn } from "./drain-francais-fondation.en";
 import { renovationPlancherPageEn } from "./plancher.en";
 import { renovationPortesFenetresPageEn } from "./portes-et-fenetres.en";
 import { renovationSalleDeBainPageEn } from "./salle-de-bain.en";
@@ -28,6 +30,7 @@ const renovationPages = {
   "apres-sinistre": renovationApresSinistrePage,
   "portes-et-fenetres": renovationPortesFenetresPage,
   toiture: renovationToiturePage,
+  "drain-francais-fondation": renovationDrainFondationPage,
   commercial: renovationCommercialPage,
 };
 
@@ -42,6 +45,7 @@ const renovationPagesEn: Partial<
   "apres-sinistre": renovationApresSinistrePageEn,
   "portes-et-fenetres": renovationPortesFenetresPageEn,
   toiture: renovationToiturePageEn,
+  "drain-francais-fondation": renovationDrainFondationPageEn,
   commercial: renovationCommercialPageEn,
 };
 

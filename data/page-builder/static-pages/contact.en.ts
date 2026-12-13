@@ -118,10 +118,13 @@ export const pageEn: PageTemplateData = {
                       value: "apres-sinistre",
                     },
                     {
+                      label: "French drain / foundation",
+                      value: "drain-fondation",
+                    },
+                    {
                       label: "Full renovation / several rooms",
                       value: "renovation-complete",
                     },
-                    { label: "Custom cabinetry only", value: "armoires" },
                     { label: "Commercial", value: "commercial" },
                     { label: "Other", value: "autre" },
                   ],
@@ -141,10 +144,6 @@ export const pageEn: PageTemplateData = {
                     {
                       label: "Renovation with coordination",
                       value: "renovation",
-                    },
-                    {
-                      label: "Custom cabinetry only",
-                      value: "armoires-seulement",
                     },
                     {
                       label: "To be determined / need advice",

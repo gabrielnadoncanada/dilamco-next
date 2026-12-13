@@ -128,12 +128,12 @@ export const page: PageTemplateData = {
                       value: "apres-sinistre",
                     },
                     {
-                      label: "Rénovation complète / plusieurs pièces",
-                      value: "renovation-complete",
+                      label: "Drain français / fondation",
+                      value: "drain-fondation",
                     },
                     {
-                      label: "Armoires sur mesure seulement",
-                      value: "armoires",
+                      label: "Rénovation complète / plusieurs pièces",
+                      value: "renovation-complete",
                     },
                     { label: "Commercial", value: "commercial" },
                     { label: "Autre", value: "autre" },
@@ -154,10 +154,6 @@ export const page: PageTemplateData = {
                     {
                       label: "Rénovation avec coordination",
                       value: "renovation",
-                    },
-                    {
-                      label: "Armoires sur mesure seulement",
-                      value: "armoires-seulement",
                     },
                     {
                       label: "À déterminer / besoin de conseils",

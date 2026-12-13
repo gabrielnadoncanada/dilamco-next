@@ -151,6 +151,17 @@ export const page: PageTemplateData = {
               footerCtaLabel: "Voir la toiture",
             },
             {
+              title: "Drain français et fondation",
+              href: "/services/renovation/drain-francais-fondation",
+              description:
+                "Drain neuf, membrane, fissures injectées et clapet antiretour.",
+              image: {
+                src: "/images/generated/renovation/renovation-drain-fondation-hero-01.webp",
+                alt: "Drain français neuf le long d'une fondation",
+              },
+              footerCtaLabel: "Voir le drain français",
+            },
+            {
               title: "Aménagement commercial",
               href: "/services/renovation/commercial",
               description:

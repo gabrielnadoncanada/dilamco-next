@@ -12,6 +12,7 @@ export const QUICK_FORM_SERVICES = [
   "portes-et-fenetres",
   "toiture",
   "apres-sinistre",
+  "drain-fondation",
   "renovation-complete",
   "commercial",
   "autre",

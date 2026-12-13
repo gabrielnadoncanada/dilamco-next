@@ -13,7 +13,7 @@ const EN_SEGMENT: Record<string, string> = {
   zones: "areas",
 };
 
-// Valeurs de type de rénovation traduites (interne FR -> externe EN). Enum borné (9).
+// Valeurs de type de rénovation traduites (interne FR -> externe EN). Enum borné (10).
 export const RENOVATION_EN: Record<string, string> = {
   cuisine: "kitchen",
   "salle-de-bain": "bathroom",
@@ -24,6 +24,7 @@ export const RENOVATION_EN: Record<string, string> = {
   "portes-et-fenetres": "windows-and-doors",
   toiture: "roofing",
   commercial: "commercial",
+  "drain-francais-fondation": "french-drain-foundation",
 };
 
 // Zones desservies (pages géo SEO local, /zones/<ville> -> /en/areas/<city>).

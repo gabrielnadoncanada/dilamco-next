@@ -30,6 +30,7 @@ const RENOVATION_EN = {
   "portes-et-fenetres": "windows-and-doors",
   toiture: "roofing",
   commercial: "commercial",
+  "drain-francais-fondation": "french-drain-foundation",
 };
 // Villes : identiques FR/EN sauf rive-sud (synchronisé avec seo/i18n-path.ts).
 const ZONE_EN = { "rive-sud": "south-shore" };

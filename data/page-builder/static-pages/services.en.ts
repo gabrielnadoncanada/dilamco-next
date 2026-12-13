@@ -151,6 +151,17 @@ export const pageEn: PageTemplateData = {
               footerCtaLabel: "See roofing",
             },
             {
+              title: "French drain and foundation",
+              href: "/services/renovation/drain-francais-fondation",
+              description:
+                "New drain, membrane, injected cracks and backwater valves.",
+              image: {
+                src: "/images/generated/renovation/renovation-drain-fondation-hero-01.webp",
+                alt: "New French drain along a house foundation",
+              },
+              footerCtaLabel: "See French drains",
+            },
+            {
               title: "Commercial fit-out",
               href: "/services/renovation/commercial",
               description:
