@@ -202,6 +202,24 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
       },
     },
     {
+      id: "projets-locaux",
+      content: {
+        type: "grid",
+        variant: "link-cards-compact",
+        props: {
+          heading: "Un projet à Pierrefonds",
+          columns: "2",
+          items: [
+            {
+              title: "Armoires de cuisine sur mesure, Pierrefonds",
+              href: "/projets/cuisine/cuisine-sur-mesure-pierrefonds",
+              ctaLabel: "Voir le projet",
+            },
+          ],
+        },
+      },
+    },
+    {
       id: "voisins",
       content: {
         type: "grid",

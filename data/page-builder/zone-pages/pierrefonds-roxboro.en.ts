@@ -177,6 +177,24 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
       },
     },
     {
+      id: "projets-locaux",
+      content: {
+        type: "grid",
+        variant: "link-cards-compact",
+        props: {
+          heading: "A project in Pierrefonds",
+          columns: "2",
+          items: [
+            {
+              title: "Custom kitchen cabinets, Pierrefonds",
+              href: "/projets/cuisine/cuisine-sur-mesure-pierrefonds",
+              ctaLabel: "See the project",
+            },
+          ],
+        },
+      },
+    },
+    {
       id: "voisins",
       content: {
         type: "grid",

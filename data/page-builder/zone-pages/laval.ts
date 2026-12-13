@@ -183,6 +183,29 @@ export const zoneLavalPage: PageTemplateData = {
       },
     },
     {
+      id: "projets-locaux",
+      content: {
+        type: "grid",
+        variant: "link-cards-compact",
+        props: {
+          heading: "Nos projets à Laval",
+          columns: "2",
+          items: [
+            {
+              title: "Armoires de cuisine sur mesure, Laval",
+              href: "/projets/cuisine/cuisine-sur-mesure-laval",
+              ctaLabel: "Voir le projet",
+            },
+            {
+              title: "Vanité sur mesure, Laval",
+              href: "/projets/salle-de-bain/vanite-sur-mesure-laval",
+              ctaLabel: "Voir le projet",
+            },
+          ],
+        },
+      },
+    },
+    {
       id: "voisins",
       content: {
         type: "grid",
