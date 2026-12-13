@@ -15,6 +15,7 @@ const ZONES: Array<[slug: string, fr: string, en: string]> = [
   ["laval", "Laval", "Laval"],
   ["vaudreuil-dorion", "Vaudreuil-Dorion", "Vaudreuil-Dorion"],
   ["rive-sud", "Rive-Sud", "South Shore"],
+  ["montreal", "Montréal", "Montréal"],
 ];
 
 export function zoneLinksBlock(locale: "fr" | "en", heading: string): Block {

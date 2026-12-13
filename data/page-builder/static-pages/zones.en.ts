@@ -124,6 +124,11 @@ export const pageEn: PageTemplateData = {
               href: "/zones/rive-sud",
               description: "Substantial projects only",
             },
+            {
+              title: "Montréal",
+              href: "/zones/montreal",
+              description: "Each borough has its own permit rules",
+            },
           ],
         },
       },

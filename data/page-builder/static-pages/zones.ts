@@ -131,6 +131,11 @@ export const page: PageTemplateData = {
               href: "/zones/rive-sud",
               description: "Projets d'envergure seulement",
             },
+            {
+              title: "Montréal",
+              href: "/zones/montreal",
+              description: "Un permis différent par arrondissement",
+            },
           ],
         },
       },

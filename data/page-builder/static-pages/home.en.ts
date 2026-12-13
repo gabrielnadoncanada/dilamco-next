@@ -211,6 +211,7 @@ export const pageEn: PageTemplateData = {
             { title: "Laval", href: "/zones/laval" },
             { title: "Vaudreuil-Dorion", href: "/zones/vaudreuil-dorion" },
             { title: "South Shore", href: "/zones/rive-sud" },
+            { title: "Montréal", href: "/zones/montreal" },
           ],
         },
       },

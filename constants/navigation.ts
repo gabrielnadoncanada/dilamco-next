@@ -148,6 +148,11 @@ export const MAIN_NAV: MenuItem[] = [
             icon: MapPin,
           },
           {
+            label: "Montréal",
+            url: "/zones/montreal/",
+            icon: MapPin,
+          },
+          {
             label: "Saint-Laurent",
             url: "/zones/saint-laurent/",
             icon: MapPin,

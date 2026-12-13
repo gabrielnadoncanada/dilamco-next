@@ -54,6 +54,7 @@ export const ZONE_EN: Record<string, string> = {
   laval: "laval",
   "vaudreuil-dorion": "vaudreuil-dorion",
   "rive-sud": "south-shore",
+  montreal: "montreal",
 };
 
 // Valeurs de slug matériau traduites (interne FR -> externe EN). Enum borné (7).
