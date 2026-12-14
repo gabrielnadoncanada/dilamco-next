@@ -200,7 +200,7 @@ export const renovationSalleDeBainPageEn: PageTemplateData = {
           ],
           note: "The price changes if the plumbing moves and with the tile you choose.",
           action: {
-            label: "Full price breakdown, item by item",
+            label: "Estimate my budget, item by item",
             href: "/blogue/cout-renovation-salle-de-bain",
             variant: "ghost",
           },

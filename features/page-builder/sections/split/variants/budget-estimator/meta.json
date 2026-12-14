@@ -1,0 +1,24 @@
+{
+  "$schemaVersion": 1,
+  "type": "split",
+  "variant": "budget-estimator",
+  "title": "Split Budget Estimator",
+  "description": "Outil interactif : formule choisie, décisions cochées, budget avant et après taxes et position dans la fourchette, à partir des fourchettes publiées par la page.",
+  "propsModel": [
+    "heading",
+    "intro",
+    "labels",
+    "formulas",
+    "defaultFormula",
+    "decisions",
+    "positions",
+    "taxRate",
+    "disclaimer",
+    "actions"
+  ],
+  "kitchenSink": {
+    "group": "decision",
+    "order": 395,
+    "viewport": "desktop"
+  }
+}

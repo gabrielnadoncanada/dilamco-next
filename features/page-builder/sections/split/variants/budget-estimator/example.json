@@ -1,0 +1,13 @@
+{
+  "heading": "Estimez votre budget",
+  "labels": { "formula": "Formule", "decisions": "Décisions", "beforeTax": "Avant taxes", "withTax": "Avec TPS et TVQ", "position": "Dans la fourchette", "from": "à partir de", "about": "près de", "over": "plus de", "to": "à" },
+  "formulas": [
+    { "label": "Formule A", "kind": "from", "min": 10000, "includes": "Exemple." },
+    { "label": "Formule B", "kind": "range", "min": 15000, "max": 35000, "includes": "Exemple." }
+  ],
+  "defaultFormula": 1,
+  "decisions": [{ "label": "Décision A", "effect": "up" }, { "label": "Décision B", "effect": "down" }],
+  "positions": { "low": "Bas de la fourchette.", "high": "Haut de la fourchette." },
+  "taxRate": 0.14975,
+  "disclaimer": "Indicatif."
+}

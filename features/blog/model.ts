@@ -2,6 +2,7 @@ import { z } from "zod";
 
 import { ProseNodeSchema } from "@/features/page-builder/sections/prose/variants/toc-aside/schema";
 import { ImageSchema } from "@/features/page-builder/sections/shared/schema/image";
+import { SplitBudgetEstimatorSchema } from "@/features/page-builder/sections/split/variants/budget-estimator/schema";
 
 /**
  * Modèle d'un article du blogue. Un article = deux fichiers de données
@@ -71,6 +72,11 @@ export const BlogPostSchema = z.object({
     .array(z.object({ title: z.string().min(1), url: z.string().url() }))
     .max(10)
     .optional(),
+  /**
+   * Estimateur de budget interactif, placé sous le hero. Ses chiffres doivent
+   * reprendre exactement les fourchettes publiées dans le corps de l'article.
+   */
+  budgetTool: SplitBudgetEstimatorSchema.optional(),
   cta: z.object({
     heading: z.string().min(1),
     intro: z.string().min(1).optional(),

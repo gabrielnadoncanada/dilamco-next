@@ -200,9 +200,9 @@ export const renovationCuisinePage: PageTemplateData = {
           ],
           note: "Le prix exact est écrit dans la soumission, après la visite chez vous.",
           action: {
-            label: "Soumission gratuite",
-            href: "/contact",
-            variant: "primary",
+            label: "Estimer mon budget, poste par poste",
+            href: "/blogue/cout-renovation-cuisine",
+            variant: "ghost",
           },
         },
       },

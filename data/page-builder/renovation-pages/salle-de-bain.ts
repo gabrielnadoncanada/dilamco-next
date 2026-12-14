@@ -200,7 +200,7 @@ export const renovationSalleDeBainPage: PageTemplateData = {
           ],
           note: "Le prix change si la plomberie se déplace et selon la céramique choisie.",
           action: {
-            label: "Le détail des prix, poste par poste",
+            label: "Estimer mon budget, poste par poste",
             href: "/blogue/cout-renovation-salle-de-bain",
             variant: "ghost",
           },
