@@ -100,6 +100,19 @@ export const Footer = async ({
                   · {isEn ? "since 2004 · insured" : "depuis 2004 · assuré"}
                 </span>
               </p>
+              {/* Lien croisé avec RCVN (couvreur), entreprise de construction
+                  avec laquelle Dilamco se réfère des clients. */}
+              <p className="mt-5 max-w-sm text-sm leading-relaxed text-ink-muted">
+                {isEn ? "For roofing: " : "Pour la toiture : "}
+                <a
+                  href={isEn ? "https://rcvn.ca/en" : "https://rcvn.ca"}
+                  target="_blank"
+                  rel="noopener"
+                  className="rounded-sm font-medium text-ink-foreground/85 underline decoration-white/30 underline-offset-4 transition-ui focus-ring-inverse hover:text-ink-foreground hover:decoration-white"
+                >
+                  {isEn ? "RCVN, roofer on the North and South Shores" : "RCVN, couvreur sur la Rive-Nord et la Rive-Sud"}
+                </a>
+              </p>
             </div>
 
             <div className="grid grid-cols-2 gap-8 sm:grid-cols-4 lg:col-span-7">

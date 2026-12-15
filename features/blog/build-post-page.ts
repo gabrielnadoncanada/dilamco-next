@@ -121,6 +121,15 @@ export function buildBlogPostPage(post: BlogPost): PageTemplateData {
         },
       },
     },
+    ...(post.budgetTool
+      ? [
+          {
+            id: "estimateur",
+            frame: { surface: "muted" },
+            content: { type: "split", variant: "budget-estimator", props: post.budgetTool },
+          } as Block,
+        ]
+      : []),
     {
       id: "article",
       frame: { surface: "default" },

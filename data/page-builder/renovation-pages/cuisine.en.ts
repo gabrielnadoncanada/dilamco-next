@@ -200,9 +200,9 @@ export const renovationCuisinePageEn: PageTemplateData = {
           ],
           note: "The exact price is written in the quote, after the visit to your home.",
           action: {
-            label: "Read both itemized quotes",
+            label: "Estimate my budget, item by item",
             href: "/blogue/cout-renovation-cuisine",
-            variant: "primary",
+            variant: "ghost",
           },
         },
       },

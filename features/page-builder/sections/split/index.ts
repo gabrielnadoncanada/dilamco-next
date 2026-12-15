@@ -4,6 +4,7 @@ import { splitBadgesChecklistCta } from "./variants/badges-checklist-cta";
 import { splitListActionsImageCard } from "./variants/list-actions-image-card";
 import { splitDetailsFormCard } from "./variants/details-form-card";
 import { splitFactSheet } from "./variants/fact-sheet";
+import { splitBudgetEstimator } from "./variants/budget-estimator";
 
 export const splitDefs = [
   splitTextDividerCards,
@@ -12,4 +13,5 @@ export const splitDefs = [
   splitListActionsImageCard,
   splitDetailsFormCard,
   splitFactSheet,
+  splitBudgetEstimator,
 ] as const;
