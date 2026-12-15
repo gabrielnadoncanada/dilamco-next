@@ -114,6 +114,18 @@ export const zoneBeaconsfieldPageEn: PageTemplateData = {
       },
     },
     {
+      id: "preparation",
+      content: {
+        type: "cta",
+        variant: "interactive-split",
+        props: {
+          view: "checklist",
+          heading: "Plan your home addition in Beaconsfield",
+          city: "Beaconsfield"
+        }
+      }
+    },
+    {
       id: "services",
       content: {
         type: "grid",

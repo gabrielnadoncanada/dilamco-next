@@ -194,6 +194,7 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
           tiles: [
             {
               kind: "image",
+              href: "/chantiers/escalier-verre-vaudreuil-dorion",
               span: "tall",
               image: {
                 src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
@@ -212,6 +213,7 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
             },
             {
               kind: "image",
+              href: "/chantiers/bois-franc-vaudreuil-dorion",
               image: {
                 src: "/images/realisations/plancher-bois-franc-neuf-01.webp",
                 alt: "Plancher de bois franc posé dans une maison de Vaudreuil-Dorion",

@@ -104,6 +104,7 @@ export function QuickLeadForm(props: {
   submitLabel: string;
   service?: QuickFormService;
   city?: string;
+  reference?: string;
   idPrefix?: string;
   showFullFormLink?: boolean;
   /** Réassurance sous le bouton (engagement, usage des coordonnées). */
@@ -173,6 +174,7 @@ export function QuickLeadForm(props: {
     >
       <LeadAttributionInput />
       <input type="hidden" name="locale" value={locale} />
+      {props.reference && <input type="hidden" name="reference" value={props.reference} />}
       <input type="hidden" name="page" value={pathname} />
       {props.city ? <input type="hidden" name="ville" value={props.city} /> : null}
       <input

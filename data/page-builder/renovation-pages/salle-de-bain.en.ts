@@ -7,7 +7,7 @@ export const renovationSalleDeBainPageEn: PageTemplateData = {
   metadata: {
     title: "Bathroom renovation in the West Island and Montreal",
     description:
-      "Full bathroom renovation: waterproofing, membrane, ventilation, plumbing, tiling and vanity. RBQ-licensed general contractor.",
+      "A full bathroom renovation ranges from $15,000 to $35,000 before tax. See a glass shower completed by Dilamco and prepare your estimate request.",
     path: "/services/renovation/salle-de-bain",
     ogAlt: "Bathroom renovation by a general contractor",
   },
@@ -217,6 +217,7 @@ export const renovationSalleDeBainPageEn: PageTemplateData = {
           tiles: [
             {
               kind: "image",
+              href: "/chantiers/douche-vitree-rive-sud",
               span: "wide",
               image: {
                 src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",

@@ -1,3 +1,7 @@
+import { pageIdentity } from "@/features/page-builder/seo/pageIdentity";
+import { localizePath } from "@/seo/i18n-path";
+import { SITE } from "@/seo/schema/site";
+import { getCase,publicCases } from "@/data/page-builder/case-pages";
 import { describe, expect, it, vi } from "vitest";
 
 // Le registre de blocs importe les composants UI (AppLink → next-intl →
@@ -70,6 +74,7 @@ function collect(
 }
 
 const ENTRIES: Entry[] = [
+  ...collect("chantiers",publicCases,getCase),
   ...collect("static", STATIC_KEYS, (k, l) => getStaticPage(k as StaticPageKey, l)),
   ...collect(
     "services/renovation",
@@ -93,6 +98,28 @@ const ENTRIES: Entry[] = [
 ];
 
 describe("pages page-builder", () => {
+  it("aligne le graphe, le fil et la page canonique dans chaque langue", () => {
+    for (const { label, page } of ENTRIES) {
+      if (page.template === "landing") continue;
+      const locale = label.includes("[en]") ? "en" : "fr";
+      const { breadcrumbs, pageUrl, details } = pageIdentity(page, locale);
+      const expected = SITE.url + localizePath(page.metadata.path, locale);
+      expect(pageUrl, label).toBe(expected);
+      if (breadcrumbs?.length) {
+        expect(breadcrumbs.at(-1)?.url, label).toBe(expected);
+        for (const { url } of breadcrumbs) {
+          expect(/^\/en(?:\/|$)/.test(new URL(url).pathname), label).toBe(locale === "en");
+        }
+      }
+      if (page.service) expect(details.mainEntity?.["@id"]).toBe(expected + "#service");
+      for (const node of page.extraJsonLd ?? []) {
+        if (node["@type"] === "Service" || node["@type"] === "BlogPosting") {
+          expect(node.url, label).toBe(expected);
+        }
+      }
+    }
+  });
+
   it("couvre bien des pages", () => {
     expect(ENTRIES.length).toBeGreaterThan(40);
   });

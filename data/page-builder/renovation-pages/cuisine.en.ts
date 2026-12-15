@@ -7,7 +7,7 @@ export const renovationCuisinePageEn: PageTemplateData = {
   metadata: {
     title: "Kitchen renovation in the West Island and Montreal",
     description:
-      "Full kitchen renovation: demolition, plumbing, electrical, ventilation, cabinets, countertops. RBQ-licensed general contractor.",
+      "Renovating a kitchen in Montreal or the West Island? Compare two actual quotes of $29,250 and $49,225 before tax and request an estimate for your kitchen.",
     path: "/services/renovation/cuisine",
     ogAlt: "Full kitchen renovation by a general contractor",
   },
@@ -200,12 +200,23 @@ export const renovationCuisinePageEn: PageTemplateData = {
           ],
           note: "The exact price is written in the quote, after the visit to your home.",
           action: {
-            label: "Free quote",
-            href: "/contact",
+            label: "Read both itemized quotes",
+            href: "/blogue/cout-renovation-cuisine",
             variant: "primary",
           },
         },
       },
+    },
+    {
+      id: "preparation",
+      content: {
+        type: "cta",
+        variant: "interactive-split",
+        props: {
+          view: "comparison",
+          heading: "Compare two kitchen quotes"
+        }
+      }
     },
     {
       id: "galerie",
@@ -230,6 +241,7 @@ export const renovationCuisinePageEn: PageTemplateData = {
             },
             {
               kind: "image",
+              href: "/chantiers/cuisine-ilot-quartz-rive-sud",
               image: {
                 src: "/images/realisations/cuisine-blanche-ilot-quartz-01.webp",
                 alt: "White kitchen with a quartz island",
@@ -254,6 +266,10 @@ export const renovationCuisinePageEn: PageTemplateData = {
         props: {
           heading: "Questions about kitchen renovation",
           items: [
+            {
+              q: "Why can two kitchen renovations differ by nearly $20,000?",
+              a: "In two Dilamco quotes on the North Shore, flooring accounted for $7,800 of the $19,975 difference. Touch-ups cost $800 in one quote and new hardwood cost $8,600 in the other. Both quotes excluded tax and appliances.",
+            },
             {
               q: "How long will I be without a kitchen?",
               a: "A few weeks without a sink or appliances. We set up a temporary corner and have the cabinets delivered as soon as the plumbing is done.",

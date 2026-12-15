@@ -7,7 +7,7 @@ export const renovationSalleDeBainPage: PageTemplateData = {
   metadata: {
     title: "Rénovation de salle de bain, Ouest-de-l'Île et Montréal",
     description:
-      "Rénovation de salle de bain complète : étanchéité, membrane, ventilation, plomberie, tuilage et vanité. Entrepreneur général licencié RBQ.",
+      "Salle de bain complète de 15 000 $ à 35 000 $ avant taxes. Voyez une douche vitrée réalisée par Dilamco et préparez votre demande de soumission.",
     path: "/services/renovation/salle-de-bain",
     ogAlt: "Rénovation de salle de bain par un entrepreneur général",
   },
@@ -217,6 +217,7 @@ export const renovationSalleDeBainPage: PageTemplateData = {
           tiles: [
             {
               kind: "image",
+              href: "/chantiers/douche-vitree-rive-sud",
               span: "wide",
               image: {
                 src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",

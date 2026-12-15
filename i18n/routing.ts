@@ -1,5 +1,5 @@
 import { defineRouting } from "next-intl/routing";
-import { RENOVATION_EN, ZONE_EN, BLOG_SLUG_EN } from "@/seo/i18n-path";
+import { RENOVATION_EN, ZONE_EN, CASE_EN, BLOG_SLUG_EN } from "@/seo/i18n-path";
 
 // Pathnames explicites par type de rénovation : le slug est traduit
 // (/services/renovation/cuisine -> /en/services/renovation/kitchen).
@@ -60,6 +60,7 @@ export const routing = defineRouting({
     "/processus": { fr: "/processus", en: "/process" },
     "/blogue": { fr: "/blogue", en: "/blog" },
     ...blogPathnames,
+    ...Object.fromEntries(Object.entries(CASE_EN).map(([fr,en])=>[`/chantiers/${fr}`,{fr:`/chantiers/${fr}`,en:`/case-studies/${en}`}])),
     "/politique-de-confidentialite": {
       fr: "/politique-de-confidentialite",
       en: "/privacy-policy",

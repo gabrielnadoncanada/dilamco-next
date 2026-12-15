@@ -5,11 +5,12 @@ import {
   breadcrumbJsonLd,
   faqJsonLd,
   imageObjectJsonLd,
+  serviceJsonLd,
   webPageJsonLd,
 } from "@/seo/schema/builders";
-import { getContentDateFromUrl } from "@/lib/seo/content-dates";
+import { pageIdentity } from "../seo/pageIdentity";
 import type { AppLocale } from "@/i18n/routing";
-import type { BuilderPageData } from "../page/definitions";
+import type { BuilderTemplatePage } from "../page/definitions";
 import { extractFaqItems, extractImages } from "../seo/extractStructuredData";
 import type { Registry } from "../model/block-types";
 import { PageRenderer } from "../ui/PageRenderer";
@@ -19,26 +20,27 @@ import { MobileStickyCta } from "@/components/MobileStickyCta";
 import { Footer } from "@/components/Footer";
 
 export async function BuilderPageTemplate(props: {
-  data: BuilderPageData;
+  data: BuilderTemplatePage;
   blockRegistry: Registry;
 }) {
   const { data, blockRegistry } = props;
   const locale = (await getLocale()) as AppLocale;
   const faqItems = extractFaqItems(data.blocks, blockRegistry);
-  // L'URL de la page = dernier fil d'Ariane (déjà absolu).
-  const pageUrl = data.breadcrumbs?.at(-1)?.url;
-  const updatedAt = getContentDateFromUrl(pageUrl);
+  const { pageUrl, updatedAt, breadcrumbs, details } = pageIdentity(data, locale);
   // Max 12 ImageObject pour éviter d'alourdir le JSON-LD.
   const images = extractImages(data.blocks).slice(0, 12);
 
   return (
     <>
-      {data.breadcrumbs && data.breadcrumbs.length > 0 ? (
-        <JsonLd data={breadcrumbJsonLd(data.breadcrumbs)} />
+      {breadcrumbs && breadcrumbs.length > 0 ? (
+        <JsonLd data={breadcrumbJsonLd(breadcrumbs)} />
       ) : null}
-      {pageUrl && updatedAt ? (
+      {data.service ? (
+        <JsonLd data={serviceJsonLd({ ...data.service, url: pageUrl ?? data.service.url })} />
+      ) : null}
+      {pageUrl ? (
         <JsonLd
-          data={webPageJsonLd({ url: pageUrl, dateModified: updatedAt, locale })}
+          data={webPageJsonLd({ ...details, url: pageUrl, dateModified: updatedAt, locale })}
         />
       ) : null}
       {faqItems.length > 0 ? <JsonLd data={faqJsonLd(faqItems)} /> : null}
@@ -57,8 +59,10 @@ export async function BuilderPageTemplate(props: {
         <JsonLd key={index} data={jsonLd} />
       ))}
       <Header />
-      <PageBreadcrumbs items={data.breadcrumbs} />
-      <PageRenderer blocks={data.blocks} blockRegistry={blockRegistry} />
+      <main id="contenu" tabIndex={-1} className="outline-none">
+        <PageBreadcrumbs items={data.breadcrumbs} />
+        <PageRenderer blocks={data.blocks} blockRegistry={blockRegistry} />
+      </main>
       <Footer />
       <MobileStickyCta hidden={pageUrl?.endsWith("/contact") ?? false} />
     </>

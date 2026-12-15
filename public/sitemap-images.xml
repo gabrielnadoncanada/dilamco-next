@@ -142,6 +142,38 @@
     </image:image>
   </url>
   <url>
+    <loc>https://dilamco.com/chantiers/bois-franc-vaudreuil-dorion</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
+      <image:caption>Plancher de bois franc à Vaudreuil-Dorion</image:caption>
+      <image:title>Plancher de bois franc à Vaudreuil-Dorion</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/chantiers/cuisine-ilot-quartz-rive-sud</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
+      <image:caption>Cuisine blanche avec îlot en quartz sur la Rive-Sud</image:caption>
+      <image:title>Cuisine blanche avec îlot en quartz sur la Rive-Sud</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/chantiers/douche-vitree-rive-sud</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-italienne-verre-01.webp</image:loc>
+      <image:caption>Salle de bain avec douche vitrée sur la Rive-Sud</image:caption>
+      <image:title>Salle de bain avec douche vitrée sur la Rive-Sud</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/chantiers/escalier-verre-vaudreuil-dorion</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/escalier-rampe-verre-finition-interieure-01.webp</image:loc>
+      <image:caption>Escalier avec rampe en verre à Vaudreuil-Dorion</image:caption>
+      <image:title>Escalier avec rampe en verre à Vaudreuil-Dorion</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://dilamco.com/en</loc>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
@@ -677,6 +709,38 @@
       <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
       <image:caption>Renovated white kitchen with a quartz island</image:caption>
       <image:title>Renovated white kitchen with a quartz island</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/en/case-studies/glass-railing-vaudreuil-dorion</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/escalier-rampe-verre-finition-interieure-01.webp</image:loc>
+      <image:caption>Glass stair railing in Vaudreuil-Dorion</image:caption>
+      <image:title>Glass stair railing in Vaudreuil-Dorion</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/en/case-studies/glass-shower-south-shore</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-italienne-verre-01.webp</image:loc>
+      <image:caption>South Shore bathroom with a glass shower</image:caption>
+      <image:title>South Shore bathroom with a glass shower</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/en/case-studies/hardwood-vaudreuil-dorion</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
+      <image:caption>Hardwood flooring in Vaudreuil-Dorion</image:caption>
+      <image:title>Hardwood flooring in Vaudreuil-Dorion</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/en/case-studies/quartz-island-south-shore</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
+      <image:caption>White kitchen with a quartz island on the South Shore</image:caption>
+      <image:title>White kitchen with a quartz island on the South Shore</image:title>
     </image:image>
   </url>
   <url>

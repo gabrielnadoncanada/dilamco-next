@@ -11,7 +11,7 @@ export default async function Header() {
 
   return (
     <>
-      <a href="#contenu" className="sr-only">
+      <a href="#contenu" className="sr-only focus-visible:not-sr-only focus-visible:fixed focus-visible:top-3 focus-visible:left-3 focus-visible:z-[1000] focus-visible:bg-background focus-visible:p-3">
         {t("skipToContent")}
       </a>
       {/* En-tête unique (refonte 2026-09) : plus de bandeau d'annonce. Le

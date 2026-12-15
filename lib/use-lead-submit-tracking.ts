@@ -8,15 +8,16 @@ import { useEffect } from "react";
 // Le même événement part dans PostHog, qui y rattache la source et le parcours.
 // Dépend de l'objet d'état (nouveau à chaque envoi) pour compter chaque soumission.
 export function useLeadSubmitTracking(
-  state: { status: string },
+  state: { status: string; leadId?: string },
   form: string,
 ) {
   useEffect(() => {
-    if (state.status !== "success") return;
+    if (state.status !== "success" || !state.leadId) return;
     (window as unknown as { dataLayer?: unknown[] }).dataLayer?.push({
       event: "lead_submit",
       form,
+      lead_id: state.leadId,
     });
-    if (posthog.__loaded) posthog.capture("lead_submit", { form });
+    if (posthog.__loaded) posthog.capture("lead_submit", { form, lead_id: state.leadId });
   }, [state, form]);
 }

@@ -256,6 +256,28 @@ export const renovationApresSinistrePageEn: PageTemplateData = {
       },
     },
     {
+      id: "infiltration",
+      content: {
+        type: "grid",
+        variant: "link-cards-compact",
+        props: {
+          heading: "Is your roof still leaking?",
+          columns: "2",
+          items: [
+            {
+              title: "Roof repairs with RCVN",
+              href: "https://rcvn.ca/en/services/roof-repair",
+              description: "Contact the other company directly. Your details are never forwarded automatically."
+            },
+            {
+              title: "Rebuilding a flooded basement",
+              href: "/blogue/sous-sol-apres-degat-eau"
+            }
+          ]
+        }
+      }
+    },
+    {
       id: "faq",
       content: {
         type: "faq",

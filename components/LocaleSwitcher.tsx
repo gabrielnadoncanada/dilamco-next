@@ -2,8 +2,7 @@
 
 import { useLocale, useTranslations } from "next-intl";
 import { useParams } from "next/navigation";
-import type { ComponentProps } from "react";
-import { Link, usePathname } from "@/i18n/navigation";
+import { getPathname, usePathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
 
@@ -28,10 +27,13 @@ export function LocaleSwitcher({ className }: { className?: string }) {
       aria-label={t("label")}
     >
       {routing.locales.map((loc) => (
-        <Link
+        <a
           key={loc}
-          href={{ pathname, params } as ComponentProps<typeof Link>["href"]}
-          locale={loc}
+          href={getPathname({
+            locale: loc,
+            href: { pathname, params } as Parameters<typeof getPathname>[0]["href"],
+          })}
+          hrefLang={loc}
           aria-current={loc === active ? "true" : undefined}
           className={cn(
             "inline-flex h-full items-center rounded-full px-2.5 uppercase tracking-[0.06em] transition-ui focus-ring",
@@ -41,7 +43,7 @@ export function LocaleSwitcher({ className }: { className?: string }) {
           )}
         >
           {t(loc)}
-        </Link>
+        </a>
       ))}
     </div>
   );

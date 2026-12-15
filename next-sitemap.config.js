@@ -1,3 +1,4 @@
+const CASE_EN = require("./seo/site-slugs.json");
 /** @type {import('next-sitemap').IConfig} */
 const SITE = "https://dilamco.com";
 
@@ -14,6 +15,7 @@ function splitLocale(path) {
 const EN_SEGMENT = {
   blogue: "blog",
   projets: "projects",
+  chantiers: "case-studies",
   "a-propos": "about",
   processus: "process",
   "politique-de-confidentialite": "privacy-policy",
@@ -50,6 +52,7 @@ function localizedUrl(slug, locale) {
   if (head === "zones" && segs[1]) {
     segs[1] = ZONE_EN[segs[1]] ?? segs[1];
   }
+  if (head === "chantiers" && segs[1]) segs[1] = CASE_EN[segs[1]] ?? segs[1];
   if (head === "blogue" && segs[1]) {
     segs[1] = BLOG_SLUG_EN[segs[1]] ?? segs[1];
   }
@@ -57,7 +60,10 @@ function localizedUrl(slug, locale) {
   return `${SITE}/en/${segs.join("/")}`;
 }
 
+const contentDates = require("./lib/seo/content-dates.json");
+
 module.exports = {
+  autoLastmod: false,
   siteUrl: SITE,
   generateRobotsTxt: true,
   sitemapSize: 7000,
@@ -120,7 +126,7 @@ module.exports = {
       loc: localizedUrl(slug, locale),
       changefreq,
       priority,
-      lastmod: new Date().toISOString(),
+      lastmod: contentDates[slug],
       alternateRefs: [
         {
           href: localizedUrl(slug, "fr"),

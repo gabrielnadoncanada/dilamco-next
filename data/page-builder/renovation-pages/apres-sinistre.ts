@@ -256,6 +256,28 @@ export const renovationApresSinistrePage: PageTemplateData = {
       },
     },
     {
+      id: "infiltration",
+      content: {
+        type: "grid",
+        variant: "link-cards-compact",
+        props: {
+          heading: "Votre toiture coule encore ?",
+          columns: "2",
+          items: [
+            {
+              title: "Réparation de toiture avec RCVN",
+              href: "https://rcvn.ca/services/reparation-de-toiture",
+              description: "Contactez directement l’autre entreprise. Vos coordonnées ne lui sont pas transmises automatiquement."
+            },
+            {
+              title: "Reconstruction du sous-sol après un dégât d’eau",
+              href: "/blogue/sous-sol-apres-degat-eau"
+            }
+          ]
+        }
+      }
+    },
+    {
       id: "faq",
       content: {
         type: "faq",

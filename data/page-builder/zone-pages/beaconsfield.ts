@@ -143,6 +143,18 @@ export const zoneBeaconsfieldPage: PageTemplateData = {
       },
     },
     {
+      id: "preparation",
+      content: {
+        type: "cta",
+        variant: "interactive-split",
+        props: {
+          view: "checklist",
+          heading: "Préparez votre agrandissement à Beaconsfield",
+          city: "Beaconsfield"
+        }
+      }
+    },
+    {
       id: "services",
       content: {
         type: "grid",

@@ -7,7 +7,7 @@ export const renovationCuisinePage: PageTemplateData = {
   metadata: {
     title: "Rénovation de cuisine, Ouest-de-l'Île et Montréal",
     description:
-      "Rénovation de cuisine complète : démolition, plomberie, électricité, ventilation, armoires, comptoirs. Entrepreneur général licencié RBQ.",
+      "Rénovation de cuisine à Montréal et dans l’Ouest-de-l’Île. Comparez deux soumissions de 29 250 $ et 49 225 $ avant taxes. Demandez votre prix.",
     path: "/services/renovation/cuisine",
     ogAlt: "Rénovation de cuisine complète par un entrepreneur général",
   },
@@ -200,12 +200,23 @@ export const renovationCuisinePage: PageTemplateData = {
           ],
           note: "Le prix exact est écrit dans la soumission, après la visite chez vous.",
           action: {
-            label: "Soumission gratuite",
-            href: "/contact",
+            label: "Voir les deux soumissions détaillées",
+            href: "/blogue/cout-renovation-cuisine",
             variant: "primary",
           },
         },
       },
+    },
+    {
+      id: "preparation",
+      content: {
+        type: "cta",
+        variant: "interactive-split",
+        props: {
+          view: "comparison",
+          heading: "Comparez deux soumissions de cuisine"
+        }
+      }
     },
     {
       id: "galerie",
@@ -230,6 +241,7 @@ export const renovationCuisinePage: PageTemplateData = {
             },
             {
               kind: "image",
+              href: "/chantiers/cuisine-ilot-quartz-rive-sud",
               image: {
                 src: "/images/realisations/cuisine-blanche-ilot-quartz-01.webp",
                 alt: "Cuisine blanche avec îlot en quartz",
@@ -254,6 +266,10 @@ export const renovationCuisinePage: PageTemplateData = {
         props: {
           heading: "Questions sur la rénovation de cuisine",
           items: [
+            {
+              q: "Pourquoi deux rénovations de cuisine peuvent-elles coûter près de 20 000 $ de différence ?",
+              a: "Dans deux soumissions de Dilamco sur la Rive-Nord, le plancher explique 7 800 $ des 19 975 $ d’écart. Les retouches coûtaient 800 $ dans la première et le bois franc neuf, 8 600 $ dans la seconde. Ces montants excluent les taxes et les électroménagers.",
+            },
             {
               q: "Combien de temps serai-je sans cuisine ?",
               a: "Quelques semaines sans évier ni électroménagers. On installe un coin temporaire et on fait livrer les armoires dès que la plomberie est finie.",

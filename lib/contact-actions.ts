@@ -1,5 +1,6 @@
 "use server";
 
+import { newLeadId } from "@/lib/lead-id";
 import { Resend } from "resend";
 import { z } from "zod";
 import { leadAttributionLines } from "@/lib/lead-attribution-email";
@@ -12,6 +13,7 @@ import {
 } from "@/lib/contact-files";
 
 export type ContactFormState = {
+  leadId?: string;
   status: "idle" | "success" | "error";
   message?: string;
   fieldErrors?: Record<string, string>;
@@ -236,7 +238,8 @@ export async function submitContactLead(
     echeance: labelMap.echeance[data.echeance],
     message: data.message,
   };
-  const attribution = leadAttributionLines(getStringValue(formData, "attribution"));
+  const leadId = newLeadId();
+  const attribution = ["Référence: " + leadId, ...leadAttributionLines(getStringValue(formData, "attribution"))];
   const files = attachments.files;
   const fileLines =
     files.length > 0
@@ -302,19 +305,20 @@ export async function submitContactLead(
         ${attribution.map((line) => `<p style="color: #4b5563;">${escapeHtml(line)}</p>`).join("")}
       </div>
     `,
-  });
+  }).catch(() => ({ error: true }));
 
   if (error) {
     return {
       status: "error",
       message:
-        "Impossible d'envoyer votre demande pour le moment. Reessayez sous peu.",
+        "Impossible d'envoyer votre demande pour le moment. Réessayez sous peu.",
     };
   }
 
   return {
+    leadId,
     status: "success",
-    message: "Votre demande a ete envoyee. Nous vous recontacterons sous peu.",
+    message: "Votre demande a été envoyée. Nous vous rappelons sous 24 à 48 heures ouvrables.",
   };
 }
 
@@ -395,8 +399,10 @@ export async function submitQuickLead(
     ["Type de travaux", labelMap.espace[data.espace]],
     ["Ville / secteur", data.ville || "non precisee"],
     ["Page", page || "inconnue"],
+    ["Projet de référence", getStringValue(formData, "reference").slice(0,500) || "—"],
   ];
-  const attribution = leadAttributionLines(getStringValue(formData, "attribution"));
+  const leadId = newLeadId();
+  const attribution = ["Référence: " + leadId, ...leadAttributionLines(getStringValue(formData, "attribution"))];
 
   const resend = new Resend(process.env.RESEND_API_KEY);
   const { error } = await resend.emails.send({
@@ -425,8 +431,8 @@ export async function submitQuickLead(
         ${attribution.map((line) => `<p style="color: #4b5563;">${escapeHtml(line)}</p>`).join("")}
       </div>
     `,
-  });
+  }).catch(() => ({ error: true }));
 
   if (error) return { status: "error", message: t.failed };
-  return { status: "success", message: t.success };
+  return { status: "success", leadId, message: t.success };
 }

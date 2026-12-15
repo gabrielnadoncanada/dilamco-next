@@ -239,7 +239,10 @@ export function faqJsonLd(items: Array<{ q: string; a: string }>): JsonLd {
  */
 export function webPageJsonLd(args: {
   url: string;
-  dateModified: string;
+  dateModified?: string;
+  name?: string;
+  description?: string;
+  mainEntity?: { "@id": string };
   datePublished?: string;
   locale?: SchemaLocale;
 }): JsonLd {
@@ -248,6 +251,9 @@ export function webPageJsonLd(args: {
     "@type": "WebPage",
     "@id": `${args.url}#webpage`,
     url: args.url,
+    name: args.name,
+    description: args.description,
+    mainEntity: args.mainEntity,
     dateModified: args.dateModified,
     isPartOf: { "@id": `${SITE.url}/#website` },
     publisher: { "@id": ORG_ID },

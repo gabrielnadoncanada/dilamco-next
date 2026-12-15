@@ -42,7 +42,7 @@ export default async function NotFound() {
   return (
     <>
       <Header />
-      <main className="mx-auto w-full max-w-[1440px] px-[clamp(20px,1rem,56px)] py-[var(--section-py-spacious)] max-[700px]:px-[18px]">
+      <main id="contenu" tabIndex={-1} className="mx-auto w-full max-w-[1440px] px-[clamp(20px,1rem,56px)] py-[var(--section-py-spacious)] max-[700px]:px-[18px]">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
             <p className="text-label text-primary">{t.kicker}</p>

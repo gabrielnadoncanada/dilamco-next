@@ -46,7 +46,7 @@ export const pageEn: PageTemplateData = {
           proofs: [
             { title: "2004", description: "RBQ licence since" },
             { title: "5.0", description: "Google rating" },
-            { title: "24 h", description: "First reply" },
+            { title: "24–48 h", description: "First reply" },
           ],
         },
       },
@@ -164,7 +164,7 @@ export const pageEn: PageTemplateData = {
           steps: [
             {
               number: "1",
-              title: "First reply within 24 h",
+              title: "First reply within 24 to 48 business hours",
               description: "You describe the project, we book the visit and give a ballpark.",
             },
             {
@@ -255,7 +255,7 @@ export const pageEn: PageTemplateData = {
         variant: "band-split-actions",
         props: {
           heading: "Tell us about your project",
-          intro: "Describe your project and we call you back within 24 business hours.",
+          intro: "Describe your project and we call you back within 24 to 48 business hours.",
           actions: [
             { label: "Free estimate", href: "/contact", variant: "primary" },
             { label: "See our work", href: "/projets", variant: "ghost" },

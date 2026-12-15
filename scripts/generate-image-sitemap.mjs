@@ -32,6 +32,7 @@ async function walkHtml(dir) {
 const EN_SEGMENT = {
   blogue: "blog",
   projets: "projects",
+  chantiers: "case-studies",
   "a-propos": "about",
   processus: "process",
   "politique-de-confidentialite": "privacy-policy",
@@ -53,6 +54,7 @@ const RENOVATION_EN = {
 // Villes : identiques FR/EN sauf rive-sud (synchronisé avec seo/i18n-path.ts).
 const ZONE_EN = { "rive-sud": "south-shore" };
 // Slugs d'articles traduits : lus dans la source unique (pas de copie à la main).
+const CASE_EN = JSON.parse(await fs.readFile(path.join(process.cwd(), "seo", "site-slugs.json"), "utf8"));
 const BLOG_SLUG_EN = JSON.parse(
   await fs.readFile(path.join(process.cwd(), "seo", "blog-slugs.json"), "utf8"),
 );
@@ -74,6 +76,7 @@ function fileToRoute(fp) {
     if (head === "zones" && segs[1]) {
       segs[1] = ZONE_EN[segs[1]] ?? segs[1];
     }
+    if (head === "chantiers" && segs[1]) segs[1] = CASE_EN[segs[1]] ?? segs[1];
     if (head === "blogue" && segs[1]) {
       segs[1] = BLOG_SLUG_EN[segs[1]] ?? segs[1];
     }

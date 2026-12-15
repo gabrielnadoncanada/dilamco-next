@@ -4,9 +4,9 @@ import { SITE } from "@/seo/schema/site";
 export const zoneKirklandPageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Home renovation contractor in Kirkland",
+    title: "Kirkland renovation and home addition contractor",
     description:
-      "Home renovation contractor in Kirkland, RBQ-licensed: additions, bathrooms, kitchens and basements on the West Island's larger lots.",
+      "Planning a home addition in Kirkland? See what to gather before you have plans. Dilamco also handles kitchen, bathroom and basement renovations.",
     path: "/zones/kirkland",
     ogAlt: "Home renovation in Kirkland by Dilamco",
   },
@@ -112,6 +112,18 @@ export const zoneKirklandPageEn: PageTemplateData = {
       },
     },
     {
+      id: "preparation",
+      content: {
+        type: "cta",
+        variant: "interactive-split",
+        props: {
+          view: "checklist",
+          heading: "Plan your home addition in Kirkland",
+          city: "Kirkland"
+        }
+      }
+    },
+    {
       id: "services",
       content: {
         type: "grid",
@@ -198,6 +210,10 @@ export const zoneKirklandPageEn: PageTemplateData = {
         props: {
           heading: "Kirkland questions we get",
           items: [
+            {
+              q: "Who can review a home addition in Kirkland before I have plans?",
+              a: "Dilamco can review a proposed extension, second storey or garage before you have drawings. Share the approximate size, a sketch, photos and your certificate of location if available. The City of Kirkland decides whether to issue the permit.",
+            },
             {
               q: "Where do you apply for a renovation permit in Kirkland?",
               a: "At the urban planning department, 17200 boulevard Hymus, or online through the town portal. We prepare the file, we submit it and we answer the inspector.",

@@ -226,6 +226,7 @@ export const zoneRiveSudPage: PageTemplateData = {
             },
             {
               kind: "image",
+              href: "/chantiers/douche-vitree-rive-sud",
               span: "tall",
               image: {
                 src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",

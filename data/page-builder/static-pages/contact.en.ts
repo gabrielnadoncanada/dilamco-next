@@ -158,7 +158,7 @@ export const pageEn: PageTemplateData = {
                   placeholder: "Select...",
                   required: true,
                   helper:
-                    "Our renovation projects generally start around $25,000.",
+                    "Most of our projects start around $25,000. For a powder room or a refresh, tell us your actual budget and scope.",
                   options: [
                     { label: "Under $15,000", value: "moins-15000" },
                     { label: "$15,000 to $25,000", value: "15000-25000" },

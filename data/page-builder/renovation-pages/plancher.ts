@@ -205,6 +205,27 @@ export const renovationPlancherPage: PageTemplateData = {
       },
     },
     {
+      id: "ressources",
+      content: {
+        type: "grid",
+        variant: "link-cards-compact",
+        props: {
+          heading: "Deux réalisations à Vaudreuil-Dorion",
+          columns: "2",
+          items: [
+            {
+              title: "Plancher de bois franc",
+              href: "/chantiers/bois-franc-vaudreuil-dorion"
+            },
+            {
+              title: "Escalier avec rampe en verre",
+              href: "/chantiers/escalier-verre-vaudreuil-dorion"
+            }
+          ]
+        }
+      }
+    },
+    {
       id: "faq",
       content: {
         type: "faq",

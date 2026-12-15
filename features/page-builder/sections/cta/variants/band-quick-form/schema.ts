@@ -10,6 +10,7 @@ export const CtaBandQuickFormSchema = z.object({
   /** Type de travaux présélectionné (page de service). */
   service: z.enum(QUICK_FORM_SERVICES).optional(),
   /** Ville présélectionnée (page zone). */
+  reference: z.string().max(150).optional(),
   city: z.string().min(1).optional(),
   submitLabel: z.string().min(1),
 });

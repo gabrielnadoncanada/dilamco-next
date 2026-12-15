@@ -61,7 +61,7 @@ export const page: PageTemplateData = {
                 alt: "Salle de bain rénovée avec douche à l'italienne vitrée",
               },
               caption: "Salle de bain refaite, Rive-Sud",
-              href: "/zones/rive-sud",
+              href: "/chantiers/douche-vitree-rive-sud",
             },
             {
               kind: "image",
@@ -71,7 +71,7 @@ export const page: PageTemplateData = {
                 alt: "Escalier refait avec rampe en verre",
               },
               caption: "Escalier refait, Vaudreuil-Dorion",
-              href: "/zones/vaudreuil-dorion",
+              href: "/chantiers/escalier-verre-vaudreuil-dorion",
             },
             {
               kind: "image",
@@ -80,7 +80,7 @@ export const page: PageTemplateData = {
                 alt: "Plancher de bois franc neuf dans une pièce rénovée",
               },
               caption: "Bois franc posé, Vaudreuil-Dorion",
-              href: "/zones/vaudreuil-dorion",
+              href: "/chantiers/bois-franc-vaudreuil-dorion",
             },
             {
               kind: "image",
@@ -89,7 +89,7 @@ export const page: PageTemplateData = {
                 alt: "Cuisine blanche rénovée avec îlot en quartz",
               },
               caption: "Cuisine avec îlot, Rive-Sud",
-              href: "/zones/rive-sud",
+              href: "/chantiers/cuisine-ilot-quartz-rive-sud",
             },
             {
               kind: "text",

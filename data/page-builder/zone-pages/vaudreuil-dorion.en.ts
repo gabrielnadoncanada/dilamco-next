@@ -165,6 +165,7 @@ export const zoneVaudreuilDorionPageEn: PageTemplateData = {
           tiles: [
             {
               kind: "image",
+              href: "/chantiers/escalier-verre-vaudreuil-dorion",
               span: "tall",
               image: {
                 src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
@@ -183,6 +184,7 @@ export const zoneVaudreuilDorionPageEn: PageTemplateData = {
             },
             {
               kind: "image",
+              href: "/chantiers/bois-franc-vaudreuil-dorion",
               image: {
                 src: "/images/realisations/plancher-bois-franc-neuf-01.webp",
                 alt: "Hardwood floor installed in a Vaudreuil-Dorion house",

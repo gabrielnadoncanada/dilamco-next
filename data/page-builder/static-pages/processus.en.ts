@@ -1,4 +1,5 @@
 import type { PageTemplateData } from "@/features/page-builder";
+import { localizePath } from "@/seo/i18n-path";
 import { serviceJsonLd } from "@/seo/schema/builders";
 import { SITE } from "@/seo/schema/site";
 
@@ -20,7 +21,7 @@ export const pageEn: PageTemplateData = {
       name: "Residential renovation project management",
       description:
         "How a project runs with a general contractor: site visit and estimate, itemized quote, written contract with schedule, municipal permit, coordinated site work, deficiency list, handover and guarantee.",
-      url: SITE.url + "/processus",
+      url: SITE.url + localizePath("/processus", "en"),
       serviceType: "Renovation project management",
       areaServed: [
         "West Island",

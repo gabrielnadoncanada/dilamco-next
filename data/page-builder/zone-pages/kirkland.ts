@@ -32,9 +32,9 @@ import { SITE } from "@/seo/schema/site";
 export const zoneKirklandPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Entrepreneur général à Kirkland",
+    title: "Entrepreneur général à Kirkland et agrandissement",
     description:
-      "Agrandissement de maison, salle de bain, cuisine et sous-sol à Kirkland. Entrepreneur en rénovation licencié RBQ : permis et chantier gérés pour vous.",
+      "Agrandissement à Kirkland sans plans ? Préparez vos documents avec Dilamco. Rénovation de cuisine, de salle de bain et de sous-sol aussi offerte.",
     path: "/zones/kirkland",
     ogAlt: "Rénovation résidentielle à Kirkland par Dilamco",
   },
@@ -137,6 +137,18 @@ export const zoneKirklandPage: PageTemplateData = {
       },
     },
     {
+      id: "preparation",
+      content: {
+        type: "cta",
+        variant: "interactive-split",
+        props: {
+          view: "checklist",
+          heading: "Préparez votre agrandissement à Kirkland",
+          city: "Kirkland"
+        }
+      }
+    },
+    {
       id: "services",
       content: {
         type: "grid",
@@ -223,6 +235,10 @@ export const zoneKirklandPage: PageTemplateData = {
         props: {
           heading: "Questions fréquentes à Kirkland",
           items: [
+            {
+              q: "Puis-je faire examiner mon agrandissement à Kirkland sans plans ?",
+              a: "Oui. Indiquez à Dilamco si vous envisagez un étage, un garage ou une rallonge et donnez la surface approximative. Un croquis, quelques photos et votre certificat de localisation, si vous l’avez, aident à étudier l’espace disponible. La Ville décide de la délivrance du permis.",
+            },
             {
               q: "Où demande-t-on un permis de rénovation à Kirkland ?",
               a: "Au Service de l'aménagement urbain, 17200, boulevard Hymus, ou en ligne sur le portail de la Ville. Nous préparons le dossier, nous le déposons et nous répondons à l'inspecteur.",

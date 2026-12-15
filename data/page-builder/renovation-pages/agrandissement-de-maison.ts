@@ -7,7 +7,7 @@ export const agrandissementMaisonPage: PageTemplateData = {
   metadata: {
     title: "Agrandissement de maison, Ouest-de-l'Île et Montréal",
     description:
-      "Agrandissement résidentiel : zonage, permis, fondations, structure, enveloppe et raccordements. Entrepreneur général licencié RBQ.",
+      "Rallonge, garage ou étage supplémentaire dans l’Ouest-de-l’Île ? Préparez votre liste de documents et faites examiner votre projet avec ou sans plans.",
     path: "/services/renovation/agrandissement-de-maison",
     ogAlt: "Agrandissement de maison par un entrepreneur général",
   },
@@ -66,6 +66,17 @@ export const agrandissementMaisonPage: PageTemplateData = {
           caption: "Agrandissements, Ouest-de-l'Île et Laval",
         },
       },
+    },
+    {
+      id: "preparation",
+      content: {
+        type: "cta",
+        variant: "interactive-split",
+        props: {
+          view: "checklist",
+          heading: "Préparez votre agrandissement"
+        }
+      }
     },
     {
       id: "included",

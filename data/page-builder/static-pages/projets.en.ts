@@ -61,7 +61,7 @@ export const pageEn: PageTemplateData = {
                 alt: "Renovated bathroom with a glass walk-in shower",
               },
               caption: "Bathroom redone, South Shore",
-              href: "/zones/rive-sud",
+              href: "/chantiers/douche-vitree-rive-sud",
             },
             {
               kind: "image",
@@ -71,7 +71,7 @@ export const pageEn: PageTemplateData = {
                 alt: "Rebuilt staircase with a glass railing",
               },
               caption: "Staircase redone, Vaudreuil-Dorion",
-              href: "/zones/vaudreuil-dorion",
+              href: "/chantiers/escalier-verre-vaudreuil-dorion",
             },
             {
               kind: "image",
@@ -80,7 +80,7 @@ export const pageEn: PageTemplateData = {
                 alt: "New hardwood floor in a renovated room",
               },
               caption: "Hardwood floor, Vaudreuil-Dorion",
-              href: "/zones/vaudreuil-dorion",
+              href: "/chantiers/bois-franc-vaudreuil-dorion",
             },
             {
               kind: "image",
@@ -89,7 +89,7 @@ export const pageEn: PageTemplateData = {
                 alt: "Renovated white kitchen with a quartz island",
               },
               caption: "Kitchen with an island, South Shore",
-              href: "/zones/rive-sud",
+              href: "/chantiers/cuisine-ilot-quartz-rive-sud",
             },
             {
               kind: "text",

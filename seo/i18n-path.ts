@@ -1,3 +1,5 @@
+import siteSlugs from "./site-slugs.json";
+export const CASE_EN: Record<string, string> = siteSlugs;
 import blogSlugs from "./blog-slugs.json";
 
 // Source unique de vérité pour la traduction des segments d'URL (FR interne -> EN externe).
@@ -6,6 +8,7 @@ import blogSlugs from "./blog-slugs.json";
 const EN_SEGMENT: Record<string, string> = {
   blogue: "blog",
   projets: "projects",
+  chantiers: "case-studies",
   "a-propos": "about",
   processus: "process",
   "politique-de-confidentialite": "privacy-policy",
@@ -71,6 +74,7 @@ export function localizePath(path: string, locale: "fr" | "en"): string {
     segs[1] = ZONE_EN[segs[1]] ?? segs[1];
   }
   // Traduit le slug d'article (2e segment) sous /blogue.
+  if (head === "chantiers" && segs[1]) segs[1] = CASE_EN[segs[1]] ?? segs[1];
   if (head === "blogue" && segs[1]) {
     segs[1] = BLOG_SLUG_EN[segs[1]] ?? segs[1];
   }

@@ -46,7 +46,7 @@ export const page: PageTemplateData = {
           proofs: [
             { title: "2004", description: "Licence RBQ depuis" },
             { title: "5,0", description: "Note Google" },
-            { title: "24 h", description: "Premier retour" },
+            { title: "24–48 h", description: "Premier retour" },
           ],
         },
       },
@@ -164,7 +164,7 @@ export const page: PageTemplateData = {
           steps: [
             {
               number: "1",
-              title: "Premier retour en 24 h",
+              title: "Premier retour en 24 à 48 h ouvrables",
               description: "Vous décrivez le projet, on fixe la visite et un ordre de grandeur.",
             },
             {
@@ -255,7 +255,7 @@ export const page: PageTemplateData = {
         variant: "band-split-actions",
         props: {
           heading: "Parlez-nous de votre projet",
-          intro: "Décrivez votre projet, nous vous rappelons en 24 heures ouvrables.",
+          intro: "Décrivez votre projet, nous vous rappelons en 24 à 48 heures ouvrables.",
           actions: [
             { label: "Soumission gratuite", href: "/contact", variant: "primary" },
             { label: "Voir nos réalisations", href: "/projets", variant: "ghost" },

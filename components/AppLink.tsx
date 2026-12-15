@@ -2,7 +2,7 @@
 
 import type { ComponentProps, ReactNode } from "react";
 import { Link } from "@/i18n/navigation";
-import { RENOVATION_EN, ZONE_EN, BLOG_SLUG_EN } from "@/seo/i18n-path";
+import { RENOVATION_EN, ZONE_EN, CASE_EN, BLOG_SLUG_EN } from "@/seo/i18n-path";
 
 // Templates littéraux par type de rénovation (slug traduit via routing.ts).
 // Énumérés (pas de générique [type]) car routing.ts ne déclare que les valeurs
@@ -31,6 +31,7 @@ const TEMPLATES = [
   "/processus",
   "/blogue",
   ...BLOG_TEMPLATES,
+  ...Object.keys(CASE_EN).map((s)=>`/chantiers/${s}`),
   "/politique-de-confidentialite",
   "/conditions-dutilisation",
   "/landing",

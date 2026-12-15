@@ -15,7 +15,8 @@ export function createPageMetadata(
   const frUrl = `${SITE.url}${localizedPaths?.fr ?? localizePath(path, "fr")}`;
   const enUrl = `${SITE.url}${localizedPaths?.en ?? localizePath(path, "en")}`;
   const url = locale === "fr" ? frUrl : enUrl;
-  const alt = ogAlt ?? `${title} | ${SITE.name}`;
+  const fullTitle = title.endsWith(' | ' + SITE.name) ? title : `${title} | ${SITE.name}`;
+  const alt = ogAlt ?? fullTitle;
   const defaultImage = {
     url: DEFAULT_OG_IMAGE,
     width: 1200,
@@ -51,7 +52,7 @@ export function createPageMetadata(
           }
         : { type: "website" as const }),
       url,
-      title: `${title} | ${SITE.name}`,
+      title: fullTitle,
       description,
       siteName: SITE.name,
       locale: OG_LOCALE[locale],
@@ -59,7 +60,7 @@ export function createPageMetadata(
     },
     twitter: {
       card: "summary_large_image",
-      title: `${title} | ${SITE.name}`,
+      title: fullTitle,
       description,
       images: [resolvedImage.url],
     },

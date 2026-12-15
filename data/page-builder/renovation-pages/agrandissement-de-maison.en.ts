@@ -7,7 +7,7 @@ export const agrandissementMaisonPageEn: PageTemplateData = {
   metadata: {
     title: "Home addition in the West Island and Montreal",
     description:
-      "Residential addition: zoning, permit, foundation, structure, envelope and service connections. RBQ-licensed general contractor.",
+      "Planning an extension, garage or second storey in Montreal’s West Island? Get a document checklist and request a project review with or without plans.",
     path: "/services/renovation/agrandissement-de-maison",
     ogAlt: "Home addition by a general contractor",
   },
@@ -66,6 +66,17 @@ export const agrandissementMaisonPageEn: PageTemplateData = {
           caption: "Additions in the West Island and Laval",
         },
       },
+    },
+    {
+      id: "preparation",
+      content: {
+        type: "cta",
+        variant: "interactive-split",
+        props: {
+          view: "checklist",
+          heading: "Plan your home addition"
+        }
+      }
     },
     {
       id: "included",

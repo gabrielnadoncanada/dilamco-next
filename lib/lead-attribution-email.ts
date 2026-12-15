@@ -20,13 +20,15 @@ const attributionSchema = z.object({
 type Touch = z.infer<typeof touchSchema>;
 
 const REFERRER_SOURCES: Array<[RegExp, string]> = [
+  [/^gemini\.google\.com$/, "Gemini"],
+  [/^copilot\.microsoft\.com$/, "Copilot"],
+  [/(^|\.)claude\.ai$/, "Claude"],
   [/(^|\.)google\./, "Google (recherche)"],
   [/(^|\.)bing\.com$/, "Bing (recherche)"],
   [/(^|\.)duckduckgo\.com$/, "DuckDuckGo (recherche)"],
   [/(^|\.)yahoo\./, "Yahoo (recherche)"],
   [/(^|\.)(chatgpt\.com|openai\.com)$/, "ChatGPT"],
   [/(^|\.)perplexity\.ai$/, "Perplexity"],
-  [/(^|\.)(claude\.ai|gemini\.google\.com|copilot\.microsoft\.com)$/, "Assistant IA"],
   [/(^|\.)(facebook\.com|fb\.com|instagram\.com)$/, "Facebook / Instagram"],
 ];
 

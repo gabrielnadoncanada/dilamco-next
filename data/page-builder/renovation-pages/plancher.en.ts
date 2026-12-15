@@ -205,6 +205,27 @@ export const renovationPlancherPageEn: PageTemplateData = {
       },
     },
     {
+      id: "ressources",
+      content: {
+        type: "grid",
+        variant: "link-cards-compact",
+        props: {
+          heading: "Two projects in Vaudreuil-Dorion",
+          columns: "2",
+          items: [
+            {
+              title: "Hardwood flooring",
+              href: "/chantiers/bois-franc-vaudreuil-dorion"
+            },
+            {
+              title: "Staircase with a glass railing",
+              href: "/chantiers/escalier-verre-vaudreuil-dorion"
+            }
+          ]
+        }
+      }
+    },
+    {
       id: "faq",
       content: {
         type: "faq",

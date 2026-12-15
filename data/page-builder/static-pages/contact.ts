@@ -168,7 +168,7 @@ export const page: PageTemplateData = {
                   placeholder: "Sélectionner...",
                   required: true,
                   helper:
-                    "Nos mandats de rénovation démarrent généralement autour de 25 000 $.",
+                    "Nos mandats tournent habituellement autour de 25 000 $ ou plus. Pour une salle d’eau ou un rafraîchissement, indiquez votre budget réel et les travaux souhaités.",
                   options: [
                     { label: "Moins de 15 000 $", value: "moins-15000" },
                     { label: "15 000 $ à 25 000 $", value: "15000-25000" },
