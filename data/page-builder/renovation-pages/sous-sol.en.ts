@@ -191,9 +191,9 @@ export const renovationSousSolPageEn: PageTemplateData = {
           ],
           note: "Drainage or foundation repairs are priced separately.",
           action: {
-            label: "Free quote",
-            href: "/contact",
-            variant: "primary",
+            label: "Estimate my budget, item by item",
+            href: "/blogue/cout-finition-sous-sol",
+            variant: "ghost",
           },
         },
       },
@@ -228,10 +228,10 @@ export const renovationSousSolPageEn: PageTemplateData = {
             },
             {
               kind: "text",
-              title: "Flooded basement?",
+              title: "What does a finished basement cost?",
               description:
-                "We rebuild after water damage and work with your insurer.",
-              href: "/services/renovation/apres-sinistre",
+                "Our two price ranges, explained item by item.",
+              href: "/blogue/cout-finition-sous-sol",
             },
             {
               kind: "text",

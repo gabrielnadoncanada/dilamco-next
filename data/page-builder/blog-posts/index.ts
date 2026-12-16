@@ -13,6 +13,8 @@ import { post as permisAgrandissement } from "./permis-agrandissement-maison";
 import { post as permisAgrandissementEn } from "./permis-agrandissement-maison.en";
 import { post as coutSalleDeBain } from "./cout-renovation-salle-de-bain";
 import { post as coutSalleDeBainEn } from "./cout-renovation-salle-de-bain.en";
+import { post as coutFinitionSousSol } from "./cout-finition-sous-sol";
+import { post as coutFinitionSousSolEn } from "./cout-finition-sous-sol.en";
 
 // Ajouter un article : 1) une ligne dans seo/blog-slugs.json (slug FR → EN),
 // 2) <slug>.ts + <slug>.en.ts ici, 3) la paire ci-dessous. Routing, liens,
@@ -24,6 +26,7 @@ const PAIRS: Array<{ fr: BlogPost; en: BlogPost }> = [
   { fr: sousSolApresDegatEau, en: sousSolApresDegatEauEn },
   { fr: permisAgrandissement, en: permisAgrandissementEn },
   { fr: coutSalleDeBain, en: coutSalleDeBainEn },
+  { fr: coutFinitionSousSol, en: coutFinitionSousSolEn },
 ];
 
 for (const { fr, en } of PAIRS) {

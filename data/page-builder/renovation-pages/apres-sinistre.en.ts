@@ -1,3 +1,4 @@
+// "eau-hiver" section and frozen pipe / sewer backup FAQ (added 2026-12-16): sources in apres-sinistre.ts.
 import type { PageTemplateData } from "@/features/page-builder";
 import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
@@ -112,6 +113,41 @@ export const renovationApresSinistrePageEn: PageTemplateData = {
                 "We cut the finishes and insulation back to sound height",
                 "We re-examine the drain, the pump and the cracks",
                 "We apply for the permit if the basement is refinished",
+              ],
+            },
+          ],
+        },
+      },
+    },
+    {
+      id: "eau-hiver",
+      content: {
+        type: "grid",
+        variant: "icon-cards-bullets",
+        props: {
+          heading: "Burst frozen pipe or sewer backup",
+          intro:
+            "The two water damages that come back every winter and every spring, and what we do afterwards.",
+          columns: "2",
+          items: [
+            {
+              title: "Frozen pipe that bursts",
+              icon: "snowflake",
+              bullets: [
+                "Shut off the main water valve, then call a plumber",
+                "Freezing mostly hits pipes in an exterior wall or an unheated room",
+                "Once the wall is dry, we replace the insulation, vapour barrier and drywall",
+                "When you are away for a while, CAA-Québec advises keeping at least 10°C",
+              ],
+            },
+            {
+              title: "Sewer backup",
+              icon: "droplets",
+              bullets: [
+                "A specialized firm cleans and decontaminates before we arrive",
+                "Covered only if your policy has the ground water and sewer endorsement",
+                "We remove the damaged finishes, then rebuild walls, floors and doors",
+                "In Montreal, a backwater valve is mandatory and must stay accessible",
               ],
             },
           ],
@@ -300,6 +336,14 @@ export const renovationApresSinistrePageEn: PageTemplateData = {
             {
               q: "What if you uncover more damage?",
               a: "That is common behind a flooded wall. We photograph it, price it in writing and let you add to your claim before we carry on.",
+            },
+            {
+              q: "A frozen pipe burst in my home. What should I do?",
+              a: "Shut off the main water valve and cut the power if water is getting near outlets. Call a plumber, then your insurer. According to CAA-Québec, most policies cover damage caused by freezing, but not the plumber's bill. Once the space is dry, we open the wet walls and rebuild.",
+            },
+            {
+              q: "Does my insurance cover a sewer backup?",
+              a: "Only if your policy includes the endorsement for ground water and sewer damage, according to CAA-Québec. Check with your insurer before the work starts. After a specialized firm has cleaned up, we rebuild the basement and give you a line-by-line price.",
             },
             {
               q: "Is a permit required to rebuild?",

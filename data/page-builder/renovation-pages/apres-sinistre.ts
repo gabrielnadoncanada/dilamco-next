@@ -1,3 +1,17 @@
+// Section « eau-hiver » et FAQ tuyau gelé / refoulement (ajoutées le 2026-12-16).
+// Sources consultées le 2026-12-16 :
+// - CAA-Québec, « Tuyau gelé : que faire et comment l'éviter » (mis à jour le 17 déc. 2025) :
+//   tuyaux dans les murs extérieurs ou un espace non chauffé les plus vulnérables ; la plupart
+//   des polices couvrent les dommages causés par le gel, mais pas les frais du plombier ;
+//   garder au moins 10 °C pendant une absence.
+//   https://www.caaquebec.com/fr/conseils/entretenir-une-residence/tuyaux-geles-il-faut-agir-vite-et-bien
+// - CAA-Québec, « Dégâts d'eau et assurance habitation : couvert ou pas? » (17 avril 2026) :
+//   refoulement d'égout couvert seulement avec l'avenant « Dommages par l'eau – Eau du sol et égouts ».
+//   https://www.caaquebec.com/fr/pour-vos-assurances/conseils/conseil/sujet/degats-deau-et-assurance-couvert-ou-pas/
+// - Ville de Montréal, clapet antiretour obligatoire sur les appareils de plomberie, à garder
+//   accessible (mis à jour le 15 juillet 2025).
+//   https://montreal.ca/articles/clapet-antiretour-la-cle-pour-prevenir-refoulement-degout-et-inondation-27249
+// Dilamco ne fait ni pompage, ni assèchement, ni décontamination (FAQ de cette page).
 import type { PageTemplateData } from "@/features/page-builder";
 import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
@@ -112,6 +126,41 @@ export const renovationApresSinistrePage: PageTemplateData = {
                 "On enlève les finis et l'isolant jusqu'à hauteur saine",
                 "On réexamine le drain, la pompe et les fissures",
                 "On demande le permis si le sous-sol est refini",
+              ],
+            },
+          ],
+        },
+      },
+    },
+    {
+      id: "eau-hiver",
+      content: {
+        type: "grid",
+        variant: "icon-cards-bullets",
+        props: {
+          heading: "Tuyau gelé ou refoulement d'égout",
+          intro:
+            "Les deux dégâts d'eau qui reviennent chaque hiver et chaque printemps, et ce qu'on fait après.",
+          columns: "2",
+          items: [
+            {
+              title: "Tuyau gelé qui éclate",
+              icon: "snowflake",
+              bullets: [
+                "Fermez l'entrée d'eau principale, puis appelez un plombier",
+                "Le gel frappe surtout les tuyaux dans un mur extérieur ou une pièce non chauffée",
+                "Une fois le mur sec, on remplace l'isolant, le pare-vapeur et le gypse",
+                "Dans une absence prolongée, CAA-Québec conseille de garder au moins 10 °C",
+              ],
+            },
+            {
+              title: "Refoulement d'égout",
+              icon: "droplets",
+              bullets: [
+                "Une firme spécialisée nettoie et décontamine avant notre arrivée",
+                "Couvert seulement si la police comprend l'avenant eau du sol et égouts",
+                "On retire les finis touchés, puis on refait murs, plancher et portes",
+                "À Montréal, le clapet antiretour est obligatoire et doit rester accessible",
               ],
             },
           ],
@@ -300,6 +349,14 @@ export const renovationApresSinistrePage: PageTemplateData = {
             {
               q: "Et si vous découvrez d'autres dommages ?",
               a: "C'est fréquent derrière un mur inondé. On photographie, on chiffre par écrit et on vous laisse ajouter à votre réclamation avant de continuer.",
+            },
+            {
+              q: "Un tuyau gelé a éclaté chez moi, que faire ?",
+              a: "Fermez l'entrée d'eau principale et coupez le courant si l'eau approche des prises. Appelez un plombier, puis votre assureur. Selon CAA-Québec, la plupart des polices couvrent les dommages causés par le gel, mais pas la facture du plombier. Une fois les lieux asséchés, on ouvre les murs mouillés et on reconstruit.",
+            },
+            {
+              q: "Mon assurance couvre-t-elle un refoulement d'égout ?",
+              a: "Seulement si votre police comprend l'avenant pour les dommages par l'eau du sol et des égouts, selon CAA-Québec. Vérifiez-le avec votre assureur avant les travaux. Après le nettoyage par une firme spécialisée, on reconstruit le sous-sol et on vous remet le prix ligne par ligne.",
             },
             {
               q: "Faut-il un permis pour reconstruire ?",

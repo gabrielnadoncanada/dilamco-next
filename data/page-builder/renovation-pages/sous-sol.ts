@@ -191,9 +191,9 @@ export const renovationSousSolPage: PageTemplateData = {
           ],
           note: "Les réparations de drainage ou de fondation sont chiffrées à part.",
           action: {
-            label: "Soumission gratuite",
-            href: "/contact",
-            variant: "primary",
+            label: "Estimer mon budget, poste par poste",
+            href: "/blogue/cout-finition-sous-sol",
+            variant: "ghost",
           },
         },
       },
@@ -228,10 +228,10 @@ export const renovationSousSolPage: PageTemplateData = {
             },
             {
               kind: "text",
-              title: "Sous-sol inondé ?",
+              title: "Combien coûte un sous-sol fini ?",
               description:
-                "On reconstruit après un dégât d'eau, avec votre assureur.",
-              href: "/services/renovation/apres-sinistre",
+                "Nos deux fourchettes de prix, expliquées poste par poste.",
+              href: "/blogue/cout-finition-sous-sol",
             },
             {
               kind: "text",
