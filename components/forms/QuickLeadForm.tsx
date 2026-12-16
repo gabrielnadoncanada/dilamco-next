@@ -6,7 +6,8 @@ import { useLocale } from "next-intl";
 import { usePathname } from "next/navigation";
 import { CircleCheck, Phone } from "lucide-react";
 
-import { submitQuickLead, type ContactFormState } from "@/lib/contact-actions";
+import type { ContactFormState } from "@/lib/contact-actions";
+import { postLead } from "@/lib/post-lead";
 import { useLeadSubmitTracking } from "@/lib/use-lead-submit-tracking";
 import { LeadAttributionInput } from "@/components/forms/LeadAttributionInput";
 import { AppLink as Link } from "@/components/AppLink";
@@ -17,6 +18,11 @@ import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 import { SITE } from "@/seo/schema/site";
 import { QUICK_FORM_SERVICES, type QuickFormService } from "@/lib/quick-form-services";
+
+const submitQuickLead = postLead("/api/lead/quick", {
+  fr: "L'envoi a échoué. Appelez-nous ou réessayez dans un instant.",
+  en: "Sending failed. Call us or try again in a moment.",
+});
 
 const COPY = {
   fr: {

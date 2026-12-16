@@ -6,6 +6,12 @@ import { loranziRedirect } from "./lib/loranzi-redirects";
 const intlMiddleware = createMiddleware(routing);
 
 export default function middleware(request: NextRequest) {
+  // Le site n'a plus de Server Action (formulaires via /api/lead/...). Un POST
+  // portant l'en-tête Next-Action vient d'un robot ou d'un vieil onglet : on
+  // répond 410 au lieu de laisser Next lever « Failed to find Server Action ».
+  if (request.method === "POST" && request.headers.has("next-action")) {
+    return new NextResponse(null, { status: 410 });
+  }
   // The former cabinet shop moved to Loranzi (lib/loranzi-redirects.ts):
   // one 301 straight to the final URL, trailing slash or not.
   const moved = loranziRedirect(request.nextUrl.pathname);

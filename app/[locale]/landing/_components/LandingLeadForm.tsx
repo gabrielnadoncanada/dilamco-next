@@ -4,14 +4,17 @@ import { useActionState } from "react";
 import { useFormStatus } from "react-dom";
 import { ArrowRight, Loader2 } from "lucide-react";
 
-import {
-  submitContactLead,
-  type ContactFormState,
-} from "@/lib/contact-actions";
+import type { ContactFormState } from "@/lib/contact-actions";
+import { postLead } from "@/lib/post-lead";
 import { useLeadSubmitTracking } from "@/lib/use-lead-submit-tracking";
 import { LeadAttributionInput } from "@/components/forms/LeadAttributionInput";
 import { Button } from "./button";
 import { cn } from "@/lib/utils";
+
+const submitContactLead = postLead("/api/lead/contact", {
+  fr: "L'envoi a échoué. Appelez-nous ou réessayez dans un instant.",
+  en: "Sending failed. Call us or try again in a moment.",
+});
 
 const initialState: ContactFormState = {
   status: "idle",

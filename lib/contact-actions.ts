@@ -1,5 +1,3 @@
-"use server";
-
 import { newLeadId } from "@/lib/lead-id";
 import { Resend } from "resend";
 import { z } from "zod";

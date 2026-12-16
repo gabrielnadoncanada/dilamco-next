@@ -1,6 +1,7 @@
 "use client";
 
-import { submitContactLead, type ContactFormState } from "@/lib/contact-actions";
+import type { ContactFormState } from "@/lib/contact-actions";
+import { postLead } from "@/lib/post-lead";
 import { useLeadSubmitTracking } from "@/lib/use-lead-submit-tracking";
 import { LeadAttributionInput } from "@/components/forms/LeadAttributionInput";
 import { FileUploadField } from "@/components/forms/FileUploadField";
@@ -26,6 +27,11 @@ import { useFormStatus } from "react-dom";
 
 import type { SplitDetailsFormCardProps } from "./schema";
 import { cn } from "@/lib/utils";
+
+const submitContactLead = postLead("/api/lead/contact", {
+  fr: "L'envoi a échoué. Appelez-nous ou réessayez dans un instant.",
+  en: "Sending failed. Call us or try again in a moment.",
+});
 
 const iconMap = {
   mail: Mail,
