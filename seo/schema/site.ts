@@ -81,19 +81,25 @@ export const SITE = {
   googleReviewsUrl: "https://www.google.com/maps?cid=1172558842127738915",
   reviews: {
     ratingValue: 5,
-    reviewCount: 10, // fiche Google vérifiée le 2026-11-29
+    reviewCount: 10, // fiche Google vérifiée le 2026-12-17 (10 avis, tous 5 étoiles, 3 avec texte)
     // Avis avec texte affichés sur le site (extraits de la fiche Google).
     items: [
       {
+        author: "Jaël Atam",
+        rating: 5,
+        datePublished: "2026-07-01",
+        body: "Excellente entreprise. Je suis satisfait de ma nouvelle cuisine. Merci!",
+      },
+      {
         author: "Mélina Desbiens",
         rating: 5,
-        datePublished: "2025-12-15",
+        datePublished: "2025-12-12",
         body: "Excellent contracteur. Ils ont fait mes planchers et autres projets et nous sommes très satisfaites. Je recommande 100%.",
       },
       {
         author: "Jean-Philippe Hébert",
         rating: 5,
-        datePublished: "2026-03-15",
+        datePublished: "2026-03-08",
         body: "L'expérience client au cœur des services de Dilamco Construction !",
       },
     ],

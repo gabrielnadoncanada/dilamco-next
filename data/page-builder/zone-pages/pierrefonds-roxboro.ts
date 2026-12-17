@@ -71,7 +71,7 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
           eyebrow: "Entrepreneur général à",
           heading: "Pierrefonds-Roxboro",
           description:
-            "Rénovation, sous-sol et reconstruction après dégât d'eau pour les maisons de l'arrondissement, depuis notre bureau de la rue Larocque.",
+            "Entrepreneur général licencié RBQ depuis 2004, établi rue Larocque à Pierrefonds : rénovation, sous-sol et reconstruction après dégât d'eau dans l'Ouest-de-l'Île.",
           actions: [
             {
               label: "Soumission gratuite",
@@ -91,7 +91,11 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
           facts: [
             {
               label: "Notre base",
-              value: "Notre bureau est rue Larocque, dans l'arrondissement",
+              value: "18625, rue Larocque, Pierrefonds-Roxboro",
+            },
+            {
+              label: "Licence RBQ",
+              value: "8306-0806-27, entrepreneur général 1.2 et 1.3",
             },
             {
               label: "Où demander le permis",
@@ -100,10 +104,6 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
             {
               label: "Type de maisons",
               value: "Des bungalows et des cottages bâtis entre 1950 et 1980",
-            },
-            {
-              label: "Premier retour",
-              value: "Un premier retour en 24 à 48 heures ouvrables",
             },
           ],
         },

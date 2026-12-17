@@ -44,7 +44,7 @@ export const pageEn: PageTemplateData = {
           badges: ["West Island", "Montréal", "Laval"],
           heading: "West Island general contractor, city by city",
           description:
-            "We renovate across the West Island, Montréal, Laval, Vaudreuil-Soulanges and the South Shore.",
+            "Our office is in Pierrefonds-Roxboro, on rue Larocque. We renovate across the West Island, Montréal, Laval, Vaudreuil-Soulanges and the South Shore.",
           actions: [
             {
               label: "Request a quote",
@@ -72,7 +72,7 @@ export const pageEn: PageTemplateData = {
             {
               title: "Pierrefonds-Roxboro",
               href: "/zones/pierrefonds-roxboro",
-              description: "Our office is here",
+              description: "Our head office, at 18625 rue Larocque",
             },
             {
               title: "Dollard-des-Ormeaux",

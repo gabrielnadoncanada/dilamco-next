@@ -51,7 +51,7 @@ export const page: PageTemplateData = {
           badges: ["Ouest-de-l'Île", "Montréal", "Laval"],
           heading: "Onze secteurs desservis, ville par ville",
           description:
-            "Nous rénovons dans l'Ouest-de-l'Île, à Montréal, à Laval, dans Vaudreuil-Soulanges et sur la Rive-Sud.",
+            "Notre bureau est à Pierrefonds-Roxboro, rue Larocque. Nous rénovons dans l'Ouest-de-l'Île, à Montréal, à Laval, dans Vaudreuil-Soulanges et sur la Rive-Sud.",
           actions: [
             {
               label: "Demander une soumission",
@@ -79,7 +79,7 @@ export const page: PageTemplateData = {
             {
               title: "Pierrefonds-Roxboro",
               href: "/zones/pierrefonds-roxboro",
-              description: "Notre bureau est ici",
+              description: "Notre siège social, au 18625, rue Larocque",
             },
             {
               title: "Dollard-des-Ormeaux",

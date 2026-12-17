@@ -46,7 +46,7 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
           eyebrow: "General contractor in",
           heading: "Pierrefonds-Roxboro",
           description:
-            "Renovations, basements and rebuilding after water damage for borough homes, from our office on rue Larocque.",
+            "RBQ-licensed general contractor since 2004, based on rue Larocque in Pierrefonds: renovations, basements and rebuilding after water damage across the West Island.",
           actions: [
             {
               label: "Free quote",
@@ -66,7 +66,11 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
           facts: [
             {
               label: "Our base",
-              value: "Our office is on rue Larocque, inside the borough",
+              value: "18625 rue Larocque, Pierrefonds-Roxboro",
+            },
+            {
+              label: "RBQ licence",
+              value: "8306-0806-27, general contractor classes 1.2 and 1.3",
             },
             {
               label: "Where to apply for the permit",
@@ -75,10 +79,6 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
             {
               label: "Type of homes",
               value: "Bungalows and cottages built between 1950 and 1980",
-            },
-            {
-              label: "First reply",
-              value: "You hear back within 24 to 48 business hours",
             },
           ],
         },
