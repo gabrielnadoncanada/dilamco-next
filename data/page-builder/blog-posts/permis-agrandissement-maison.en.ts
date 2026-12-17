@@ -8,10 +8,11 @@ export const post: BlogPost = {
   locale: "en",
   category: "permis",
   publishedAt: "2026-11-24",
-  title: "What a home addition permit costs in the West Island in 2026",
-  metaTitle: "Home addition permit, cost and timeline (2026)",
+  updatedAt: "2026-12-17",
+  title: "What a home addition costs in 2026, permit included",
+  metaTitle: "Home addition cost, permit and timeline (2026)",
   description:
-    "Permit fees, timelines, design review, architect or not: what Beaconsfield, Kirkland, Pointe-Claire, DDO, Dorval and three other areas require in 2026.",
+    "Home addition in 2026: $125,000 to $200,000 for a one-storey extension, plus the permit. Timelines, design review and required plans, city by city.",
   excerpt:
     "City by city, what the permit costs, how long it takes and which plans the City asks for before you build an addition.",
   cover: {
@@ -23,6 +24,7 @@ export const post: BlogPost = {
       type: "callout",
       title: "In short",
       items: [
+        "The work itself: **$125,000 to $200,000** for a one-storey extension, going by prices published in Greater Montreal in 2026.",
         "Every addition needs a **building permit** from the city or the borough.",
         "The permit costs **$8 to $14.75 per $1,000 of work** in the West Island; Vaudreuil-Dorion charges $3.50 per m² added instead.",
         "An addition visible from the street goes before a design review committee almost everywhere: plan for **months**, not weeks.",
@@ -78,6 +80,19 @@ export const post: BlogPost = {
     {
       type: "p",
       text: "The fee is calculated on the estimated value of the work, not on the price you negotiate. Pointe-Claire even sets a floor of $1,410 per m² of added floor area: a 50 m² addition is calculated on at least $70,500 there.",
+    },
+    {
+      type: "h2",
+      text: "And what does the addition itself cost?",
+      id: "cout-agrandissement",
+    },
+    {
+      type: "p",
+      text: "**The permit is only about 1% of the bill.** Going by prices that Greater Montreal contractors publish for 2026, a one-storey extension on a foundation starts around $125,000 for 12 x 12 ft and $170,000 for 12 x 25 ft. Building the same extension on two levels takes the budget to $150,000 or more.",
+    },
+    {
+      type: "p",
+      text: "Adding a storey on top of the existing house is priced by the square foot instead: $175 to $400, as long as the engineer confirms the foundation can carry the weight. What each range includes is on our [Home addition](/services/renovation/agrandissement-de-maison) page.",
     },
     {
       type: "h2",

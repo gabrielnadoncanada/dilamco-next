@@ -6,7 +6,7 @@ export const pageEn: PageTemplateData = {
   metadata: {
     title: "General Contractor, Renovation — West Island | Dilamco",
     description:
-      "RBQ-licensed general contractor since 2004. Kitchen, bathroom, basement and home addition renovations across the West Island and Greater Montréal.",
+      "RBQ-licensed general contractor since 2004, based in Pierrefonds-Roxboro. Kitchen, bathroom, basement and home addition renovations across the West Island.",
     path: "/",
     ogAlt: "Residential renovation site managed by Dilamco",
   },

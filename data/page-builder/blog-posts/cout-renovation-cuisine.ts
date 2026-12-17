@@ -33,9 +33,9 @@ export const post: BlogPost = {
   category: "budget",
   publishedAt: "2026-10-08",
   title: "Combien coûte une rénovation de cuisine au Québec en 2026",
-  metaTitle: "Coût d'une rénovation de cuisine au Québec (prix 2026)",
+  metaTitle: "Rénovation de cuisine au Québec : prix et budget 2026",
   description:
-    "Rénovation de cuisine en 2026 : 25 000 à 50 000 $ avant taxes pour une cuisine complète. Deux vraies soumissions ventilées poste par poste.",
+    "Combien coûte une rénovation de cuisine ? 25 000 à 50 000 $ avant taxes pour une cuisine complète au Québec en 2026, selon 2 vraies soumissions détaillées.",
   excerpt:
     "Deux de nos vraies soumissions, poste par poste, ce qui fait bouger la facture, les délais et les erreurs qui coûtent le plus cher.",
   cover: {

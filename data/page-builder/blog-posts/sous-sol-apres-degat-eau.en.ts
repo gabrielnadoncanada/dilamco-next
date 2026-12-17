@@ -16,9 +16,9 @@ export const post: BlogPost = {
   category: "sinistre",
   publishedAt: "2026-10-08",
   title: "Flooded basement: the steps, from drying out to rebuilding",
-  metaTitle: "Flooded basement: what to do after water damage",
+  metaTitle: "Rebuilding a basement after water damage: the steps",
   description:
-    "Basement water damage: what to do in the first hours, who dries it out, what to throw away, how to find the cause and rebuild without a repeat.",
+    "Rebuilding after basement water damage: what to do in the first hours, who dries it out, what to throw away, how to find the cause and avoid a repeat.",
   excerpt:
     "The order of steps after basement water damage, and the mistakes that bring the moisture back a year later.",
   cover: {

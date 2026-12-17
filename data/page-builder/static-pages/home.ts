@@ -6,7 +6,7 @@ export const page: PageTemplateData = {
   metadata: {
     title: "Entrepreneur général rénovation — Ouest-de-l'Île | Dilamco",
     description:
-      "Entrepreneur général RBQ depuis 2004. Rénovation de cuisine, salle de bain, sous-sol et agrandissement dans l'Ouest-de-l'Île et le Grand Montréal.",
+      "Entrepreneur général RBQ depuis 2004, basé à Pierrefonds-Roxboro. Rénovation de cuisine, salle de bain, sous-sol et agrandissement dans l'Ouest-de-l'Île.",
     path: "/",
     ogAlt: "Chantier de rénovation résidentielle coordonné par Dilamco",
   },

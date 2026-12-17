@@ -32,9 +32,9 @@ export const post: BlogPost = {
   category: "budget",
   publishedAt: "2026-10-08",
   title: "How much does a kitchen renovation cost in Quebec in 2026",
-  metaTitle: "Kitchen renovation cost in Quebec (2026 prices)",
+  metaTitle: "Average kitchen remodel cost in Quebec, Canada (2026)",
   description:
-    "Kitchen renovation cost in Quebec in 2026: $25,000 to $50,000 before tax for a full kitchen. Two real quotes broken down line by line.",
+    "Average kitchen renovation cost in Quebec in 2026: $25,000 to $50,000 before tax for a full kitchen, from two real quotes broken down line by line.",
   excerpt:
     "Two of our real quotes, line by line, what moves the bill, the timelines and the mistakes that cost the most.",
   cover: {

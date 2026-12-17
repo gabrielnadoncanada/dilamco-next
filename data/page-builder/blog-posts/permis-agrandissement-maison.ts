@@ -35,6 +35,12 @@
 //   documents, plans de structure par un ingénieur).
 // - Vaudreuil-Dorion : règlement 1709 (amendement 1709-40), art. 8.24.4 (3,50 $/m², min.
 //   200 $) ; PIIA 1277 limité aux zones visées.
+// Mise à jour 2026-12-17 (Search Console, 90 jours : ~1 100 affichages, 0 clic, sur
+// « agrandissement maison », « prix / estimation / soumission agrandissement maison ») :
+// titre et description visent maintenant le prix des travaux, et la section
+// « cout-agrandissement » donne les prix du MARCHÉ déjà affichés sur
+// /services/renovation/agrandissement-de-maison (sources en tête de ce fichier :
+// Précellence, RenoQuotes). Gabriel (2026-12-17) : les prix de Dilamco sont ceux du marché.
 // Contradiction connue : Beaconsfield publie « minimum 4 months » (page permis) et
 // « minimum 2 months » à ajouter (tableau des délais) ; on cite la page permis.
 
@@ -45,10 +51,11 @@ export const post: BlogPost = {
   locale: "fr",
   category: "permis",
   publishedAt: "2026-11-24",
-  title: "Combien coûte un permis d'agrandissement dans l'Ouest-de-l'Île en 2026",
-  metaTitle: "Permis d'agrandissement de maison, coût et délai (2026)",
+  updatedAt: "2026-12-17",
+  title: "Combien coûte un agrandissement de maison en 2026, permis compris",
+  metaTitle: "Agrandissement de maison : prix, permis et délais (2026)",
   description:
-    "Coût du permis, délais, comité, architecte : ce qu'exigent Beaconsfield, Kirkland, Pointe-Claire, DDO, Dorval et trois autres secteurs en 2026.",
+    "Agrandir sa maison en 2026 : de 125 000 $ à 200 000 $ pour une rallonge d'un étage, plus le permis. Délais, comité et plans exigés, ville par ville.",
   excerpt:
     "Ville par ville, ce que coûte le permis, combien de temps il prend et quels plans la Ville exige avant d'agrandir.",
   cover: {
@@ -60,6 +67,7 @@ export const post: BlogPost = {
       type: "callout",
       title: "En bref",
       items: [
+        "Les travaux eux-mêmes : **de 125 000 $ à 200 000 $** pour une rallonge d'un étage, selon les prix publiés dans le grand Montréal en 2026.",
         "Tout agrandissement exige un **permis de construction** de la ville ou de l'arrondissement.",
         "Le permis coûte de **8 $ à 14,75 $ par tranche de 1 000 $ de travaux** dans l'Ouest-de-l'Île ; Vaudreuil-Dorion compte plutôt 3,50 $ par m² ajouté.",
         "Une rallonge visible de la rue passe presque partout devant un comité qui juge son apparence : prévoyez **des mois**, pas des semaines.",
@@ -115,6 +123,19 @@ export const post: BlogPost = {
     {
       type: "p",
       text: "Le tarif se calcule sur la valeur estimée des travaux, pas sur le prix que vous négociez. Pointe-Claire impose même une valeur plancher de 1 410 $ par m² de plancher ajouté : une rallonge de 50 m² y est calculée sur au moins 70 500 $.",
+    },
+    {
+      type: "h2",
+      text: "Et l'agrandissement lui-même, combien coûte-t-il ?",
+      id: "cout-agrandissement",
+    },
+    {
+      type: "p",
+      text: "**Le permis ne pèse qu'environ 1 % de la facture.** Selon les prix publiés par les entrepreneurs du grand Montréal en 2026, une rallonge d'un étage sur fondation part d'environ 125 000 $ pour 12 x 12 pi et de 170 000 $ pour 12 x 25 pi. Monter la même rallonge sur deux niveaux fait passer le budget à 150 000 $ ou plus.",
+    },
+    {
+      type: "p",
+      text: "Ajouter un étage au-dessus de la maison existante se calcule plutôt au pied carré : de 175 $ à 400 $, à condition que l'ingénieur confirme que la fondation peut porter le poids. Les détails de ce qui est compris dans chaque fourchette sont sur notre page [Agrandissement de maison](/services/renovation/agrandissement-de-maison).",
     },
     {
       type: "h2",

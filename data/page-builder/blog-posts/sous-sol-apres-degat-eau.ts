@@ -16,9 +16,9 @@ export const post: BlogPost = {
   category: "sinistre",
   publishedAt: "2026-10-08",
   title: "Sous-sol inondé : les étapes, de l'assèchement à la reconstruction",
-  metaTitle: "Sous-sol inondé : les étapes après un dégât d'eau",
+  metaTitle: "Reconstruction après un dégât d'eau au sous-sol : étapes",
   description:
-    "Dégât d'eau au sous-sol : quoi faire les premières heures, qui assèche, quoi jeter, comment trouver la cause et reconstruire sans revivre le problème.",
+    "Reconstruction après un dégât d'eau au sous-sol : quoi faire les premières heures, qui assèche, quoi jeter, trouver la cause et rebâtir sans récidive.",
   excerpt:
     "L'ordre des étapes après un dégât d'eau au sous-sol, et les erreurs qui font revenir l'humidité un an plus tard.",
   cover: {
