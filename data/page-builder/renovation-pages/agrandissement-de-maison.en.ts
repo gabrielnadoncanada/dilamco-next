@@ -1,3 +1,5 @@
+// Sources des prix du marché affichés : voir agrandissement-de-maison.ts (lues le 2026-12-17).
+
 import type { PageTemplateData } from "@/features/page-builder";
 import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
@@ -7,7 +9,7 @@ export const agrandissementMaisonPageEn: PageTemplateData = {
   metadata: {
     title: "Home addition in the West Island and Montreal",
     description:
-      "Planning an extension, garage or second storey in Montreal’s West Island? Get a document checklist and request a project review with or without plans.",
+      "Home addition in Montreal's West Island: $125,000 to $200,000 for a one-storey extension in 2026. We handle the drawings and the permit.",
     path: "/services/renovation/agrandissement-de-maison",
     ogAlt: "Home addition by a general contractor",
   },
@@ -92,7 +94,6 @@ export const agrandissementMaisonPageEn: PageTemplateData = {
               icon: "fileCheck",
               bullets: [
                 "We read the required setbacks and the allowed height",
-                "We survey the foundation, the structure and the services",
                 "The engineer's sealed drawings go with the application",
               ],
             },
@@ -100,7 +101,6 @@ export const agrandissementMaisonPageEn: PageTemplateData = {
               title: "Digging and foundation",
               icon: "hardHat",
               bullets: [
-                "We locate the underground services before digging",
                 "We pour the footings below the frost line",
                 "We lay the drain and damp-proof the foundation",
               ],
@@ -110,7 +110,6 @@ export const agrandissementMaisonPageEn: PageTemplateData = {
               icon: "building2",
               bullets: [
                 "We raise the framing to the engineer's drawings",
-                "We install a beam wherever the wall is opened",
                 "Roof, windows and siding matched to your house",
               ],
             },
@@ -119,7 +118,6 @@ export const agrandissementMaisonPageEn: PageTemplateData = {
               icon: "wrench",
               bullets: [
                 "We extend the heating, the ventilation and the circuits",
-                "We have it inspected before the walls close",
                 "We hang the drywall, paint and level the floors",
               ],
             },
@@ -139,7 +137,7 @@ export const agrandissementMaisonPageEn: PageTemplateData = {
               number: "1",
               title: "Checking the lot",
               description:
-                "We read the zoning and the location certificate to see what is allowed.",
+                "We read the zoning and your location certificate.",
             },
             {
               number: "2",
@@ -170,6 +168,47 @@ export const agrandissementMaisonPageEn: PageTemplateData = {
       },
     },
     {
+      id: "prix",
+      content: {
+        type: "grid",
+        variant: "price-tiles",
+        props: {
+          heading: "What a home addition costs",
+          tiles: [
+            {
+              title: "One-storey extension",
+              price: "$125,000 to $200,000",
+              hint: "from 12 x 12 to 12 x 25 ft, on a foundation",
+              includes: [
+                "Foundation and semi-finished basement",
+                "Framing, roof and siding",
+              ],
+            },
+            {
+              title: "Two-storey extension",
+              price: "$150,000 to $260,000",
+              featured: true,
+              hint: "same footprint, on two levels",
+              includes: [
+                "Foundation sized for two levels",
+                "Staircase and upper floor",
+              ],
+            },
+            {
+              title: "Adding a storey",
+              price: "$175 to $400 per sq. ft.",
+              hint: "if the foundation can carry it",
+              includes: [
+                "Foundation checked by the engineer",
+                "Old roof removed, new roof built",
+              ],
+            },
+          ],
+          note: "We follow Greater Montreal market prices for 2026, before the permit. The firm price is written into your quote.",
+        },
+      },
+    },
+    {
       id: "types",
       content: {
         type: "split",
@@ -177,15 +216,15 @@ export const agrandissementMaisonPageEn: PageTemplateData = {
         props: {
           heading: "The kinds of addition that are possible",
           intro:
-            "Your city's zoning and the size of the lot decide what is possible.",
+            "Zoning and the size of the lot decide what is possible.",
           items: [
             {
               title: "Extension at the back",
-              description: "the most common one, if the yard leaves enough room.",
+              description: "the most common one, if the yard allows it.",
             },
             {
               title: "Extension on the side",
-              description: "possible depending on the distance to your neighbour.",
+              description: "depending on the distance to your neighbour.",
             },
             {
               title: "Adding a storey",
@@ -225,15 +264,15 @@ export const agrandissementMaisonPageEn: PageTemplateData = {
           items: [
             {
               q: "Does my lot allow an addition?",
-              a: "The zoning by-law sets the setbacks you must respect, how much of the lot you may cover and the permitted height. We read those against your location certificate.",
+              a: "Zoning sets the setbacks, how much of the lot you may cover and the permitted height. We read it against your location certificate.",
             },
             {
               q: "Do I need a permit to add on?",
-              a: "Always. Adding floor area changes the footprint of the building, so a building permit is required, with the structural drawings, the sections and the elevations.",
+              a: "Always. A building permit is required, filed with the structural drawings, the sections and the elevations.",
             },
             {
-              q: "What does the permit cost and how long does it take?",
-              a: "It depends on the city: from $8 per $1,000 of work in Kirkland and Dorval up to $14.75 in Beaconsfield, plus the PIIA review. The review takes about 30 days, and at least 4 months in Beaconsfield when the addition is visible from the street.",
+              q: "How much does a home addition cost?",
+              a: "In Greater Montreal in 2026, a one-storey extension from 12 x 12 to 12 x 25 ft costs $125,000 to $200,000, and adding a storey costs $175 to $400 per sq. ft. The permit is extra: $8 to $14.75 per $1,000 of work.",
             },
             {
               q: "Do I need an engineer?",
@@ -241,11 +280,11 @@ export const agrandissementMaisonPageEn: PageTemplateData = {
             },
             {
               q: "How long does an addition take?",
-              a: "Count in months. The paperwork, meaning the checks, the drawings and the city's review, often takes as long as the foundation itself.",
+              a: "Count in months. The city reviews the permit in about 30 days, and in at least 4 months in Beaconsfield when the addition shows from the street. The drawings often take as long as the foundation.",
             },
             {
               q: "Add on or build new?",
-              a: "We do not build new houses. Our RBQ licence covers renovation and additions to an existing building, not new construction.",
+              a: "We do not build new houses: our RBQ licence covers renovation and additions to an existing home.",
             },
           ],
         },

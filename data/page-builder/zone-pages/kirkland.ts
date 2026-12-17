@@ -99,7 +99,7 @@ export const zoneKirklandPage: PageTemplateData = {
             },
             {
               label: "Premier retour",
-              value: "Nous vous rappelons en 24 à 48 heures ouvrables",
+              value: "On vous rappelle en 24 à 48 heures ouvrables",
             },
           ],
         },
@@ -126,12 +126,62 @@ export const zoneKirklandPage: PageTemplateData = {
             {
               label: "Projets courants",
               value:
-                "Rallonge sur le côté, ajout d'un étage, solarium et ouverture de la cuisine.",
+                "Rallonge sur le côté, ajout d'un étage, solarium, cuisine ouverte.",
             },
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-approach-01.webp",
             alt: "Planification d'un agrandissement sur un terrain de Kirkland",
+          },
+        },
+      },
+    },
+    {
+      id: "prix-agrandissement",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Combien coûte agrandir à Kirkland",
+          intro:
+            "Prix du marché du grand Montréal en 2026 et frais de la Ville de Kirkland.",
+          items: [
+            {
+              title: "Rallonge d'un étage",
+              description: "de 125 000 $ à 200 000 $, de 12 x 12 à 12 x 25 pi",
+            },
+            {
+              title: "Ajout d'un étage",
+              description: "de 175 $ à 400 $ le pi², si la fondation le porte",
+            },
+            {
+              title: "Permis de Kirkland",
+              description: "8 $ par tranche de 1 000 $ de travaux, au moins 50 $",
+            },
+            {
+              title: "Étude d'apparence",
+              description: "400 $ si la façade avant change ou si l'ajout est grand",
+            },
+            {
+              title: "Exemple",
+              description: "pour 150 000 $ de travaux, le permis coûte 1 200 $",
+            },
+          ],
+          actions: [
+            {
+              label: "Voir l'agrandissement",
+              href: "/services/renovation/agrandissement-de-maison",
+              variant: "primary",
+            },
+            {
+              label: "Permis par ville",
+              href: "/blogue/permis-agrandissement-maison",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/generated/services/service-renovation-project-02.webp",
+            alt: "Rallonge en construction derrière une maison de Kirkland",
           },
         },
       },
@@ -253,7 +303,7 @@ export const zoneKirklandPage: PageTemplateData = {
             },
             {
               q: "Combien coûte de rénover une maison de Kirkland au complet ?",
-              a: "Refaire la toiture, les fenêtres, l'entrée électrique et les salles de bain dans la même séquence se compte en dizaines de milliers de dollars. Nos plus petits mandats partent vers 25 000 $.",
+              a: "Refaire la toiture, les fenêtres, l'entrée électrique et les salles de bain se compte en dizaines de milliers de dollars. Nos plus petits mandats partent vers 25 000 $.",
             },
             {
               q: "Combien coûte un permis d'agrandissement à Kirkland ?",

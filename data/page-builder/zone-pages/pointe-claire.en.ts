@@ -118,6 +118,56 @@ export const zonePointeClairePageEn: PageTemplateData = {
       },
     },
     {
+      id: "prix-agrandissement",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "What an addition costs in Pointe-Claire",
+          intro:
+            "Greater Montreal market prices for 2026, plus what the City of Pointe-Claire requires when you file the permit.",
+          items: [
+            {
+              title: "One-storey extension",
+              description: "$125,000 to $200,000, from 12 x 12 to 12 x 25 ft",
+            },
+            {
+              title: "Adding a storey",
+              description: "$175 to $400 per sq. ft., if the foundation can carry it",
+            },
+            {
+              title: "Pointe-Claire permit",
+              description: "$13 per $1,000, based on at least $1,410 per m² added",
+            },
+            {
+              title: "Deposit",
+              description: "$645 if the addition is under half the house, $3,120 otherwise",
+            },
+            {
+              title: "Example",
+              description: "on $150,000 of work, the permit comes to $1,950",
+            },
+          ],
+          actions: [
+            {
+              label: "See home additions",
+              href: "/services/renovation/agrandissement-de-maison",
+              variant: "primary",
+            },
+            {
+              label: "Permits by city",
+              href: "/blogue/permis-agrandissement-maison",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/generated/services/service-renovation-project-02.webp",
+            alt: "Extension under construction behind a Pointe-Claire house",
+          },
+        },
+      },
+    },
+    {
       id: "services",
       content: {
         type: "grid",

@@ -112,6 +112,56 @@ export const zoneKirklandPageEn: PageTemplateData = {
       },
     },
     {
+      id: "prix-agrandissement",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "What an addition costs in Kirkland",
+          intro:
+            "Greater Montreal market prices for 2026, plus what the City of Kirkland charges for the permit.",
+          items: [
+            {
+              title: "One-storey extension",
+              description: "$125,000 to $200,000, from 12 x 12 to 12 x 25 ft",
+            },
+            {
+              title: "Adding a storey",
+              description: "$175 to $400 per sq. ft., if the foundation can carry it",
+            },
+            {
+              title: "Kirkland permit",
+              description: "$8 per $1,000 of work, $50 minimum",
+            },
+            {
+              title: "Design review",
+              description: "$400 if the front changes or the house grows a lot",
+            },
+            {
+              title: "Example",
+              description: "on $150,000 of work, the permit comes to $1,200",
+            },
+          ],
+          actions: [
+            {
+              label: "See home additions",
+              href: "/services/renovation/agrandissement-de-maison",
+              variant: "primary",
+            },
+            {
+              label: "Permits by city",
+              href: "/blogue/permis-agrandissement-maison",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/generated/services/service-renovation-project-02.webp",
+            alt: "Extension under construction behind a Kirkland house",
+          },
+        },
+      },
+    },
+    {
       id: "preparation",
       content: {
         type: "cta",

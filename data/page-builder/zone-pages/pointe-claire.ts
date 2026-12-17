@@ -144,6 +144,56 @@ export const zonePointeClairePage: PageTemplateData = {
       },
     },
     {
+      id: "prix-agrandissement",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Combien coûte agrandir à Pointe-Claire",
+          intro:
+            "Les prix du marché du grand Montréal en 2026, plus ce que la Ville de Pointe-Claire exige au dépôt du permis.",
+          items: [
+            {
+              title: "Rallonge d'un étage",
+              description: "de 125 000 $ à 200 000 $, de 12 x 12 à 12 x 25 pi",
+            },
+            {
+              title: "Ajout d'un étage",
+              description: "de 175 $ à 400 $ le pi², si la fondation le porte",
+            },
+            {
+              title: "Permis de Pointe-Claire",
+              description: "13 $ par 1 000 $, calculé sur au moins 1 410 $ par m² ajouté",
+            },
+            {
+              title: "Dépôt",
+              description: "645 $ si l'ajout fait moins de la moitié de la maison, 3 120 $ sinon",
+            },
+            {
+              title: "Exemple",
+              description: "pour 150 000 $ de travaux, le permis revient à 1 950 $",
+            },
+          ],
+          actions: [
+            {
+              label: "Voir l'agrandissement",
+              href: "/services/renovation/agrandissement-de-maison",
+              variant: "primary",
+            },
+            {
+              label: "Permis par ville",
+              href: "/blogue/permis-agrandissement-maison",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/generated/services/service-renovation-project-02.webp",
+            alt: "Rallonge en construction derrière une maison de Pointe-Claire",
+          },
+        },
+      },
+    },
+    {
       id: "services",
       content: {
         type: "grid",

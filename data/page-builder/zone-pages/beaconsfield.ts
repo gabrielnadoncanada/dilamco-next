@@ -143,6 +143,60 @@ export const zoneBeaconsfieldPage: PageTemplateData = {
       },
     },
     {
+      id: "prix-agrandissement",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Combien coûte agrandir à Beaconsfield",
+          intro:
+            "Les prix du marché du grand Montréal en 2026, plus les frais que la Ville de Beaconsfield demande pour agrandir.",
+          items: [
+            {
+              title: "Rallonge d'un étage",
+              description: "de 125 000 $ à 200 000 $, de 12 x 12 à 12 x 25 pi",
+            },
+            {
+              title: "Ajout d'un étage",
+              description: "de 175 $ à 400 $ le pi², si la fondation le porte",
+            },
+            {
+              title: "Permis de Beaconsfield",
+              description: "14,75 $ par tranche de 1 000 $ de travaux, au moins 200 $",
+            },
+            {
+              title: "Dépôt remboursable",
+              description: "2 500 $, rendu une fois les conditions remplies",
+            },
+            {
+              title: "Visible de la rue",
+              description: "600 $ d'étude d'apparence et au moins quatre mois",
+            },
+            {
+              title: "Exemple",
+              description: "pour 150 000 $ de travaux, le permis revient à 2 212,50 $",
+            },
+          ],
+          actions: [
+            {
+              label: "Voir l'agrandissement",
+              href: "/services/renovation/agrandissement-de-maison",
+              variant: "primary",
+            },
+            {
+              label: "Permis par ville",
+              href: "/blogue/permis-agrandissement-maison",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/generated/services/service-renovation-project-02.webp",
+            alt: "Rallonge en construction sur un terrain boisé de Beaconsfield",
+          },
+        },
+      },
+    },
+    {
       id: "preparation",
       content: {
         type: "cta",

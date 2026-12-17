@@ -1,3 +1,16 @@
+// Prix du marché affichés (section « prix » et FAQ), sources lues le 2026-12-17 :
+// - Construction Précellence, « Agrandissement maison Montréal » (modifiée le 2026-04-29) :
+//   1 étage 12x12 dès 125 000 $ (moy. 150 000 $), 12x25 dès 170 000 $ (moy. 200 000 $),
+//   sous-sol semi-fini compris ; 2 étages 12x12 dès 150 000 $, 12x25 dès 225 000 $
+//   (moy. 260 000 $) ; garage 12x25 dès 130 000 $ : https://precellence.com/services/agrandissement/
+// - RenoQuotes (Soumission Rénovation), « Home addition cost in Toronto vs Montreal, 2026 guide »
+//   (mis à jour le 2026-01-27), Montréal : ajout d'étage 175 $ à 400 $/pi², budget total
+//   100 000 $ à 300 000 $ : https://renoquotes.com/en/blog/how-much-does-a-home-addition-cost-in-toronto-vs-montreal-2026-guide
+// - Billdr, « Home addition cost Montreal » (sans date, lu le 2026-12-17) : rallonge sur
+//   fondation 450 $/pi², ajout d'étage 375 $/pi² : https://www.billdr.ai/guides/home-renovation/home-addition-cost-montreal
+// - RenoAssistance, « Cost of adding a second story » (2024) : Montréal 180 à 300 $/pi².
+// Gabriel (2026-12-17) : les prix d'agrandissement de Dilamco sont ceux du marché.
+
 import type { PageTemplateData } from "@/features/page-builder";
 import { zoneLinksBlock } from "./zone-links";
 import { SITE } from "@/seo/schema/site";
@@ -7,7 +20,7 @@ export const agrandissementMaisonPage: PageTemplateData = {
   metadata: {
     title: "Agrandissement de maison, Ouest-de-l'Île et Montréal",
     description:
-      "Rallonge, garage ou étage supplémentaire dans l’Ouest-de-l’Île ? Préparez votre liste de documents et faites examiner votre projet avec ou sans plans.",
+      "Agrandissement de maison dans l'Ouest-de-l'Île : de 125 000 $ à 200 000 $ pour une rallonge d'un étage en 2026. Plans et permis gérés pour vous.",
     path: "/services/renovation/agrandissement-de-maison",
     ogAlt: "Agrandissement de maison par un entrepreneur général",
   },
@@ -92,7 +105,6 @@ export const agrandissementMaisonPage: PageTemplateData = {
               icon: "fileCheck",
               bullets: [
                 "On lit les distances à respecter et la hauteur permise",
-                "On relève la fondation, la structure et les services",
                 "Les plans signés par l'ingénieur partent avec la demande",
               ],
             },
@@ -100,7 +112,6 @@ export const agrandissementMaisonPage: PageTemplateData = {
               title: "Creusage et fondation",
               icon: "hardHat",
               bullets: [
-                "On localise les services souterrains avant de creuser",
                 "On coule les semelles plus bas que le niveau de gel",
                 "On pose le drain et on imperméabilise la fondation",
               ],
@@ -110,7 +121,6 @@ export const agrandissementMaisonPage: PageTemplateData = {
               icon: "building2",
               bullets: [
                 "On monte la charpente selon les plans de l'ingénieur",
-                "On installe une poutre là où le mur s'ouvre",
                 "Toit, fenêtres et revêtement agencés à votre maison",
               ],
             },
@@ -119,7 +129,6 @@ export const agrandissementMaisonPage: PageTemplateData = {
               icon: "wrench",
               bullets: [
                 "On prolonge le chauffage, la ventilation et les circuits",
-                "On fait inspecter avant de fermer les murs",
                 "On pose le gypse, on peint et on met les planchers de niveau",
               ],
             },
@@ -139,7 +148,7 @@ export const agrandissementMaisonPage: PageTemplateData = {
               number: "1",
               title: "Vérification du terrain",
               description:
-                "On lit le zonage et le certificat de localisation pour savoir ce qui est permis.",
+                "On lit le zonage et votre certificat de localisation.",
             },
             {
               number: "2",
@@ -170,6 +179,47 @@ export const agrandissementMaisonPage: PageTemplateData = {
       },
     },
     {
+      id: "prix",
+      content: {
+        type: "grid",
+        variant: "price-tiles",
+        props: {
+          heading: "Combien coûte un agrandissement de maison",
+          tiles: [
+            {
+              title: "Rallonge d'un étage",
+              price: "125 000 $ à 200 000 $",
+              hint: "de 12 x 12 à 12 x 25 pi, sur fondation",
+              includes: [
+                "Fondation et sous-sol semi-fini",
+                "Charpente, toit et revêtement",
+              ],
+            },
+            {
+              title: "Rallonge de deux étages",
+              price: "150 000 $ à 260 000 $",
+              featured: true,
+              hint: "même surface au sol, sur deux niveaux",
+              includes: [
+                "Fondation calculée pour deux niveaux",
+                "Escalier et plancher du haut",
+              ],
+            },
+            {
+              title: "Ajout d'un étage",
+              price: "175 $ à 400 $ le pi²",
+              hint: "si la fondation peut le porter",
+              includes: [
+                "Fondation vérifiée par l'ingénieur",
+                "Ancien toit retiré, nouveau toit posé",
+              ],
+            },
+          ],
+          note: "Nous suivons les prix du marché du grand Montréal en 2026, avant permis. Le prix ferme est écrit dans votre soumission.",
+        },
+      },
+    },
+    {
       id: "types",
       content: {
         type: "split",
@@ -177,15 +227,15 @@ export const agrandissementMaisonPage: PageTemplateData = {
         props: {
           heading: "Les types d'agrandissement possibles",
           intro:
-            "Le zonage de votre ville et la taille du terrain décident de ce qui est possible.",
+            "Le zonage et la taille du terrain décident de ce qui est possible.",
           items: [
             {
               title: "Rallonge à l'arrière",
-              description: "la plus courante, si la cour laisse assez d'espace.",
+              description: "la plus courante, si la cour le permet.",
             },
             {
               title: "Rallonge sur le côté",
-              description: "possible selon la distance avec le terrain du voisin.",
+              description: "selon la distance avec le terrain du voisin.",
             },
             {
               title: "Ajout d'un étage",
@@ -225,15 +275,15 @@ export const agrandissementMaisonPage: PageTemplateData = {
           items: [
             {
               q: "Mon terrain permet-il un agrandissement ?",
-              a: "Le règlement de zonage fixe les distances à respecter, la part du terrain que vous pouvez occuper et la hauteur permise. On lit ces règles avec votre certificat de localisation.",
+              a: "Le zonage fixe les distances à respecter, la part du terrain occupée et la hauteur permise. On le lit avec votre certificat de localisation.",
             },
             {
               q: "Faut-il un permis pour agrandir une maison ?",
-              a: "Toujours. Ajouter de la surface change l'empreinte du bâtiment : il faut un permis de construction, avec les plans de structure, les coupes et les élévations.",
+              a: "Toujours. Il faut un permis de construction, déposé avec les plans de structure, les coupes et les élévations.",
             },
             {
-              q: "Combien coûte le permis et combien de temps prend-il ?",
-              a: "Selon la ville, de 8 $ par tranche de 1 000 $ de travaux à Kirkland et à Dorval jusqu'à 14,75 $ à Beaconsfield, plus l'étude PIIA. L'analyse prend environ 30 jours, et au moins 4 mois à Beaconsfield si l'ajout se voit de la rue.",
+              q: "Combien coûte un agrandissement de maison ?",
+              a: "Dans le grand Montréal en 2026, une rallonge d'un étage de 12 x 12 à 12 x 25 pi coûte de 125 000 $ à 200 000 $, et un ajout d'étage de 175 $ à 400 $ le pi². Le permis s'ajoute : de 8 $ à 14,75 $ par tranche de 1 000 $ de travaux.",
             },
             {
               q: "Ai-je besoin d'un ingénieur ?",
@@ -241,11 +291,11 @@ export const agrandissementMaisonPage: PageTemplateData = {
             },
             {
               q: "Combien de temps prend un agrandissement ?",
-              a: "On compte en mois. La partie papier, soit les vérifications, les plans et l'analyse de la ville, prend souvent autant de temps que la fondation elle-même.",
+              a: "On compte en mois. La Ville analyse le permis en 30 jours environ, et en 4 mois au moins à Beaconsfield si l'ajout se voit de la rue. Les plans prennent souvent autant de temps que la fondation.",
             },
             {
               q: "Agrandir ou construire neuf ?",
-              a: "Nous ne construisons pas de maisons neuves. Notre licence RBQ couvre la rénovation et l'agrandissement d'un bâtiment existant, pas la construction neuve.",
+              a: "Nous ne construisons pas de maisons neuves : notre licence RBQ couvre la rénovation et l'agrandissement d'une maison existante.",
             },
           ],
         },
