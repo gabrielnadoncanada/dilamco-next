@@ -30,9 +30,9 @@ import { SITE } from "@/seo/schema/site";
 export const zonePointeClairePage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Entrepreneur général à Pointe-Claire",
+    title: "Agrandissement et salle de bain à Pointe-Claire",
     description:
-      "Agrandissement de maison, salle de bain et cuisine à Pointe-Claire. Entrepreneur général licencié RBQ, dossiers PIIA du Village pris en charge.",
+      "Agrandissement de maison et salle de bain à Pointe-Claire. Entrepreneur général licencié RBQ, dossiers PIIA du Village pris en charge, cuisine aussi.",
     path: "/zones/pointe-claire",
     ogAlt: "Rénovation résidentielle à Pointe-Claire par Dilamco",
   },
@@ -69,7 +69,7 @@ export const zonePointeClairePage: PageTemplateData = {
           eyebrow: "Entrepreneur général à",
           heading: "Pointe-Claire",
           description:
-            "Rénovation intérieure et agrandissement pour les maisons de Pointe-Claire, du Village ancien aux quartiers d'après-guerre.",
+            "Agrandissement de maison et rénovation intérieure à Pointe-Claire, du Village ancien aux quartiers d'après-guerre.",
           actions: [
             {
               label: "Soumission gratuite",
@@ -161,6 +161,17 @@ export const zonePointeClairePage: PageTemplateData = {
                 alt: "Salle de bain refaite dans une maison du Lakeshore",
               },
               footerCtaLabel: "Voir la salle de bain",
+            },
+            {
+              title: "Agrandissement",
+              href: "/services/renovation/agrandissement-de-maison",
+              description:
+                "On ajoute une rallonge en suivant les critères d'apparence du Village et des secteurs anciens",
+              image: {
+                src: "/images/generated/renovation/renovation-extension-approach-01.webp",
+                alt: "Planification d'un agrandissement pour une maison de Pointe-Claire",
+              },
+              footerCtaLabel: "Voir l'agrandissement",
             },
             {
               title: "Maison ancienne",

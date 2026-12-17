@@ -32,9 +32,9 @@ import { SITE } from "@/seo/schema/site";
 export const zoneKirklandPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Entrepreneur général à Kirkland et agrandissement",
+    title: "Agrandissement de maison et rénovation à Kirkland",
     description:
-      "Agrandissement à Kirkland sans plans ? Préparez vos documents avec Dilamco. Rénovation de cuisine, de salle de bain et de sous-sol aussi offerte.",
+      "Agrandissement de maison à Kirkland : rallonge, étage ou solarium, permis et certificat d'excavation déposés pour vous. Cuisine et salle de bain aussi.",
     path: "/zones/kirkland",
     ogAlt: "Rénovation résidentielle à Kirkland par Dilamco",
   },
@@ -70,7 +70,7 @@ export const zoneKirklandPage: PageTemplateData = {
           eyebrow: "Entrepreneur général à",
           heading: "Kirkland",
           description:
-            "Rénovation et agrandissement pour les maisons de Kirkland, par un entrepreneur général licencié basé à quinze minutes.",
+            "Agrandissement de maison et rénovation à Kirkland, par un entrepreneur général licencié basé à quinze minutes.",
           actions: [
             {
               label: "Soumission gratuite",

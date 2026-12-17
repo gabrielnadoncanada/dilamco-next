@@ -29,9 +29,9 @@ import { SITE } from "@/seo/schema/site";
 export const zoneDollardDesOrmeauxPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Entrepreneur général à Dollard-des-Ormeaux",
+    title: "Agrandissement de maison à Dollard-des-Ormeaux",
     description:
-      "Agrandissement de maison, cuisine, salle de bain et sous-sol à Dollard-des-Ormeaux. Entrepreneur général RBQ basé à Pierrefonds, à dix minutes.",
+      "Agrandissement de maison à Dollard-des-Ormeaux : rallonge sur bungalow ou split-level, demande au comité d'urbanisme préparée. Cuisine et sous-sol aussi.",
     path: "/zones/dollard-des-ormeaux",
     ogAlt: "Rénovation résidentielle à Dollard-des-Ormeaux par Dilamco",
   },
@@ -70,7 +70,7 @@ export const zoneDollardDesOrmeauxPage: PageTemplateData = {
           eyebrow: "Entrepreneur général à",
           heading: "Dollard-des-Ormeaux",
           description:
-            "Cuisine, sous-sol et agrandissement pour les maisons de Dollard-des-Ormeaux, par un entrepreneur général licencié basé à dix minutes.",
+            "Agrandissement de maison, cuisine et sous-sol à Dollard-des-Ormeaux, par un entrepreneur général licencié basé à dix minutes.",
           actions: [
             {
               label: "Soumission gratuite",

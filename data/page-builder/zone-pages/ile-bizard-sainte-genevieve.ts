@@ -36,9 +36,9 @@ import { SITE } from "@/seo/schema/site";
 export const zoneIleBizardSainteGenevievePage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Entrepreneur général à L'Île-Bizard",
+    title: "Agrandissement de maison à L'Île-Bizard",
     description:
-      "Agrandissement de maison, sous-sol et reconstruction après inondation à L'Île-Bizard–Sainte-Geneviève. Entrepreneur général RBQ, permis inclus.",
+      "Agrandissement de maison à L'Île-Bizard–Sainte-Geneviève : zone inondable vérifiée, permis déposé. Sous-sol et reconstruction après inondation aussi, RBQ.",
     path: "/zones/ile-bizard-sainte-genevieve",
     ogAlt: "Rénovation résidentielle à L'Île-Bizard–Sainte-Geneviève par Dilamco",
   },
@@ -76,7 +76,7 @@ export const zoneIleBizardSainteGenevievePage: PageTemplateData = {
           eyebrow: "Entrepreneur général à",
           heading: "L'Île-Bizard–Sainte-Geneviève",
           description:
-            "Rénovation, sous-sol et reconstruction après inondation pour les maisons de l'île Bizard et de Sainte-Geneviève.",
+            "Agrandissement de maison, sous-sol et reconstruction après inondation pour les maisons de l'île Bizard et de Sainte-Geneviève.",
           actions: [
             {
               label: "Demander une soumission",

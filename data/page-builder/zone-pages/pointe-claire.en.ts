@@ -137,6 +137,17 @@ export const zonePointeClairePageEn: PageTemplateData = {
               footerCtaLabel: "See bathrooms",
             },
             {
+              title: "Addition",
+              href: "/services/renovation/agrandissement-de-maison",
+              description:
+                "We add an extension that meets the appearance criteria of the Village and older sectors",
+              image: {
+                src: "/images/generated/renovation/renovation-extension-approach-01.webp",
+                alt: "Planning a home addition for a Pointe-Claire house",
+              },
+              footerCtaLabel: "See additions",
+            },
+            {
               title: "Older home",
               href: "/services/renovation",
               description:

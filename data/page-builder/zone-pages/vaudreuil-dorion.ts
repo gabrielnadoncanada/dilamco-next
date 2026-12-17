@@ -33,9 +33,9 @@ import { SITE } from "@/seo/schema/site";
 export const zoneVaudreuilDorionPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Entrepreneur général à Vaudreuil-Dorion",
+    title: "Agrandissement de maison à Vaudreuil-Dorion",
     description:
-      "Rénovation de cuisine, agrandissement de maison et sous-sol à Vaudreuil-Dorion. Entrepreneur général RBQ, permis déposés auprès de la Ville.",
+      "Agrandissement de maison à Vaudreuil-Dorion : pièce ou garage ajouté, permis déposé à la Ville. Sous-sol et cuisine aussi, par un entrepreneur général RBQ.",
     path: "/zones/vaudreuil-dorion",
     ogAlt: "Rénovation résidentielle à Vaudreuil-Dorion par Dilamco",
   },
@@ -70,7 +70,7 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
           eyebrow: "Entrepreneur général à",
           heading: "Vaudreuil-Dorion",
           description:
-            "Finition de sous-sol, cuisine et agrandissement pour les maisons de Vaudreuil-Dorion, par un entrepreneur général licencié.",
+            "Agrandissement de maison, finition de sous-sol et cuisine à Vaudreuil-Dorion, par un entrepreneur général licencié.",
           actions: [
             {
               label: "Demander une soumission",

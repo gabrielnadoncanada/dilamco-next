@@ -33,9 +33,9 @@ import { SITE } from "@/seo/schema/site";
 export const zoneBeaconsfieldPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Entrepreneur général à Beaconsfield",
+    title: "Agrandissement de maison à Beaconsfield",
     description:
-      "Agrandissement de maison et rénovation majeure à Beaconsfield par un entrepreneur licencié RBQ : cuisine, sous-sol, zonage 720 et permis d'abattage.",
+      "Agrandissement de maison à Beaconsfield : zonage 720, permis d'abattage et comité d'apparence pris en charge. Rénovation, cuisine et sous-sol aussi.",
     path: "/zones/beaconsfield",
     ogAlt: "Rénovation résidentielle à Beaconsfield par Dilamco",
   },
@@ -73,7 +73,7 @@ export const zoneBeaconsfieldPage: PageTemplateData = {
           eyebrow: "Entrepreneur général à",
           heading: "Beaconsfield",
           description:
-            "Rénovation majeure et agrandissement pour les maisons de Beaconsfield, sur des terrains boisés où l'abattage est réglementé.",
+            "Agrandissement de maison et rénovation majeure à Beaconsfield, sur des terrains boisés où l'abattage est réglementé.",
           actions: [
             {
               label: "Soumission gratuite",
