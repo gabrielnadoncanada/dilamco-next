@@ -52,10 +52,16 @@ Registre de la RBQ, consulté le 2026-11-24. Cautionnement de licence de 40 000 
 
 ## Réalisations de Dilamco
 
+Une page par chantier, avec la ville, l'année et les photos ([tous les projets](https://dilamco.com/projets)).
+
 - [Salle de bain avec douche vitrée sur la Rive-Sud](https://dilamco.com/chantiers/douche-vitree-rive-sud)
-- [Cuisine avec îlot en quartz sur la Rive-Sud](https://dilamco.com/chantiers/cuisine-ilot-quartz-rive-sud)
+- [Cuisine blanche avec îlot en quartz sur la Rive-Sud](https://dilamco.com/chantiers/cuisine-ilot-quartz-rive-sud)
+- [Vanité en quartz et miroir DEL sur la Rive-Sud](https://dilamco.com/chantiers/vanite-quartz-rive-sud)
+- [Salle de bain avec douche vitrée à Vaudreuil-Dorion](https://dilamco.com/chantiers/salle-de-bain-vaudreuil-dorion)
 - [Plancher de bois franc à Vaudreuil-Dorion](https://dilamco.com/chantiers/bois-franc-vaudreuil-dorion)
-- [Escalier avec rampe de verre à Vaudreuil-Dorion](https://dilamco.com/chantiers/escalier-verre-vaudreuil-dorion)
+- [Salle de bain avec bain autoportant à Saint-Laurent](https://dilamco.com/chantiers/salle-de-bain-saint-laurent)
+- [Cuisine en U avec dosseret métro à Montréal](https://dilamco.com/chantiers/cuisine-en-u-montreal)
+- [Douche en céramique effet pierre à Hudson](https://dilamco.com/chantiers/douche-hudson)
 
 ## Comparatif de cuisine
 

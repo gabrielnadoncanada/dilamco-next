@@ -235,7 +235,7 @@ export const zoneKirklandPage: PageTemplateData = {
                 "On ouvre la cuisine sur le salon dans les maisons des années 1970",
               image: {
                 src: "/images/realisations/cuisine-armoires-vitrees-dosseret-01.webp",
-                alt: "Cuisine ouverte dans une maison détachée de Kirkland",
+                alt: "Cuisine blanche avec portes vitrées et dosseret de céramique",
               },
               footerCtaLabel: "Voir la cuisine",
             },

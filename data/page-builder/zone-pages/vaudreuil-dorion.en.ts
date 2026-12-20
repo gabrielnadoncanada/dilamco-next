@@ -161,26 +161,27 @@ export const zoneVaudreuilDorionPageEn: PageTemplateData = {
         type: "grid",
         variant: "bento",
         props: {
-          heading: "A project we delivered in Vaudreuil-Dorion",
+          heading: "Projects we delivered in Vaudreuil-Dorion and Hudson",
           tiles: [
             {
               kind: "image",
-              href: "/chantiers/escalier-verre-vaudreuil-dorion",
+              href: "/chantiers/salle-de-bain-vaudreuil-dorion",
               span: "tall",
               image: {
-                src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
-                alt: "Staircase with a glass railing in a Vaudreuil-Dorion house",
+                src: "/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp",
+                alt: "Sliding glass shower doors in a Vaudreuil-Dorion bathroom",
               },
-              caption: "Staircase with a glass railing",
+              caption: "Bathroom with a glass shower",
             },
             {
               kind: "image",
-              span: "wide",
+              href: "/chantiers/douche-hudson",
+              span: "tall",
               image: {
-                src: "/images/realisations/mur-bois-accent-plafond-haut-01.webp",
-                alt: "Wood accent wall under a high ceiling in Vaudreuil-Dorion",
+                src: "/images/realisations/salle-de-bain-douche-pierre-claire-01.webp",
+                alt: "Light stone-look tile shower in a Hudson home",
               },
-              caption: "Wood accent wall",
+              caption: "Stone-look shower in Hudson",
             },
             {
               kind: "image",
@@ -192,9 +193,18 @@ export const zoneVaudreuilDorionPageEn: PageTemplateData = {
               caption: "Hardwood floor",
             },
             {
+              kind: "image",
+              href: "/chantiers/bois-franc-vaudreuil-dorion",
+              image: {
+                src: "/images/realisations/plancher-bois-franc-chambre-vaudreuil-dorion-01.webp",
+                alt: "The same hardwood in a second room, with white baseboards",
+              },
+              caption: "Hardwood, second room",
+            },
+            {
               kind: "text",
               title: "See all our projects",
-              description: "More job sites delivered in Montreal, the West Island and the South Shore.",
+              description: "Our projects on the South Shore, in Saint-Laurent and in Montreal.",
               href: "/projets",
             },
           ],

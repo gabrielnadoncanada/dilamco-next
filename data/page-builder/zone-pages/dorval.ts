@@ -157,7 +157,7 @@ export const zoneDorvalPage: PageTemplateData = {
                 "On remonte souvent l'entrée électrique du bungalow avant d'ouvrir la cuisine",
               image: {
                 src: "/images/realisations/cuisine-blanche-ilot-quartz-01.webp",
-                alt: "Cuisine rénovée dans un bungalow de Dorval",
+                alt: "Cuisine blanche rénovée avec îlot en quartz",
               },
               footerCtaLabel: "Voir la cuisine",
             },

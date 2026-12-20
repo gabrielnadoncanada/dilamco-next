@@ -39,8 +39,8 @@ export const page: PageTemplateData = {
             },
           ],
           image: {
-            src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
-            alt: "Escalier et rampe de verre : finition intérieure réalisée par Dilamco",
+            src: "/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp",
+            alt: "Salle de bain avec douche vitrée rénovée par Dilamco à Vaudreuil-Dorion",
           },
           imageSide: "left",
         },
@@ -58,8 +58,8 @@ export const page: PageTemplateData = {
               kind: "image",
               span: "wide",
               image: {
-                src: "/images/realisations/mur-bois-accent-plafond-haut-01.webp",
-                alt: "Mur de bois en accent sous un plafond de grande hauteur",
+                src: "/images/realisations/plancher-bois-franc-chambre-vaudreuil-dorion-01.webp",
+                alt: "Pièce avec plancher de bois franc neuf et plinthes blanches",
               },
             },
             {

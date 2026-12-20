@@ -210,16 +210,16 @@ export const renovationPlancherPage: PageTemplateData = {
         type: "grid",
         variant: "link-cards-compact",
         props: {
-          heading: "Deux réalisations à Vaudreuil-Dorion",
+          heading: "Des planchers qu'on a posés",
           columns: "2",
           items: [
             {
-              title: "Plancher de bois franc",
+              title: "Bois franc dans deux pièces à Vaudreuil-Dorion",
               href: "/chantiers/bois-franc-vaudreuil-dorion"
             },
             {
-              title: "Escalier avec rampe en verre",
-              href: "/chantiers/escalier-verre-vaudreuil-dorion"
+              title: "Cuisine sur bois franc, Rive-Sud",
+              href: "/chantiers/cuisine-ilot-quartz-rive-sud"
             }
           ]
         }

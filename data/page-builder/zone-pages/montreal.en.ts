@@ -1,5 +1,6 @@
 import type { PageTemplateData } from "@/features/page-builder";
 import { SITE } from "@/seo/schema/site";
+import { caseLinks } from "@/data/page-builder/case-pages";
 
 // Sources : voir montreal.ts.
 
@@ -161,6 +162,18 @@ export const zoneMontrealPageEn: PageTemplateData = {
               footerCtaLabel: "See doors and windows",
             },
           ],
+        },
+      },
+    },
+    {
+      id: "chantiers",
+      content: {
+        type: "grid",
+        variant: "link-cards-compact",
+        props: {
+          heading: "Projects we delivered in Montreal",
+          columns: "2",
+          items: [...caseLinks("montreal", "en"), ...caseLinks("saint-laurent", "en")],
         },
       },
     },

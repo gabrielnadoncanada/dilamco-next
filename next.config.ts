@@ -6,6 +6,17 @@ const redirectRules = [
   // par middleware.ts (une règle par produit : trop pour next.config).
   { source: "/landing/alto", destination: "/services/renovation" },
 
+  // 2026-12-20 : la page « escalier avec rampe en verre » montrait en fait une
+  // salle de bain (photo IMG_7243). Renommée selon ce que la photo montre.
+  {
+    source: "/chantiers/escalier-verre-vaudreuil-dorion",
+    destination: "/chantiers/salle-de-bain-vaudreuil-dorion",
+  },
+  {
+    source: "/en/case-studies/glass-railing-vaudreuil-dorion",
+    destination: "/en/case-studies/bathroom-vaudreuil-dorion",
+  },
+
   // Legacy language / home pages
   // NB: pas de règle "/en" -> "/" : /en est désormais la vraie home anglaise.
   { source: "/en/home", destination: "/en" },

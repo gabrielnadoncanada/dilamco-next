@@ -210,7 +210,7 @@ export const zoneKirklandPageEn: PageTemplateData = {
                 "We open the kitchen onto the living room in 1970s houses",
               image: {
                 src: "/images/realisations/cuisine-armoires-vitrees-dosseret-01.webp",
-                alt: "Open kitchen in a detached Kirkland home",
+                alt: "White kitchen with glass-front uppers and a tile backsplash",
               },
               footerCtaLabel: "See kitchens",
             },

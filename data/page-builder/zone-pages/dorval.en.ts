@@ -131,7 +131,7 @@ export const zoneDorvalPageEn: PageTemplateData = {
                 "We often upsize the bungalow's electrical service before opening the kitchen",
               image: {
                 src: "/images/realisations/cuisine-blanche-ilot-quartz-01.webp",
-                alt: "Kitchen renovated in a Dorval bungalow",
+                alt: "Renovated white kitchen with a quartz island",
               },
               footerCtaLabel: "See kitchens",
             },

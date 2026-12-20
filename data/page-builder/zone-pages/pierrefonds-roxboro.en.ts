@@ -157,7 +157,7 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
                 "We size the beam before opening a bungalow's centre wall",
               image: {
                 src: "/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp",
-                alt: "Open kitchen in a borough bungalow",
+                alt: "Open kitchen with a quartz island and sink",
               },
               footerCtaLabel: "See kitchens",
             },

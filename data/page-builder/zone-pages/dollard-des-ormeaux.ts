@@ -154,7 +154,7 @@ export const zoneDollardDesOrmeauxPage: PageTemplateData = {
                 "On dimensionne la poutre avant d'ouvrir le mur central d'un split-level",
               image: {
                 src: "/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp",
-                alt: "Cuisine ouverte sur le salon d'un split-level de DDO",
+                alt: "Cuisine à aire ouverte avec îlot et colonnes de rangement",
               },
               footerCtaLabel: "Voir la cuisine",
             },

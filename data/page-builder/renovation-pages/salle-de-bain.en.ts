@@ -226,9 +226,18 @@ export const renovationSalleDeBainPageEn: PageTemplateData = {
             },
             {
               kind: "image",
+              href: "/chantiers/vanite-quartz-rive-sud",
               image: {
                 src: "/images/realisations/salle-de-bain-vanite-miroir-del-quartz-01.webp",
                 alt: "Vanity with quartz counter and backlit mirror",
+              },
+            },
+            {
+              kind: "image",
+              href: "/chantiers/salle-de-bain-saint-laurent",
+              image: {
+                src: "/images/realisations/salle-de-bain-marbre-meuble-lavabo-flottant-01.webp",
+                alt: "Double vanity and freestanding tub in Saint-Laurent",
               },
             },
             {

@@ -182,7 +182,7 @@ export const zonePointeClairePageEn: PageTemplateData = {
                 "We replace the original plumbing right back to the water supply line",
               image: {
                 src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
-                alt: "Bathroom rebuilt in a Lakeshore house",
+                alt: "Rebuilt bathroom with a glass walk-in shower",
               },
               footerCtaLabel: "See bathrooms",
             },
@@ -215,7 +215,7 @@ export const zonePointeClairePageEn: PageTemplateData = {
                 "We rebuild the subfloor and the transitions when the house is a century old",
               image: {
                 src: "/images/realisations/plancher-bois-franc-neuf-01.webp",
-                alt: "Hardwood floor laid in a Pointe-Claire home",
+                alt: "New hardwood floor installed by Dilamco",
               },
               footerCtaLabel: "See flooring",
             },

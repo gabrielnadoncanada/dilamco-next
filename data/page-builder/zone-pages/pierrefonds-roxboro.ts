@@ -182,7 +182,7 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
                 "On calcule la poutre avant d'ouvrir le mur central d'un bungalow",
               image: {
                 src: "/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp",
-                alt: "Cuisine ouverte dans un bungalow de l'arrondissement",
+                alt: "Cuisine ouverte avec îlot en quartz et évier",
               },
               footerCtaLabel: "Voir la cuisine",
             },

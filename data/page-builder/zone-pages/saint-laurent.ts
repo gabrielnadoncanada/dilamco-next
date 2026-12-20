@@ -21,6 +21,7 @@
 
 import type { PageTemplateData } from "@/features/page-builder";
 import { SITE } from "@/seo/schema/site";
+import { caseLinks } from "@/data/page-builder/case-pages";
 
 export const zoneSaintLaurentPage: PageTemplateData = {
   template: "services",
@@ -173,6 +174,18 @@ export const zoneSaintLaurentPage: PageTemplateData = {
               footerCtaLabel: "Voir le sous-sol",
             },
           ],
+        },
+      },
+    },
+    {
+      id: "chantiers",
+      content: {
+        type: "grid",
+        variant: "link-cards-compact",
+        props: {
+          heading: "Un chantier qu'on a livré à Saint-Laurent",
+          columns: "2",
+          items: caseLinks("saint-laurent"),
         },
       },
     },

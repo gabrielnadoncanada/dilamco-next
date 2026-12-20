@@ -1,5 +1,6 @@
 import type { PageTemplateData } from "@/features/page-builder";
 import { SITE } from "@/seo/schema/site";
+import { caseLinks } from "@/data/page-builder/case-pages";
 
 export const zoneSaintLaurentPageEn: PageTemplateData = {
   template: "services",
@@ -152,6 +153,18 @@ export const zoneSaintLaurentPageEn: PageTemplateData = {
               footerCtaLabel: "See basements",
             },
           ],
+        },
+      },
+    },
+    {
+      id: "chantiers",
+      content: {
+        type: "grid",
+        variant: "link-cards-compact",
+        props: {
+          heading: "A project we delivered in Saint-Laurent",
+          columns: "2",
+          items: caseLinks("saint-laurent", "en"),
         },
       },
     },

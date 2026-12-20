@@ -1,12 +1,13 @@
 import type { PageTemplateData } from "@/features/page-builder";
 import { SITE } from "@/seo/schema/site";
+import { caseCards } from "@/data/page-builder/case-pages";
 
 export const pageEn: PageTemplateData = {
   template: "default",
   metadata: {
     title: "Residential renovation projects",
     description:
-      "Renovations delivered by Dilamco: kitchens, bathrooms, floors, staircases and interior finishing. RBQ-licensed general contractor since 2004.",
+      "Eight Dilamco projects, one page each: kitchens, bathrooms and floors, with the city, photos and the work done. RBQ-licensed since 2004.",
     path: "/projets",
     ogAlt: "Dilamco projects",
   },
@@ -49,56 +50,10 @@ export const pageEn: PageTemplateData = {
       id: "galerie",
       content: {
         type: "grid",
-        variant: "bento",
+        variant: "image-cards-meta",
         props: {
-          heading: "A few completed job sites",
-          tiles: [
-            {
-              kind: "image",
-              span: "wide",
-              image: {
-                src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
-                alt: "Renovated bathroom with a glass walk-in shower",
-              },
-              caption: "Bathroom redone, South Shore",
-              href: "/chantiers/douche-vitree-rive-sud",
-            },
-            {
-              kind: "image",
-              span: "tall",
-              image: {
-                src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
-                alt: "Rebuilt staircase with a glass railing",
-              },
-              caption: "Staircase redone, Vaudreuil-Dorion",
-              href: "/chantiers/escalier-verre-vaudreuil-dorion",
-            },
-            {
-              kind: "image",
-              image: {
-                src: "/images/realisations/plancher-bois-franc-neuf-01.webp",
-                alt: "New hardwood floor in a renovated room",
-              },
-              caption: "Hardwood floor, Vaudreuil-Dorion",
-              href: "/chantiers/bois-franc-vaudreuil-dorion",
-            },
-            {
-              kind: "image",
-              image: {
-                src: "/images/realisations/cuisine-blanche-ilot-quartz-01.webp",
-                alt: "Renovated white kitchen with a quartz island",
-              },
-              caption: "Kitchen with an island, South Shore",
-              href: "/chantiers/cuisine-ilot-quartz-rive-sud",
-            },
-            {
-              kind: "text",
-              title: "Something similar in mind?",
-              description:
-                "Send us your photos and measurements and we will give you a price range.",
-              href: "/contact",
-            },
-          ],
+          heading: "Our projects, one page each",
+          items: caseCards("en"),
         },
       },
     },

@@ -207,7 +207,7 @@ export const pageEn: PageTemplateData = {
             {
               kind: "image",
               image: {
-                src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
+                src: "/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp",
                 alt: "Renovated bathroom with a glass shower and a white vanity",
               },
             },

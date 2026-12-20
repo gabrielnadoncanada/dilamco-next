@@ -1,12 +1,13 @@
 import type { PageTemplateData } from "@/features/page-builder";
 import { SITE } from "@/seo/schema/site";
+import { caseCards } from "@/data/page-builder/case-pages";
 
 export const page: PageTemplateData = {
   template: "default",
   metadata: {
     title: "Réalisations en rénovation résidentielle",
     description:
-      "Rénovations livrées par Dilamco : cuisines, salles de bain, planchers, escaliers et finition intérieure. Entrepreneur général licencié RBQ depuis 2004.",
+      "Huit chantiers de Dilamco, un par page : cuisines, salles de bain et planchers, avec la ville, les photos et les travaux. Licence RBQ depuis 2004.",
     path: "/projets",
     ogAlt: "Réalisations Dilamco",
   },
@@ -49,56 +50,10 @@ export const page: PageTemplateData = {
       id: "galerie",
       content: {
         type: "grid",
-        variant: "bento",
+        variant: "image-cards-meta",
         props: {
-          heading: "Quelques chantiers qu'on a livrés",
-          tiles: [
-            {
-              kind: "image",
-              span: "wide",
-              image: {
-                src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
-                alt: "Salle de bain rénovée avec douche à l'italienne vitrée",
-              },
-              caption: "Salle de bain refaite, Rive-Sud",
-              href: "/chantiers/douche-vitree-rive-sud",
-            },
-            {
-              kind: "image",
-              span: "tall",
-              image: {
-                src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
-                alt: "Escalier refait avec rampe en verre",
-              },
-              caption: "Escalier refait, Vaudreuil-Dorion",
-              href: "/chantiers/escalier-verre-vaudreuil-dorion",
-            },
-            {
-              kind: "image",
-              image: {
-                src: "/images/realisations/plancher-bois-franc-neuf-01.webp",
-                alt: "Plancher de bois franc neuf dans une pièce rénovée",
-              },
-              caption: "Bois franc posé, Vaudreuil-Dorion",
-              href: "/chantiers/bois-franc-vaudreuil-dorion",
-            },
-            {
-              kind: "image",
-              image: {
-                src: "/images/realisations/cuisine-blanche-ilot-quartz-01.webp",
-                alt: "Cuisine blanche rénovée avec îlot en quartz",
-              },
-              caption: "Cuisine avec îlot, Rive-Sud",
-              href: "/chantiers/cuisine-ilot-quartz-rive-sud",
-            },
-            {
-              kind: "text",
-              title: "Un projet semblable ?",
-              description:
-                "Envoyez-nous vos photos et vos mesures, on vous donne un ordre de prix.",
-              href: "/contact",
-            },
-          ],
+          heading: "Nos chantiers, un par page",
+          items: caseCards("fr"),
         },
       },
     },

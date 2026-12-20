@@ -210,16 +210,16 @@ export const renovationPlancherPageEn: PageTemplateData = {
         type: "grid",
         variant: "link-cards-compact",
         props: {
-          heading: "Two projects in Vaudreuil-Dorion",
+          heading: "Floors we installed",
           columns: "2",
           items: [
             {
-              title: "Hardwood flooring",
+              title: "Hardwood in two rooms in Vaudreuil-Dorion",
               href: "/chantiers/bois-franc-vaudreuil-dorion"
             },
             {
-              title: "Staircase with a glass railing",
-              href: "/chantiers/escalier-verre-vaudreuil-dorion"
+              title: "Kitchen on hardwood, South Shore",
+              href: "/chantiers/cuisine-ilot-quartz-rive-sud"
             }
           ]
         }

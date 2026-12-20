@@ -219,8 +219,7 @@ export const page: PageTemplateData = {
             {
               kind: "image",
               image: {
-                src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
-                // Le nom du fichier dit « escalier », la photo montre une salle de bain.
+                src: "/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp",
                 alt: "Salle de bain rénovée avec douche vitrée et vanité blanche",
               },
             },

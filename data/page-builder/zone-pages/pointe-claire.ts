@@ -208,7 +208,7 @@ export const zonePointeClairePage: PageTemplateData = {
                 "On remplace la plomberie d'origine jusqu'à l'alimentation d'eau de la maison",
               image: {
                 src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
-                alt: "Salle de bain refaite dans une maison du Lakeshore",
+                alt: "Salle de bain refaite avec douche à l'italienne vitrée",
               },
               footerCtaLabel: "Voir la salle de bain",
             },
@@ -241,7 +241,7 @@ export const zonePointeClairePage: PageTemplateData = {
                 "On reprend le sous-plancher et les raccords quand la maison a cent ans",
               image: {
                 src: "/images/realisations/plancher-bois-franc-neuf-01.webp",
-                alt: "Plancher de bois franc posé dans une maison de Pointe-Claire",
+                alt: "Plancher de bois franc neuf posé par Dilamco",
               },
               footerCtaLabel: "Voir le plancher",
             },

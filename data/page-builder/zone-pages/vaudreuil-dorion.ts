@@ -190,26 +190,27 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
         type: "grid",
         variant: "bento",
         props: {
-          heading: "Un chantier qu'on a livré à Vaudreuil-Dorion",
+          heading: "Des chantiers qu'on a livrés à Vaudreuil-Dorion et Hudson",
           tiles: [
             {
               kind: "image",
-              href: "/chantiers/escalier-verre-vaudreuil-dorion",
+              href: "/chantiers/salle-de-bain-vaudreuil-dorion",
               span: "tall",
               image: {
-                src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
-                alt: "Escalier avec rampe en verre dans une maison de Vaudreuil-Dorion",
+                src: "/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp",
+                alt: "Douche à portes coulissantes vitrées dans une salle de bain de Vaudreuil-Dorion",
               },
-              caption: "Escalier avec rampe en verre",
+              caption: "Salle de bain avec douche vitrée",
             },
             {
               kind: "image",
-              span: "wide",
+              href: "/chantiers/douche-hudson",
+              span: "tall",
               image: {
-                src: "/images/realisations/mur-bois-accent-plafond-haut-01.webp",
-                alt: "Mur d'accent en bois sous un plafond haut à Vaudreuil-Dorion",
+                src: "/images/realisations/salle-de-bain-douche-pierre-claire-01.webp",
+                alt: "Douche en carreaux effet pierre claire dans une maison de Hudson",
               },
-              caption: "Mur d'accent en bois",
+              caption: "Douche effet pierre à Hudson",
             },
             {
               kind: "image",
@@ -221,9 +222,18 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
               caption: "Plancher de bois franc",
             },
             {
+              kind: "image",
+              href: "/chantiers/bois-franc-vaudreuil-dorion",
+              image: {
+                src: "/images/realisations/plancher-bois-franc-chambre-vaudreuil-dorion-01.webp",
+                alt: "Même bois franc dans une deuxième pièce, avec plinthes blanches",
+              },
+              caption: "Bois franc, deuxième pièce",
+            },
+            {
               kind: "text",
               title: "Voir tous nos projets",
-              description: "D'autres chantiers livrés à Montréal, dans l'Ouest-de-l'Île et sur la Rive-Sud.",
+              description: "Nos chantiers sur la Rive-Sud, à Saint-Laurent et à Montréal.",
               href: "/projets",
             },
           ],

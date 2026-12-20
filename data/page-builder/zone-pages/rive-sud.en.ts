@@ -167,12 +167,13 @@ export const zoneRiveSudPageEn: PageTemplateData = {
           tiles: [
             {
               kind: "image",
+              href: "/chantiers/cuisine-ilot-quartz-rive-sud",
               span: "wide",
               image: {
                 src: "/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp",
                 alt: "Open-concept kitchen with an island renovated on the South Shore",
               },
-              caption: "Open-concept kitchen",
+              caption: "White kitchen with a quartz island",
             },
             {
               kind: "image",
@@ -186,14 +187,16 @@ export const zoneRiveSudPageEn: PageTemplateData = {
             },
             {
               kind: "image",
+              href: "/chantiers/cuisine-ilot-quartz-rive-sud",
               image: {
                 src: "/images/realisations/cuisine-armoires-vitrees-dosseret-01.webp",
-                alt: "Glass-front cabinets and backsplash in a South Shore kitchen",
+                alt: "Glass-front uppers and backsplash in the same South Shore kitchen",
               },
-              caption: "Glass-front cabinets and backsplash",
+              caption: "Glass-front uppers and backsplash",
             },
             {
               kind: "image",
+              href: "/chantiers/vanite-quartz-rive-sud",
               image: {
                 src: "/images/realisations/salle-de-bain-vanite-miroir-del-quartz-01.webp",
                 alt: "Quartz vanity and LED mirror in a South Shore bathroom",
@@ -203,7 +206,7 @@ export const zoneRiveSudPageEn: PageTemplateData = {
             {
               kind: "text",
               title: "See our other projects",
-              description: "Kitchens, bathrooms and interior finishing delivered by our team.",
+              description: "Our projects in Montreal, Saint-Laurent, Vaudreuil-Dorion and Hudson.",
               href: "/projets",
             },
           ],

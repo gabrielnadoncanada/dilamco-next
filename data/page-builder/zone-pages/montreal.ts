@@ -21,6 +21,7 @@
 
 import type { PageTemplateData } from "@/features/page-builder";
 import { SITE } from "@/seo/schema/site";
+import { caseLinks } from "@/data/page-builder/case-pages";
 
 export const zoneMontrealPage: PageTemplateData = {
   template: "services",
@@ -180,6 +181,18 @@ export const zoneMontrealPage: PageTemplateData = {
               footerCtaLabel: "Voir les portes et fenêtres",
             },
           ],
+        },
+      },
+    },
+    {
+      id: "chantiers",
+      content: {
+        type: "grid",
+        variant: "link-cards-compact",
+        props: {
+          heading: "Des chantiers qu'on a livrés à Montréal",
+          columns: "2",
+          items: [...caseLinks("montreal"), ...caseLinks("saint-laurent")],
         },
       },
     },

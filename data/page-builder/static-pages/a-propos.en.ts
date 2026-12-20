@@ -38,8 +38,8 @@ export const pageEn: PageTemplateData = {
             },
           ],
           image: {
-            src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
-            alt: "Staircase and glass railing: interior finishing by Dilamco",
+            src: "/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp",
+            alt: "Bathroom with a glass shower renovated by Dilamco in Vaudreuil-Dorion",
           },
           imageSide: "left",
         },
@@ -57,8 +57,8 @@ export const pageEn: PageTemplateData = {
               kind: "image",
               span: "wide",
               image: {
-                src: "/images/realisations/mur-bois-accent-plafond-haut-01.webp",
-                alt: "Timber accent wall under a high ceiling",
+                src: "/images/realisations/plancher-bois-franc-chambre-vaudreuil-dorion-01.webp",
+                alt: "Room with a new hardwood floor and white baseboards",
               },
             },
             {

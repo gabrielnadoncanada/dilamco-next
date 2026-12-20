@@ -43,14 +43,14 @@
   <url>
     <loc>https://dilamco.com/a-propos</loc>
     <image:image>
-      <image:loc>https://dilamco.com/images/realisations/escalier-rampe-verre-finition-interieure-01.webp</image:loc>
-      <image:caption>Escalier et rampe de verre : finition intérieure réalisée par Dilamco</image:caption>
-      <image:title>Escalier et rampe de verre : finition intérieure réalisée par Dilamco</image:title>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>Salle de bain avec douche vitrée rénovée par Dilamco à Vaudreuil-Dorion</image:caption>
+      <image:title>Salle de bain avec douche vitrée rénovée par Dilamco à Vaudreuil-Dorion</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dilamco.com/images/realisations/mur-bois-accent-plafond-haut-01.webp</image:loc>
-      <image:caption>Mur de bois en accent sous un plafond de grande hauteur</image:caption>
-      <image:title>Mur de bois en accent sous un plafond de grande hauteur</image:title>
+      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-chambre-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>Pièce avec plancher de bois franc neuf et plinthes blanches</image:caption>
+      <image:title>Pièce avec plancher de bois franc neuf et plinthes blanches</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
@@ -86,9 +86,9 @@
       <image:title>Cuisine blanche rénovée avec îlot en quartz</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dilamco.com/images/realisations/escalier-rampe-verre-finition-interieure-01.webp</image:loc>
-      <image:caption>Escalier avec rampe de verre après une rénovation intérieure</image:caption>
-      <image:title>Escalier avec rampe de verre après une rénovation intérieure</image:title>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>Salle de bain avec douche vitrée après une rénovation</image:caption>
+      <image:title>Salle de bain avec douche vitrée après une rénovation</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/space-sous-sol-hero-01.webp</image:loc>
@@ -131,9 +131,9 @@
   <url>
     <loc>https://dilamco.com/blogue/verifier-licence-rbq-entrepreneur</loc>
     <image:image>
-      <image:loc>https://dilamco.com/images/realisations/escalier-rampe-verre-finition-interieure-01.webp</image:loc>
-      <image:caption>Escalier avec rampe de verre après une rénovation intérieure</image:caption>
-      <image:title>Escalier avec rampe de verre après une rénovation intérieure</image:title>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>Salle de bain avec douche vitrée après une rénovation</image:caption>
+      <image:title>Salle de bain avec douche vitrée après une rénovation</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-italienne-verre-01.webp</image:loc>
@@ -142,35 +142,92 @@
     </image:image>
   </url>
   <url>
-    <loc>https://dilamco.com/chantiers/bois-franc-vaudreuil-dorion</loc>
+    <loc>https://dilamco.com/chantiers/douche-vitree-rive-sud</loc>
     <image:image>
-      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
-      <image:caption>Plancher de bois franc à Vaudreuil-Dorion</image:caption>
-      <image:title>Plancher de bois franc à Vaudreuil-Dorion</image:title>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-italienne-verre-01.webp</image:loc>
+      <image:caption>Douche à l’italienne avec paroi de verre fixe dans une salle de bain de la Rive-Sud</image:caption>
+      <image:title>Douche à l’italienne avec paroi de verre fixe dans une salle de bain de la Rive-Sud</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://dilamco.com/chantiers/cuisine-ilot-quartz-rive-sud</loc>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
-      <image:caption>Cuisine blanche avec îlot en quartz sur la Rive-Sud</image:caption>
-      <image:title>Cuisine blanche avec îlot en quartz sur la Rive-Sud</image:title>
+      <image:caption>Cuisine blanche rénovée avec îlot en quartz sur la Rive-Sud</image:caption>
+      <image:title>Cuisine blanche rénovée avec îlot en quartz sur la Rive-Sud</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp</image:loc>
+      <image:caption>Îlot avec évier et colonnes de rangement dans la même cuisine</image:caption>
+      <image:title>Îlot avec évier et colonnes de rangement dans la même cuisine</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-armoires-vitrees-dosseret-01.webp</image:loc>
+      <image:caption>Portes vitrées et dosseret de céramique au-dessus du comptoir</image:caption>
+      <image:title>Portes vitrées et dosseret de céramique au-dessus du comptoir</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://dilamco.com/chantiers/douche-vitree-rive-sud</loc>
+    <loc>https://dilamco.com/chantiers/vanite-quartz-rive-sud</loc>
     <image:image>
-      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-italienne-verre-01.webp</image:loc>
-      <image:caption>Salle de bain avec douche vitrée sur la Rive-Sud</image:caption>
-      <image:title>Salle de bain avec douche vitrée sur la Rive-Sud</image:title>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-vanite-miroir-del-quartz-01.webp</image:loc>
+      <image:caption>Miroir rétroéclairé au-dessus d’une vanité en quartz sur la Rive-Sud</image:caption>
+      <image:title>Miroir rétroéclairé au-dessus d’une vanité en quartz sur la Rive-Sud</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-vanite-blanche-quartz-rive-sud-01.webp</image:loc>
+      <image:caption>Vanité blanche à tiroirs avec lavabo encastré sous le quartz</image:caption>
+      <image:title>Vanité blanche à tiroirs avec lavabo encastré sous le quartz</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://dilamco.com/chantiers/escalier-verre-vaudreuil-dorion</loc>
+    <loc>https://dilamco.com/chantiers/salle-de-bain-vaudreuil-dorion</loc>
     <image:image>
-      <image:loc>https://dilamco.com/images/realisations/escalier-rampe-verre-finition-interieure-01.webp</image:loc>
-      <image:caption>Escalier avec rampe en verre à Vaudreuil-Dorion</image:caption>
-      <image:title>Escalier avec rampe en verre à Vaudreuil-Dorion</image:title>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>Salle de bain avec douche à portes coulissantes vitrées à Vaudreuil-Dorion</image:caption>
+      <image:title>Salle de bain avec douche à portes coulissantes vitrées à Vaudreuil-Dorion</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/chantiers/bois-franc-vaudreuil-dorion</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
+      <image:caption>Plancher de bois franc posé dans une maison de Vaudreuil-Dorion</image:caption>
+      <image:title>Plancher de bois franc posé dans une maison de Vaudreuil-Dorion</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-chambre-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>Deuxième pièce avec le même bois franc et des plinthes blanches</image:caption>
+      <image:title>Deuxième pièce avec le même bois franc et des plinthes blanches</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/chantiers/salle-de-bain-saint-laurent</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-marbre-meuble-lavabo-flottant-01.webp</image:loc>
+      <image:caption>Double vanité grise et bain autoportant dans une salle de bain de Saint-Laurent</image:caption>
+      <image:title>Double vanité grise et bain autoportant dans une salle de bain de Saint-Laurent</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-coin-vitree-saint-laurent-01.webp</image:loc>
+      <image:caption>Douche vitrée en coin avec carreaux effet marbre, même salle de bain</image:caption>
+      <image:title>Douche vitrée en coin avec carreaux effet marbre, même salle de bain</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/chantiers/cuisine-en-u-montreal</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-shaker-en-u-dosseret-metro-01.webp</image:loc>
+      <image:caption>Cuisine en U blanche avec dosseret de céramique métro à Montréal</image:caption>
+      <image:title>Cuisine en U blanche avec dosseret de céramique métro à Montréal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/chantiers/douche-hudson</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-pierre-claire-01.webp</image:loc>
+      <image:caption>Douche en céramique effet pierre claire avec robinetterie champagne à Hudson</image:caption>
+      <image:title>Douche en céramique effet pierre claire avec robinetterie champagne à Hudson</image:title>
     </image:image>
   </url>
   <url>
@@ -214,14 +271,14 @@
   <url>
     <loc>https://dilamco.com/en/about</loc>
     <image:image>
-      <image:loc>https://dilamco.com/images/realisations/escalier-rampe-verre-finition-interieure-01.webp</image:loc>
-      <image:caption>Staircase and glass railing: interior finishing by Dilamco</image:caption>
-      <image:title>Staircase and glass railing: interior finishing by Dilamco</image:title>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>Bathroom with a glass shower renovated by Dilamco in Vaudreuil-Dorion</image:caption>
+      <image:title>Bathroom with a glass shower renovated by Dilamco in Vaudreuil-Dorion</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dilamco.com/images/realisations/mur-bois-accent-plafond-haut-01.webp</image:loc>
-      <image:caption>Timber accent wall under a high ceiling</image:caption>
-      <image:title>Timber accent wall under a high ceiling</image:title>
+      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-chambre-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>Room with a new hardwood floor and white baseboards</image:caption>
+      <image:title>Room with a new hardwood floor and white baseboards</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
@@ -294,8 +351,8 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp</image:loc>
-      <image:caption>Kitchen opened onto the living room of a DDO split-level</image:caption>
-      <image:title>Kitchen opened onto the living room of a DDO split-level</image:title>
+      <image:caption>Open-concept kitchen with an island and tall storage units</image:caption>
+      <image:title>Open-concept kitchen with an island and tall storage units</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/space-sous-sol-hero-01.webp</image:loc>
@@ -322,8 +379,8 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
-      <image:caption>Kitchen renovated in a Dorval bungalow</image:caption>
-      <image:title>Kitchen renovated in a Dorval bungalow</image:title>
+      <image:caption>Renovated white kitchen with a quartz island</image:caption>
+      <image:title>Renovated white kitchen with a quartz island</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/renovation/renovation-extension-hero-01.webp</image:loc>
@@ -388,8 +445,8 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-armoires-vitrees-dosseret-01.webp</image:loc>
-      <image:caption>Open kitchen in a detached Kirkland home</image:caption>
-      <image:title>Open kitchen in a detached Kirkland home</image:title>
+      <image:caption>White kitchen with glass-front uppers and a tile backsplash</image:caption>
+      <image:title>White kitchen with glass-front uppers and a tile backsplash</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-hero-01.webp</image:loc>
@@ -477,8 +534,8 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp</image:loc>
-      <image:caption>Open kitchen in a borough bungalow</image:caption>
-      <image:title>Open kitchen in a borough bungalow</image:title>
+      <image:caption>Open kitchen with a quartz island and sink</image:caption>
+      <image:title>Open kitchen with a quartz island and sink</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-hero-01.webp</image:loc>
@@ -500,8 +557,8 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-italienne-verre-01.webp</image:loc>
-      <image:caption>Bathroom rebuilt in a Lakeshore house</image:caption>
-      <image:title>Bathroom rebuilt in a Lakeshore house</image:title>
+      <image:caption>Rebuilt bathroom with a glass walk-in shower</image:caption>
+      <image:title>Rebuilt bathroom with a glass walk-in shower</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/services/service-renovation-hero-01.webp</image:loc>
@@ -510,8 +567,8 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
-      <image:caption>Hardwood floor laid in a Pointe-Claire home</image:caption>
-      <image:title>Hardwood floor laid in a Pointe-Claire home</image:title>
+      <image:caption>New hardwood floor installed by Dilamco</image:caption>
+      <image:title>New hardwood floor installed by Dilamco</image:title>
     </image:image>
   </url>
   <url>
@@ -581,8 +638,8 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-armoires-vitrees-dosseret-01.webp</image:loc>
-      <image:caption>Glass-front cabinets and backsplash in a South Shore kitchen</image:caption>
-      <image:title>Glass-front cabinets and backsplash in a South Shore kitchen</image:title>
+      <image:caption>Glass-front uppers and backsplash in the same South Shore kitchen</image:caption>
+      <image:title>Glass-front uppers and backsplash in the same South Shore kitchen</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/salle-de-bain-vanite-miroir-del-quartz-01.webp</image:loc>
@@ -618,14 +675,19 @@
       <image:title>Addition blended into a Vaudreuil-Dorion house</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dilamco.com/images/realisations/escalier-rampe-verre-finition-interieure-01.webp</image:loc>
-      <image:caption>Staircase with a glass railing in a Vaudreuil-Dorion house</image:caption>
-      <image:title>Staircase with a glass railing in a Vaudreuil-Dorion house</image:title>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>Sliding glass shower doors in a Vaudreuil-Dorion bathroom</image:caption>
+      <image:title>Sliding glass shower doors in a Vaudreuil-Dorion bathroom</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dilamco.com/images/realisations/mur-bois-accent-plafond-haut-01.webp</image:loc>
-      <image:caption>Wood accent wall under a high ceiling in Vaudreuil-Dorion</image:caption>
-      <image:title>Wood accent wall under a high ceiling in Vaudreuil-Dorion</image:title>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-pierre-claire-01.webp</image:loc>
+      <image:caption>Light stone-look tile shower in a Hudson home</image:caption>
+      <image:title>Light stone-look tile shower in a Hudson home</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-chambre-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>The same hardwood in a second room, with white baseboards</image:caption>
+      <image:title>The same hardwood in a second room, with white baseboards</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
@@ -656,9 +718,9 @@
       <image:title>Renovated white kitchen with a quartz island</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dilamco.com/images/realisations/escalier-rampe-verre-finition-interieure-01.webp</image:loc>
-      <image:caption>Staircase with a glass railing after an interior renovation</image:caption>
-      <image:title>Staircase with a glass railing after an interior renovation</image:title>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>Bathroom with a glass shower after a renovation</image:caption>
+      <image:title>Bathroom with a glass shower after a renovation</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/space-sous-sol-hero-01.webp</image:loc>
@@ -685,9 +747,9 @@
   <url>
     <loc>https://dilamco.com/en/blog/check-contractor-rbq-licence</loc>
     <image:image>
-      <image:loc>https://dilamco.com/images/realisations/escalier-rampe-verre-finition-interieure-01.webp</image:loc>
-      <image:caption>Staircase with a glass railing after an interior renovation</image:caption>
-      <image:title>Staircase with a glass railing after an interior renovation</image:title>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>Bathroom with a glass shower after a renovation</image:caption>
+      <image:title>Bathroom with a glass shower after a renovation</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-italienne-verre-01.webp</image:loc>
@@ -712,38 +774,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://dilamco.com/en/case-studies/glass-railing-vaudreuil-dorion</loc>
-    <image:image>
-      <image:loc>https://dilamco.com/images/realisations/escalier-rampe-verre-finition-interieure-01.webp</image:loc>
-      <image:caption>Glass stair railing in Vaudreuil-Dorion</image:caption>
-      <image:title>Glass stair railing in Vaudreuil-Dorion</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://dilamco.com/en/case-studies/glass-shower-south-shore</loc>
-    <image:image>
-      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-italienne-verre-01.webp</image:loc>
-      <image:caption>South Shore bathroom with a glass shower</image:caption>
-      <image:title>South Shore bathroom with a glass shower</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://dilamco.com/en/case-studies/hardwood-vaudreuil-dorion</loc>
-    <image:image>
-      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
-      <image:caption>Hardwood flooring in Vaudreuil-Dorion</image:caption>
-      <image:title>Hardwood flooring in Vaudreuil-Dorion</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://dilamco.com/en/case-studies/quartz-island-south-shore</loc>
-    <image:image>
-      <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
-      <image:caption>White kitchen with a quartz island on the South Shore</image:caption>
-      <image:title>White kitchen with a quartz island on the South Shore</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://dilamco.com/en/process</loc>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-shaker-en-u-dosseret-metro-01.webp</image:loc>
@@ -765,23 +795,43 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-italienne-verre-01.webp</image:loc>
-      <image:caption>Renovated bathroom with a glass walk-in shower</image:caption>
-      <image:title>Renovated bathroom with a glass walk-in shower</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://dilamco.com/images/realisations/escalier-rampe-verre-finition-interieure-01.webp</image:loc>
-      <image:caption>Rebuilt staircase with a glass railing</image:caption>
-      <image:title>Rebuilt staircase with a glass railing</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
-      <image:caption>New hardwood floor in a renovated room</image:caption>
-      <image:title>New hardwood floor in a renovated room</image:title>
+      <image:caption>Walk-in shower with a fixed glass panel in a South Shore bathroom</image:caption>
+      <image:title>Walk-in shower with a fixed glass panel in a South Shore bathroom</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
-      <image:caption>Renovated white kitchen with a quartz island</image:caption>
-      <image:title>Renovated white kitchen with a quartz island</image:title>
+      <image:caption>Renovated white kitchen with a quartz island on the South Shore</image:caption>
+      <image:title>Renovated white kitchen with a quartz island on the South Shore</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-vanite-miroir-del-quartz-01.webp</image:loc>
+      <image:caption>Backlit mirror above a quartz vanity on the South Shore</image:caption>
+      <image:title>Backlit mirror above a quartz vanity on the South Shore</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>Bathroom with a sliding glass shower door in Vaudreuil-Dorion</image:caption>
+      <image:title>Bathroom with a sliding glass shower door in Vaudreuil-Dorion</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
+      <image:caption>Hardwood floor installed in a Vaudreuil-Dorion home</image:caption>
+      <image:title>Hardwood floor installed in a Vaudreuil-Dorion home</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-marbre-meuble-lavabo-flottant-01.webp</image:loc>
+      <image:caption>Grey double vanity and freestanding tub in a Saint-Laurent bathroom</image:caption>
+      <image:title>Grey double vanity and freestanding tub in a Saint-Laurent bathroom</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-shaker-en-u-dosseret-metro-01.webp</image:loc>
+      <image:caption>White U-shaped kitchen with a subway tile backsplash in Montreal</image:caption>
+      <image:title>White U-shaped kitchen with a subway tile backsplash in Montreal</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-pierre-claire-01.webp</image:loc>
+      <image:caption>Light stone-look tile shower with champagne fixtures in Hudson</image:caption>
+      <image:title>Light stone-look tile shower with champagne fixtures in Hudson</image:title>
     </image:image>
   </url>
   <url>
@@ -1067,23 +1117,43 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-italienne-verre-01.webp</image:loc>
-      <image:caption>Salle de bain rénovée avec douche à l&amp;#x27;italienne vitrée</image:caption>
-      <image:title>Salle de bain rénovée avec douche à l&amp;#x27;italienne vitrée</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://dilamco.com/images/realisations/escalier-rampe-verre-finition-interieure-01.webp</image:loc>
-      <image:caption>Escalier refait avec rampe en verre</image:caption>
-      <image:title>Escalier refait avec rampe en verre</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
-      <image:caption>Plancher de bois franc neuf dans une pièce rénovée</image:caption>
-      <image:title>Plancher de bois franc neuf dans une pièce rénovée</image:title>
+      <image:caption>Douche à l’italienne avec paroi de verre fixe dans une salle de bain de la Rive-Sud</image:caption>
+      <image:title>Douche à l’italienne avec paroi de verre fixe dans une salle de bain de la Rive-Sud</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
-      <image:caption>Cuisine blanche rénovée avec îlot en quartz</image:caption>
-      <image:title>Cuisine blanche rénovée avec îlot en quartz</image:title>
+      <image:caption>Cuisine blanche rénovée avec îlot en quartz sur la Rive-Sud</image:caption>
+      <image:title>Cuisine blanche rénovée avec îlot en quartz sur la Rive-Sud</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-vanite-miroir-del-quartz-01.webp</image:loc>
+      <image:caption>Miroir rétroéclairé au-dessus d’une vanité en quartz sur la Rive-Sud</image:caption>
+      <image:title>Miroir rétroéclairé au-dessus d’une vanité en quartz sur la Rive-Sud</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>Salle de bain avec douche à portes coulissantes vitrées à Vaudreuil-Dorion</image:caption>
+      <image:title>Salle de bain avec douche à portes coulissantes vitrées à Vaudreuil-Dorion</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
+      <image:caption>Plancher de bois franc posé dans une maison de Vaudreuil-Dorion</image:caption>
+      <image:title>Plancher de bois franc posé dans une maison de Vaudreuil-Dorion</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-marbre-meuble-lavabo-flottant-01.webp</image:loc>
+      <image:caption>Double vanité grise et bain autoportant dans une salle de bain de Saint-Laurent</image:caption>
+      <image:title>Double vanité grise et bain autoportant dans une salle de bain de Saint-Laurent</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-shaker-en-u-dosseret-metro-01.webp</image:loc>
+      <image:caption>Cuisine en U blanche avec dosseret de céramique métro à Montréal</image:caption>
+      <image:title>Cuisine en U blanche avec dosseret de céramique métro à Montréal</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-pierre-claire-01.webp</image:loc>
+      <image:caption>Douche en céramique effet pierre claire avec robinetterie champagne à Hudson</image:caption>
+      <image:title>Douche en céramique effet pierre claire avec robinetterie champagne à Hudson</image:title>
     </image:image>
   </url>
   <url>
@@ -1407,8 +1477,8 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp</image:loc>
-      <image:caption>Cuisine ouverte sur le salon d&amp;#x27;un split-level de DDO</image:caption>
-      <image:title>Cuisine ouverte sur le salon d&amp;#x27;un split-level de DDO</image:title>
+      <image:caption>Cuisine à aire ouverte avec îlot et colonnes de rangement</image:caption>
+      <image:title>Cuisine à aire ouverte avec îlot et colonnes de rangement</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/space-sous-sol-hero-01.webp</image:loc>
@@ -1435,8 +1505,8 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
-      <image:caption>Cuisine rénovée dans un bungalow de Dorval</image:caption>
-      <image:title>Cuisine rénovée dans un bungalow de Dorval</image:title>
+      <image:caption>Cuisine blanche rénovée avec îlot en quartz</image:caption>
+      <image:title>Cuisine blanche rénovée avec îlot en quartz</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/renovation/renovation-extension-hero-01.webp</image:loc>
@@ -1501,8 +1571,8 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-armoires-vitrees-dosseret-01.webp</image:loc>
-      <image:caption>Cuisine ouverte dans une maison détachée de Kirkland</image:caption>
-      <image:title>Cuisine ouverte dans une maison détachée de Kirkland</image:title>
+      <image:caption>Cuisine blanche avec portes vitrées et dosseret de céramique</image:caption>
+      <image:title>Cuisine blanche avec portes vitrées et dosseret de céramique</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-hero-01.webp</image:loc>
@@ -1590,8 +1660,8 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp</image:loc>
-      <image:caption>Cuisine ouverte dans un bungalow de l&amp;#x27;arrondissement</image:caption>
-      <image:title>Cuisine ouverte dans un bungalow de l&amp;#x27;arrondissement</image:title>
+      <image:caption>Cuisine ouverte avec îlot en quartz et évier</image:caption>
+      <image:title>Cuisine ouverte avec îlot en quartz et évier</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/renovation/renovation-toiture-hero-01.webp</image:loc>
@@ -1613,8 +1683,8 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-italienne-verre-01.webp</image:loc>
-      <image:caption>Salle de bain refaite dans une maison du Lakeshore</image:caption>
-      <image:title>Salle de bain refaite dans une maison du Lakeshore</image:title>
+      <image:caption>Salle de bain refaite avec douche à l&amp;#x27;italienne vitrée</image:caption>
+      <image:title>Salle de bain refaite avec douche à l&amp;#x27;italienne vitrée</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/generated/services/service-renovation-hero-01.webp</image:loc>
@@ -1623,8 +1693,8 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
-      <image:caption>Plancher de bois franc posé dans une maison de Pointe-Claire</image:caption>
-      <image:title>Plancher de bois franc posé dans une maison de Pointe-Claire</image:title>
+      <image:caption>Plancher de bois franc neuf posé par Dilamco</image:caption>
+      <image:title>Plancher de bois franc neuf posé par Dilamco</image:title>
     </image:image>
   </url>
   <url>
@@ -1666,8 +1736,8 @@
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/cuisine-armoires-vitrees-dosseret-01.webp</image:loc>
-      <image:caption>Armoires vitrées et dosseret dans une cuisine de la Rive-Sud</image:caption>
-      <image:title>Armoires vitrées et dosseret dans une cuisine de la Rive-Sud</image:title>
+      <image:caption>Portes vitrées et dosseret dans la même cuisine de la Rive-Sud</image:caption>
+      <image:title>Portes vitrées et dosseret dans la même cuisine de la Rive-Sud</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/salle-de-bain-vanite-miroir-del-quartz-01.webp</image:loc>
@@ -1731,19 +1801,113 @@
       <image:title>Agrandissement intégré à une maison de Vaudreuil-Dorion</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dilamco.com/images/realisations/escalier-rampe-verre-finition-interieure-01.webp</image:loc>
-      <image:caption>Escalier avec rampe en verre dans une maison de Vaudreuil-Dorion</image:caption>
-      <image:title>Escalier avec rampe en verre dans une maison de Vaudreuil-Dorion</image:title>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>Douche à portes coulissantes vitrées dans une salle de bain de Vaudreuil-Dorion</image:caption>
+      <image:title>Douche à portes coulissantes vitrées dans une salle de bain de Vaudreuil-Dorion</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dilamco.com/images/realisations/mur-bois-accent-plafond-haut-01.webp</image:loc>
-      <image:caption>Mur d&amp;#x27;accent en bois sous un plafond haut à Vaudreuil-Dorion</image:caption>
-      <image:title>Mur d&amp;#x27;accent en bois sous un plafond haut à Vaudreuil-Dorion</image:title>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-pierre-claire-01.webp</image:loc>
+      <image:caption>Douche en carreaux effet pierre claire dans une maison de Hudson</image:caption>
+      <image:title>Douche en carreaux effet pierre claire dans une maison de Hudson</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-chambre-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>Même bois franc dans une deuxième pièce, avec plinthes blanches</image:caption>
+      <image:title>Même bois franc dans une deuxième pièce, avec plinthes blanches</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
       <image:caption>Plancher de bois franc posé dans une maison de Vaudreuil-Dorion</image:caption>
       <image:title>Plancher de bois franc posé dans une maison de Vaudreuil-Dorion</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/en/case-studies/glass-shower-south-shore</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-italienne-verre-01.webp</image:loc>
+      <image:caption>Walk-in shower with a fixed glass panel in a South Shore bathroom</image:caption>
+      <image:title>Walk-in shower with a fixed glass panel in a South Shore bathroom</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/en/case-studies/quartz-island-south-shore</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-blanche-ilot-quartz-01.webp</image:loc>
+      <image:caption>Renovated white kitchen with a quartz island on the South Shore</image:caption>
+      <image:title>Renovated white kitchen with a quartz island on the South Shore</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp</image:loc>
+      <image:caption>Island with a sink and tall storage units in the same kitchen</image:caption>
+      <image:title>Island with a sink and tall storage units in the same kitchen</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-armoires-vitrees-dosseret-01.webp</image:loc>
+      <image:caption>Glass-front uppers and a tile backsplash above the counter</image:caption>
+      <image:title>Glass-front uppers and a tile backsplash above the counter</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/en/case-studies/quartz-vanity-south-shore</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-vanite-miroir-del-quartz-01.webp</image:loc>
+      <image:caption>Backlit mirror above a quartz vanity on the South Shore</image:caption>
+      <image:title>Backlit mirror above a quartz vanity on the South Shore</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-vanite-blanche-quartz-rive-sud-01.webp</image:loc>
+      <image:caption>White vanity with drawers and an undermount sink in the quartz top</image:caption>
+      <image:title>White vanity with drawers and an undermount sink in the quartz top</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/en/case-studies/bathroom-vaudreuil-dorion</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>Bathroom with a sliding glass shower door in Vaudreuil-Dorion</image:caption>
+      <image:title>Bathroom with a sliding glass shower door in Vaudreuil-Dorion</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/en/case-studies/hardwood-vaudreuil-dorion</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-neuf-01.webp</image:loc>
+      <image:caption>Hardwood floor installed in a Vaudreuil-Dorion home</image:caption>
+      <image:title>Hardwood floor installed in a Vaudreuil-Dorion home</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/plancher-bois-franc-chambre-vaudreuil-dorion-01.webp</image:loc>
+      <image:caption>A second room with the same hardwood and white baseboards</image:caption>
+      <image:title>A second room with the same hardwood and white baseboards</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/en/case-studies/bathroom-saint-laurent</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-marbre-meuble-lavabo-flottant-01.webp</image:loc>
+      <image:caption>Grey double vanity and freestanding tub in a Saint-Laurent bathroom</image:caption>
+      <image:title>Grey double vanity and freestanding tub in a Saint-Laurent bathroom</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-coin-vitree-saint-laurent-01.webp</image:loc>
+      <image:caption>Glass corner shower with marble-look tile in the same bathroom</image:caption>
+      <image:title>Glass corner shower with marble-look tile in the same bathroom</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/en/case-studies/u-shaped-kitchen-montreal</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/cuisine-shaker-en-u-dosseret-metro-01.webp</image:loc>
+      <image:caption>White U-shaped kitchen with a subway tile backsplash in Montreal</image:caption>
+      <image:title>White U-shaped kitchen with a subway tile backsplash in Montreal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/en/case-studies/shower-hudson</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/realisations/salle-de-bain-douche-pierre-claire-01.webp</image:loc>
+      <image:caption>Light stone-look tile shower with champagne fixtures in Hudson</image:caption>
+      <image:title>Light stone-look tile shower with champagne fixtures in Hudson</image:title>
     </image:image>
   </url>
 </urlset>

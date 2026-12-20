@@ -1,6 +1,10 @@
 {
   "douche-vitree-rive-sud": "glass-shower-south-shore",
-  "escalier-verre-vaudreuil-dorion": "glass-railing-vaudreuil-dorion",
+  "cuisine-ilot-quartz-rive-sud": "quartz-island-south-shore",
+  "vanite-quartz-rive-sud": "quartz-vanity-south-shore",
+  "salle-de-bain-vaudreuil-dorion": "bathroom-vaudreuil-dorion",
   "bois-franc-vaudreuil-dorion": "hardwood-vaudreuil-dorion",
-  "cuisine-ilot-quartz-rive-sud": "quartz-island-south-shore"
+  "salle-de-bain-saint-laurent": "bathroom-saint-laurent",
+  "cuisine-en-u-montreal": "u-shaped-kitchen-montreal",
+  "douche-hudson": "shower-hudson"
 }

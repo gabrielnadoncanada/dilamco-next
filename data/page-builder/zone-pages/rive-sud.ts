@@ -217,12 +217,13 @@ export const zoneRiveSudPage: PageTemplateData = {
           tiles: [
             {
               kind: "image",
+              href: "/chantiers/cuisine-ilot-quartz-rive-sud",
               span: "wide",
               image: {
                 src: "/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp",
                 alt: "Cuisine à aire ouverte avec îlot rénovée sur la Rive-Sud",
               },
-              caption: "Cuisine à aire ouverte",
+              caption: "Cuisine blanche avec îlot en quartz",
             },
             {
               kind: "image",
@@ -236,14 +237,16 @@ export const zoneRiveSudPage: PageTemplateData = {
             },
             {
               kind: "image",
+              href: "/chantiers/cuisine-ilot-quartz-rive-sud",
               image: {
                 src: "/images/realisations/cuisine-armoires-vitrees-dosseret-01.webp",
-                alt: "Armoires vitrées et dosseret dans une cuisine de la Rive-Sud",
+                alt: "Portes vitrées et dosseret dans la même cuisine de la Rive-Sud",
               },
-              caption: "Armoires vitrées et dosseret",
+              caption: "Portes vitrées et dosseret",
             },
             {
               kind: "image",
+              href: "/chantiers/vanite-quartz-rive-sud",
               image: {
                 src: "/images/realisations/salle-de-bain-vanite-miroir-del-quartz-01.webp",
                 alt: "Vanité en quartz et miroir DEL dans une salle de bain de la Rive-Sud",
@@ -253,7 +256,7 @@ export const zoneRiveSudPage: PageTemplateData = {
             {
               kind: "text",
               title: "Voir nos autres projets",
-              description: "Cuisines, salles de bain et finition intérieure livrées par notre équipe.",
+              description: "Nos chantiers à Montréal, Saint-Laurent, Vaudreuil-Dorion et Hudson.",
               href: "/projets",
             },
           ],

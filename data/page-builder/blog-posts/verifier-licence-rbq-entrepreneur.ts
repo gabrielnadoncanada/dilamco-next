@@ -32,8 +32,8 @@ export const post: BlogPost = {
   excerpt:
     "Cinq minutes au registre de la RBQ suffisent pour savoir si l'entrepreneur a le droit de faire vos travaux, et ce qui vous protège s'il les rate.",
   cover: {
-    src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
-    alt: "Escalier avec rampe de verre après une rénovation intérieure",
+    src: "/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp",
+    alt: "Salle de bain avec douche vitrée après une rénovation",
   },
   body: [
     {

@@ -129,7 +129,7 @@ export const zoneDollardDesOrmeauxPageEn: PageTemplateData = {
                 "We size the beam before opening the centre wall of a split-level",
               image: {
                 src: "/images/realisations/cuisine-aire-ouverte-ilot-colonnes-01.webp",
-                alt: "Kitchen opened onto the living room of a DDO split-level",
+                alt: "Open-concept kitchen with an island and tall storage units",
               },
               footerCtaLabel: "See kitchens",
             },

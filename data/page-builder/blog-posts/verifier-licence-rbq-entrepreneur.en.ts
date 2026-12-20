@@ -31,8 +31,8 @@ export const post: BlogPost = {
   excerpt:
     "Five minutes in the RBQ registry tell you if the contractor may legally do your work, and what protects you if it goes wrong.",
   cover: {
-    src: "/images/realisations/escalier-rampe-verre-finition-interieure-01.webp",
-    alt: "Staircase with a glass railing after an interior renovation",
+    src: "/images/realisations/salle-de-bain-douche-coulissante-vaudreuil-dorion-01.webp",
+    alt: "Bathroom with a glass shower after a renovation",
   },
   body: [
     {
