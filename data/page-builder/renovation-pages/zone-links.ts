@@ -1,7 +1,7 @@
 import type { Block } from "@/features/page-builder/model/block-types";
 
 // Bloc « dans votre ville » des pages de rénovation : relie chaque service aux
-// onze pages zones (maillage interne vers le SEO local). Noms seuls, sans
+// pages zones (maillage interne vers le SEO local). Noms seuls, sans
 // description, pour ne pas répéter la même prose sur huit pages.
 const ZONES: Array<[slug: string, fr: string, en: string]> = [
   ["pierrefonds-roxboro", "Pierrefonds-Roxboro", "Pierrefonds-Roxboro"],
@@ -14,6 +14,7 @@ const ZONES: Array<[slug: string, fr: string, en: string]> = [
   ["saint-laurent", "Saint-Laurent", "Saint-Laurent"],
   ["laval", "Laval", "Laval"],
   ["vaudreuil-dorion", "Vaudreuil-Dorion", "Vaudreuil-Dorion"],
+  ["saint-lazare", "Saint-Lazare", "Saint-Lazare"],
   ["rive-sud", "Rive-Sud", "South Shore"],
   ["montreal", "Montréal", "Montréal"],
 ];

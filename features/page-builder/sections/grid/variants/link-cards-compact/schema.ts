@@ -12,7 +12,7 @@ export const GridLinkCardsCompactSchema = z.object({
   heading: z.string().min(1),
   intro: z.string().min(1).optional(),
   columns: z.enum(["2", "3"]).optional(),
-  items: z.array(ItemSchema).min(1).max(12),
+  items: z.array(ItemSchema).min(1).max(15),
 });
 
 export type GridLinkCardsCompactProps = z.infer<

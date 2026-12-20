@@ -69,6 +69,7 @@ export const SITE = {
     "Saint-Laurent",
     "Laval",
     "Vaudreuil-Dorion",
+    "Saint-Lazare",
     "Rive-Nord",
     "Rive-Sud",
   ],

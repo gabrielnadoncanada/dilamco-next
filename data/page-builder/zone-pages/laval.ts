@@ -22,6 +22,17 @@
 //   vague de construction 1980-1990 ; vermiculite dans les combles de cette
 //   génération) : https://www.inspection-batimex.ca/inspection-batiment-laval
 // - Licence RBQ 8306-0806-27 (registre RBQ, consulté 2026-09-18).
+// Agrandissement (consulté le 2026-12-20) :
+// - Formulaire « Construction amélioration (PA) / PIIA » de la Ville de Laval,
+//   section « Agrandissement du bâtiment » : agrandissement au sol, garage attaché,
+//   véranda, solarium, abri d'auto attaché, ajout d'un étage ; question « Est-ce que
+//   vos travaux sont assujettis à une demande d'approbation PIIA ? » ; « Une demande
+//   incomplète sera refusée » ; procuration à joindre si un tiers dépose ; dépôt en
+//   ligne ou au Service de l'urbanisme, 1333, boul. Chomedey. Aucun tarif dans le
+//   formulaire (renvoi aux pages de la Ville) :
+//   https://www.laval.ca/wp-content/uploads/2025/02/formulaire-construction-amelioration-2.pdf
+// - Prix du marché 2026 : mêmes fourchettes et mêmes sources que la page
+//   renovation-pages/agrandissement-de-maison.ts.
 
 import type { PageTemplateData } from "@/features/page-builder";
 import { SITE } from "@/seo/schema/site";
@@ -29,9 +40,9 @@ import { SITE } from "@/seo/schema/site";
 export const zoneLavalPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Entrepreneur général à Laval — rénovation",
+    title: "Agrandissement de maison et rénovation à Laval",
     description:
-      "Entrepreneur général RBQ à Laval : rénovation de bungalows de Chomedey, sous-sols, permis du Service de l'urbanisme, zones inondables des Mille Îles.",
+      "Agrandissement de maison à Laval : rallonge, garage, solarium ou étage, permis déposé pour vous de Duvernay à Fabreville. Sous-sol et cuisine aussi.",
     path: "/zones/laval",
     ogAlt: "Rénovation résidentielle à Laval par Dilamco",
   },
@@ -43,7 +54,7 @@ export const zoneLavalPage: PageTemplateData = {
   service: {
     name: "Entrepreneur général à Laval",
     description:
-      "Rénovation résidentielle clé en main à Laval : cadrage, permis du Service de l'urbanisme, coordination des corps de métier et exécution par un entrepreneur général licencié RBQ.",
+      "Agrandissement de maison et rénovation résidentielle clé en main à Laval : cadrage, permis du Service de l'urbanisme, coordination des corps de métier et exécution par un entrepreneur général licencié RBQ.",
     url: SITE.url + "/zones/laval",
     serviceType: "Rénovation résidentielle",
     areaServed: [
@@ -65,10 +76,10 @@ export const zoneLavalPage: PageTemplateData = {
         type: "hero",
         variant: "zone",
         props: {
-          eyebrow: "Entrepreneur général à",
+          eyebrow: "Agrandissement et rénovation à",
           heading: "Laval",
           description:
-            "Sous-sol, cuisine et reconstruction après dégât d'eau pour les maisons de Laval, par un entrepreneur général licencié.",
+            "Agrandissement de maison, sous-sol et cuisine à Laval, de Duvernay à Fabreville, par un entrepreneur général licencié.",
           actions: [
             {
               label: "Demander une soumission",
@@ -76,8 +87,8 @@ export const zoneLavalPage: PageTemplateData = {
               variant: "primary",
             },
             {
-              label: "Voir nos services",
-              href: "/services/renovation",
+              label: "Voir l'agrandissement",
+              href: "/services/renovation/agrandissement-de-maison",
               variant: "ghost",
             },
           ],
@@ -127,12 +138,62 @@ export const zoneLavalPage: PageTemplateData = {
             {
               label: "Projets courants",
               value:
-                "Finir un sous-sol, ouvrir une cuisine fermée, remettre en état après un dégât d'eau.",
+                "Ajouter une rallonge ou un étage, finir un sous-sol, ouvrir une cuisine fermée.",
             },
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-salle-jeux-01.webp",
             alt: "Sous-sol aménagé en salle de jeux dans une maison de Vimont",
+          },
+        },
+      },
+    },
+    {
+      id: "agrandissement",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Agrandir une maison à Laval",
+          intro:
+            "Prix du marché du grand Montréal en 2026 et ce que demande le formulaire de permis de Laval.",
+          items: [
+            {
+              title: "Rallonge d'un étage",
+              description: "de 125 000 $ à 200 000 $, de 12 x 12 à 12 x 25 pi",
+            },
+            {
+              title: "Ajout d'un étage",
+              description: "de 175 $ à 400 $ le pi², si la fondation le porte",
+            },
+            {
+              title: "Travaux visés",
+              description: "rallonge au sol, garage attaché, véranda, solarium ou étage",
+            },
+            {
+              title: "Étude d'apparence",
+              description: "certains travaux passent aussi par un PIIA, on le vérifie",
+            },
+            {
+              title: "Dépôt de la demande",
+              description: "on la dépose complète, avec votre procuration",
+            },
+          ],
+          actions: [
+            {
+              label: "Voir l'agrandissement",
+              href: "/services/renovation/agrandissement-de-maison",
+              variant: "primary",
+            },
+            {
+              label: "Permis par ville",
+              href: "/blogue/permis-agrandissement-maison",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/generated/renovation/renovation-extension-approach-01.webp",
+            alt: "Planification d'une rallonge sur un terrain de Laval",
           },
         },
       },
@@ -145,6 +206,17 @@ export const zoneLavalPage: PageTemplateData = {
         props: {
           heading: "Nos services à Laval",
           items: [
+            {
+              title: "Agrandissement de maison",
+              href: "/services/renovation/agrandissement-de-maison",
+              description:
+                "On ajoute une rallonge ou un étage à un bungalow de Chomedey ou de Duvernay",
+              image: {
+                src: "/images/generated/renovation/renovation-extension-hero-01.webp",
+                alt: "Agrandissement d'un bungalow à Laval",
+              },
+              footerCtaLabel: "Voir l'agrandissement",
+            },
             {
               title: "Aménagement de sous-sol",
               href: "/services/renovation/sous-sol",
@@ -220,6 +292,14 @@ export const zoneLavalPage: PageTemplateData = {
           heading: "Questions fréquentes à Laval",
           items: [
             {
+              q: "Quel permis faut-il pour agrandir une maison à Laval ?",
+              a: "Le formulaire « Construction amélioration » de la Ville, qui couvre rallonge, garage attaché, solarium et étage. Laval refuse une demande incomplète : nous montons le dossier et le déposons avec votre procuration.",
+            },
+            {
+              q: "Combien coûte agrandir une maison à Laval ?",
+              a: "Dans le grand Montréal en 2026, une rallonge d'un étage coûte de 125 000 $ à 200 000 $. Les frais du permis de Laval entrent dans notre soumission.",
+            },
+            {
               q: "Quel permis faut-il pour rénover à Laval ?",
               a: "La Ville sépare la rénovation intérieure et l'extérieure en deux permis. On choisit le bon, on dépose la demande en ligne et on suit le dossier jusqu'à l'envoi du permis par courriel.",
             },
@@ -245,7 +325,7 @@ export const zoneLavalPage: PageTemplateData = {
         type: "cta",
         variant: "band-quick-form",
         props: {
-          heading: "Une rénovation à Laval ?",
+          heading: "Un agrandissement ou une rénovation à Laval ?",
           intro:
             "Dites-nous le secteur et les travaux souhaités. On fixe la visite.",
           city: "Laval",

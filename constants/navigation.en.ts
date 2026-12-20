@@ -167,6 +167,11 @@ export const MAIN_NAV_EN: MenuItem[] = [
             icon: MapPin,
           },
           {
+            label: "Saint-Lazare",
+            url: "/zones/saint-lazare/",
+            icon: MapPin,
+          },
+          {
             label: "South Shore",
             url: "/zones/rive-sud/",
             icon: MapPin,

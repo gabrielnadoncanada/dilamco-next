@@ -210,6 +210,7 @@ export const page: PageTemplateData = {
             { title: "Saint-Laurent", href: "/zones/saint-laurent" },
             { title: "Laval", href: "/zones/laval" },
             { title: "Vaudreuil-Dorion", href: "/zones/vaudreuil-dorion" },
+            { title: "Saint-Lazare", href: "/zones/saint-lazare" },
             { title: "Rive-Sud", href: "/zones/rive-sud" },
             { title: "Montréal", href: "/zones/montreal" },
           ],

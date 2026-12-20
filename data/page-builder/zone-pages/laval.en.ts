@@ -4,9 +4,9 @@ import { SITE } from "@/seo/schema/site";
 export const zoneLavalPageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "General Contractor in Laval — Renovation",
+    title: "Home Additions and Renovation in Laval",
     description:
-      "RBQ-licensed general contractor in Laval: Chomedey bungalow renovations, basements, City urban planning permits, Mille Îles flood zones.",
+      "Home additions in Laval: extension, garage, sunroom or extra storey, with the permit filed for you from Duvernay to Fabreville. Basements and kitchens too.",
     path: "/zones/laval",
     ogAlt: "Residential renovation in Laval by Dilamco",
   },
@@ -18,7 +18,7 @@ export const zoneLavalPageEn: PageTemplateData = {
   service: {
     name: "General contractor in Laval",
     description:
-      "Turnkey residential renovation in Laval: scoping, City of Laval urban planning permits, trade coordination and execution by an RBQ-licensed general contractor.",
+      "Home additions and turnkey residential renovation in Laval: scoping, City of Laval urban planning permits, trade coordination and execution by an RBQ-licensed general contractor.",
     url: SITE.url + "/zones/laval",
     serviceType: "Residential renovation",
     areaServed: [
@@ -40,10 +40,10 @@ export const zoneLavalPageEn: PageTemplateData = {
         type: "hero",
         variant: "zone",
         props: {
-          eyebrow: "General contractor in",
+          eyebrow: "Home additions and renovation in",
           heading: "Laval",
           description:
-            "Basements, kitchens and water damage rebuilds for Laval homes, from a licensed general contractor.",
+            "Home additions, basements and kitchens in Laval, from Duvernay to Fabreville, by a licensed general contractor.",
           actions: [
             {
               label: "Request a quote",
@@ -51,8 +51,8 @@ export const zoneLavalPageEn: PageTemplateData = {
               variant: "primary",
             },
             {
-              label: "See our services",
-              href: "/services/renovation",
+              label: "See home additions",
+              href: "/services/renovation/agrandissement-de-maison",
               variant: "ghost",
             },
           ],
@@ -102,12 +102,62 @@ export const zoneLavalPageEn: PageTemplateData = {
             {
               label: "Common projects",
               value:
-                "Finishing a basement, opening a closed kitchen, rebuilding after water damage.",
+                "Adding an extension or a storey, finishing a basement, opening a closed kitchen.",
             },
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-salle-jeux-01.webp",
             alt: "Basement finished as a games room in a Vimont home",
+          },
+        },
+      },
+    },
+    {
+      id: "agrandissement",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Adding on to a house in Laval",
+          intro:
+            "Greater Montreal market prices for 2026, and what the City of Laval permit form asks for.",
+          items: [
+            {
+              title: "One-storey extension",
+              description: "$125,000 to $200,000, from 12 x 12 to 12 x 25 ft",
+            },
+            {
+              title: "Adding a storey",
+              description: "$175 to $400 per sq. ft., if the foundation can carry it",
+            },
+            {
+              title: "Work covered",
+              description: "ground extension, attached garage, veranda, sunroom or storey",
+            },
+            {
+              title: "Design review",
+              description: "some projects also go through a PIIA review, we check",
+            },
+            {
+              title: "Filing",
+              description: "we file it complete, with your power of attorney",
+            },
+          ],
+          actions: [
+            {
+              label: "See home additions",
+              href: "/services/renovation/agrandissement-de-maison",
+              variant: "primary",
+            },
+            {
+              label: "Permits by city",
+              href: "/blogue/permis-agrandissement-maison",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/generated/renovation/renovation-extension-approach-01.webp",
+            alt: "Planning an extension on a Laval lot",
           },
         },
       },
@@ -120,6 +170,17 @@ export const zoneLavalPageEn: PageTemplateData = {
         props: {
           heading: "Our services in Laval",
           items: [
+            {
+              title: "Home addition",
+              href: "/services/renovation/agrandissement-de-maison",
+              description:
+                "We add an extension or a storey to a Chomedey or Duvernay bungalow",
+              image: {
+                src: "/images/generated/renovation/renovation-extension-hero-01.webp",
+                alt: "Addition to a bungalow in Laval",
+              },
+              footerCtaLabel: "See home additions",
+            },
             {
               title: "Basement finishing",
               href: "/services/renovation/sous-sol",
@@ -195,6 +256,14 @@ export const zoneLavalPageEn: PageTemplateData = {
           heading: "Laval questions we get",
           items: [
             {
+              q: "Which permit do I need to add on to a house in Laval?",
+              a: "The City's “Construction amélioration” form, which covers extensions, attached garages, sunrooms and added storeys. Laval turns down incomplete applications, so we put the file together and submit it with your power of attorney.",
+            },
+            {
+              q: "How much does a home addition cost in Laval?",
+              a: "In Greater Montreal in 2026, a one-storey extension runs $125,000 to $200,000. The Laval permit fees are included in our quote.",
+            },
+            {
               q: "Which permit does a Laval renovation need?",
               a: "The City splits interior and exterior renovation into two permits. We pick the right one, file the application online and follow the case until the permit arrives by email.",
             },
@@ -220,7 +289,7 @@ export const zoneLavalPageEn: PageTemplateData = {
         type: "cta",
         variant: "band-quick-form",
         props: {
-          heading: "A renovation in Laval?",
+          heading: "An addition or a renovation in Laval?",
           intro:
             "Tell us the sector and the work you want done. We book the visit.",
           city: "Laval",

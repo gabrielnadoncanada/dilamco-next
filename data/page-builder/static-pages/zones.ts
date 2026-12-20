@@ -49,7 +49,7 @@ export const page: PageTemplateData = {
           },
           caption: "Salle de montre à Dorval",
           badges: ["Ouest-de-l'Île", "Montréal", "Laval"],
-          heading: "Onze secteurs desservis, ville par ville",
+          heading: "Treize secteurs desservis, ville par ville",
           description:
             "Notre bureau est à Pierrefonds-Roxboro, rue Larocque. Nous rénovons dans l'Ouest-de-l'Île, à Montréal, à Laval, dans Vaudreuil-Soulanges et sur la Rive-Sud.",
           actions: [
@@ -125,6 +125,11 @@ export const page: PageTemplateData = {
               title: "Vaudreuil-Dorion",
               href: "/zones/vaudreuil-dorion",
               description: "Beaucoup de sous-sols à finir",
+            },
+            {
+              title: "Saint-Lazare",
+              href: "/zones/saint-lazare",
+              description: "Terrains boisés : certificat d'abattage à prévoir",
             },
             {
               title: "Rive-Sud",

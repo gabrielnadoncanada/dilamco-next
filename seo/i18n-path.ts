@@ -34,7 +34,7 @@ export const RENOVATION_EN: Record<string, string> = {
 // Slug de ville identique FR/EN, sauf rive-sud -> south-shore. La map borne
 // l'énumération pour routing/AppLink et DOIT rester synchronisée avec
 // data/page-builder/zone-pages, next-sitemap.config.js et
-// scripts/generate-image-sitemap.mjs. Enum borné (11).
+// scripts/generate-image-sitemap.mjs. Enum borné (13).
 export const ZONE_EN: Record<string, string> = {
   "pierrefonds-roxboro": "pierrefonds-roxboro",
   "dollard-des-ormeaux": "dollard-des-ormeaux",
@@ -48,6 +48,7 @@ export const ZONE_EN: Record<string, string> = {
   "vaudreuil-dorion": "vaudreuil-dorion",
   "rive-sud": "south-shore",
   montreal: "montreal",
+  "saint-lazare": "saint-lazare",
 };
 
 // Articles du blogue (/blogue/<slug FR> -> /en/blog/<slug EN>). La map vit

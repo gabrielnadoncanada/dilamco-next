@@ -120,6 +120,11 @@ export const pageEn: PageTemplateData = {
               description: "Plenty of basements left to finish",
             },
             {
+              title: "Saint-Lazare",
+              href: "/zones/saint-lazare",
+              description: "Wooded lots: plan for a tree-cutting certificate",
+            },
+            {
               title: "South Shore",
               href: "/zones/rive-sud",
               description: "Substantial projects only",
