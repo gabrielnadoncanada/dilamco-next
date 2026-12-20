@@ -467,6 +467,16 @@
       <image:title>Basement finished as a games room in a Vimont home</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-extension-approach-01.webp</image:loc>
+      <image:caption>Planning an extension on a Laval lot</image:caption>
+      <image:title>Planning an extension on a Laval lot</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-extension-hero-01.webp</image:loc>
+      <image:caption>Addition to a bungalow in Laval</image:caption>
+      <image:title>Addition to a bungalow in Laval</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/space-sous-sol-bar-01.webp</image:loc>
       <image:caption>Basement with a bar area in a Laval home</image:caption>
       <image:title>Basement with a bar area in a Laval home</image:title>
@@ -645,6 +655,39 @@
       <image:loc>https://dilamco.com/images/realisations/salle-de-bain-vanite-miroir-del-quartz-01.webp</image:loc>
       <image:caption>Quartz vanity and LED mirror in a South Shore bathroom</image:caption>
       <image:title>Quartz vanity and LED mirror in a South Shore bathroom</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/en/areas/saint-lazare</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-extension-hero-01.webp</image:loc>
+      <image:caption>Addition to a single-family house in Saint-Lazare</image:caption>
+      <image:title>Addition to a single-family house in Saint-Lazare</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-extension-approach-01.webp</image:loc>
+      <image:caption>Planning an addition on a Saint-Lazare lot</image:caption>
+      <image:title>Planning an addition on a Saint-Lazare lot</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/services/service-renovation-project-02.webp</image:loc>
+      <image:caption>Extension under construction behind a Saint-Lazare house</image:caption>
+      <image:title>Extension under construction behind a Saint-Lazare house</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/services/service-renovation-project-03.webp</image:loc>
+      <image:caption>Addition built onto a Saint-Lazare house</image:caption>
+      <image:title>Addition built onto a Saint-Lazare house</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/spaces/space-sous-sol-rangement-01.webp</image:loc>
+      <image:caption>Finished basement in a Saint-Lazare house</image:caption>
+      <image:title>Finished basement in a Saint-Lazare house</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/home/home-featured-cuisine-project-01.webp</image:loc>
+      <image:caption>Kitchen redone in a Saint-Lazare house</image:caption>
+      <image:title>Kitchen redone in a Saint-Lazare house</image:title>
     </image:image>
   </url>
   <url>
@@ -1593,6 +1636,16 @@
       <image:title>Sous-sol aménagé en salle de jeux dans une maison de Vimont</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-extension-approach-01.webp</image:loc>
+      <image:caption>Planification d&amp;#x27;une rallonge sur un terrain de Laval</image:caption>
+      <image:title>Planification d&amp;#x27;une rallonge sur un terrain de Laval</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-extension-hero-01.webp</image:loc>
+      <image:caption>Agrandissement d&amp;#x27;un bungalow à Laval</image:caption>
+      <image:title>Agrandissement d&amp;#x27;un bungalow à Laval</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://dilamco.com/images/generated/spaces/space-sous-sol-bar-01.webp</image:loc>
       <image:caption>Sous-sol aménagé avec coin bar dans une maison lavalloise</image:caption>
       <image:title>Sous-sol aménagé avec coin bar dans une maison lavalloise</image:title>
@@ -1771,6 +1824,39 @@
       <image:loc>https://dilamco.com/images/generated/spaces/space-sous-sol-hero-01.webp</image:loc>
       <image:caption>Sous-sol transformé en pièce de vie sous un duplex</image:caption>
       <image:title>Sous-sol transformé en pièce de vie sous un duplex</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dilamco.com/zones/saint-lazare</loc>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-extension-hero-01.webp</image:loc>
+      <image:caption>Agrandissement d&amp;#x27;une maison unifamiliale à Saint-Lazare</image:caption>
+      <image:title>Agrandissement d&amp;#x27;une maison unifamiliale à Saint-Lazare</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/renovation/renovation-extension-approach-01.webp</image:loc>
+      <image:caption>Planification d&amp;#x27;un agrandissement sur un terrain de Saint-Lazare</image:caption>
+      <image:title>Planification d&amp;#x27;un agrandissement sur un terrain de Saint-Lazare</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/services/service-renovation-project-02.webp</image:loc>
+      <image:caption>Rallonge en construction derrière une maison de Saint-Lazare</image:caption>
+      <image:title>Rallonge en construction derrière une maison de Saint-Lazare</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/services/service-renovation-project-03.webp</image:loc>
+      <image:caption>Agrandissement intégré à une maison de Saint-Lazare</image:caption>
+      <image:title>Agrandissement intégré à une maison de Saint-Lazare</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/spaces/space-sous-sol-rangement-01.webp</image:loc>
+      <image:caption>Sous-sol fini dans une maison de Saint-Lazare</image:caption>
+      <image:title>Sous-sol fini dans une maison de Saint-Lazare</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dilamco.com/images/generated/home/home-featured-cuisine-project-01.webp</image:loc>
+      <image:caption>Cuisine refaite dans une maison de Saint-Lazare</image:caption>
+      <image:title>Cuisine refaite dans une maison de Saint-Lazare</image:title>
     </image:image>
   </url>
   <url>
