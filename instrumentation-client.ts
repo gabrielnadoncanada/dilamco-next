@@ -1,6 +1,6 @@
 import posthog from "posthog-js";
 import { captureLeadAttribution } from "./lib/lead-attribution";
-import { trackPhoneClicks } from "./lib/track-phone-clicks";
+import { trackContactClicks } from "./lib/track-contact-clicks";
 
 // PostHog (parcours, enregistrements de session, origine des demandes).
 // Passe par le proxy /ingest (voir rewrites dans next.config.ts) pour ne pas
@@ -13,8 +13,16 @@ if (key) {
     ui_host: "https://us.posthog.com",
     defaults: "2026-08-30",
     person_profiles: "identified_only",
+    // Jamais le contenu des formulaires dans les enregistrements de session.
+    session_recording: { maskAllInputs: true },
+    // Même projet PostHog pour dilamco.com, rcvn.ca et loranzi.com, avec les
+    // mêmes noms d'événements : `site` dit d'où vient chaque événement.
+    before_send: (event) => {
+      if (event) event.properties.site = "dilamco";
+      return event;
+    },
   });
 }
 
 captureLeadAttribution();
-trackPhoneClicks();
+trackContactClicks();

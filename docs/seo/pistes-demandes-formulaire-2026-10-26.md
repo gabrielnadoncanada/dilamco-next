@@ -63,7 +63,7 @@ Google met en gras les mots tapés : le résultat correspond visiblement à la r
 
 Le 514-820-0773 est cliquable sur 6 boutons (`href="tel:+15148200773"`), mais aucun clic n'est mesuré. Une partie des clients appellent au lieu d'écrire : on ne le voit pas.
 
-- [x] Événement `phone_click` vers GTM (`dataLayer`) et PostHog (`lib/track-phone-clicks.ts`)
+- [x] Événement `phone_click` et `email_click` vers GTM (`dataLayer`) et PostHog (`lib/track-contact-clicks.ts`)
 - [x] Dans GTM : déclencheur « Événement personnalisé » `phone_click` → balise GA4 `phone_click` (copier la balise de `lead_submit`), publier le conteneur (version 6, 2026-11-24)
 - [ ] Le marquer comme événement clé dans GA4 (dès qu'il apparaît dans les événements récents)
 
