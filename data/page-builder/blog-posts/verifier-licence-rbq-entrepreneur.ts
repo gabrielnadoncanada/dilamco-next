@@ -1,3 +1,5 @@
+// Mise à jour 2026-12-22 : section « vérifier en ligne » (étapes de la page RBQ, vérifiée le 2026-12-22 ;
+// registre https://www.pes.rbq.gouv.qc.ca/RegistreLicences, 1 800 361-0761). Retiré « gratuit, par nom » : non confirmé par la page.
 // Article : vérifier la licence RBQ d'un entrepreneur (requêtes « vérifier
 // licence RBQ », « licence RBQ entrepreneur »). Sources consultées le 2026-10-08 :
 // - RBQ, « Vérifier la licence d'un entrepreneur » (registre, statuts valide /
@@ -25,10 +27,11 @@ export const post: BlogPost = {
   locale: "fr",
   category: "entrepreneur",
   publishedAt: "2026-10-08",
+  updatedAt: "2026-12-22",
   title: "Comment vérifier la licence RBQ d'un entrepreneur avant de signer",
-  metaTitle: "Vérifier la licence RBQ d'un entrepreneur",
+  metaTitle: "Vérifier une licence RBQ en ligne : la marche à suivre",
   description:
-    "Licence valide, bonnes catégories, cautionnement, réclamations : les 5 points à vérifier au registre de la RBQ avant de signer avec un entrepreneur.",
+    "Vérifier une licence RBQ : trouvez le numéro à 10 chiffres, cherchez-le au registre, puis validez statut, catégories, cautionnement et réclamations.",
   excerpt:
     "Cinq minutes au registre de la RBQ suffisent pour savoir si l'entrepreneur a le droit de faire vos travaux, et ce qui vous protège s'il les rate.",
   cover: {
@@ -43,6 +46,20 @@ export const post: BlogPost = {
         "Cherchez l'entreprise au [registre des détenteurs de licence](https://www.rbq.gouv.qc.ca/vous-etes/citoyen/verifier-la-licence-dun-entrepreneur/) de la RBQ.",
         "Le statut doit être **valide** et les catégories doivent couvrir vos travaux.",
         "Le nom et le numéro au contrat doivent être ceux de la fiche, sinon le cautionnement ne vous couvre pas.",
+      ],
+    },
+    {
+      type: "h2",
+      text: "Comment vérifier une licence RBQ en ligne",
+      id: "verifier-en-ligne",
+    },
+    {
+      type: "ol",
+      items: [
+        "Trouvez le **numéro de licence à 10 chiffres** sur la soumission, le site web ou la carte d'affaires.",
+        "Ouvrez le [registre des détenteurs de licence](https://www.pes.rbq.gouv.qc.ca/RegistreLicences) de la RBQ et entrez le numéro.",
+        "Ouvrez la fiche de l'entreprise et passez les cinq points plus bas : statut, catégories, nom, cautionnement, réclamations.",
+        "Si quelque chose ne concorde pas, appelez la RBQ au **1 800 361-0761** avant de signer quoi que ce soit.",
       ],
     },
     {
@@ -67,7 +84,7 @@ export const post: BlogPost = {
     },
     {
       type: "p",
-      text: "Le registre se consulte gratuitement en ligne, par nom d'entreprise ou par numéro. La fiche de l'entreprise répond aux cinq questions suivantes.",
+      text: "Une fois le numéro en main, la fiche de l'entreprise au registre répond aux cinq questions suivantes.",
     },
     {
       type: "h3",

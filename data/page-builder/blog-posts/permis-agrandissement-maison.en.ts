@@ -8,7 +8,7 @@ export const post: BlogPost = {
   locale: "en",
   category: "permis",
   publishedAt: "2026-11-24",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   title: "What a home addition costs in 2026, permit included",
   metaTitle: "Home addition cost, permit and timeline (2026)",
   description:
@@ -92,7 +92,32 @@ export const post: BlogPost = {
     },
     {
       type: "p",
-      text: "Adding a storey on top of the existing house is priced by the square foot instead: $175 to $400, as long as the engineer confirms the foundation can carry the weight. What each range includes is on our [Home addition](/services/renovation/agrandissement-de-maison) page.",
+      text: "Adding a storey on top of the existing house is priced by the square foot instead: $175 to $400 per the sources on our service page, up to $500 per Centris, as long as the engineer confirms the foundation can carry the weight. What each range includes is on our [Home addition](/services/renovation/agrandissement-de-maison) page.",
+    },
+    {
+      type: "h3",
+      text: "Price per square foot by type of addition",
+    },
+    {
+      type: "p",
+      text: "What the extension sits on makes the biggest price gap. Piles cost less than a concrete foundation, but give you no basement. [Centris publishes these ranges](https://www.centris.ca/fr/blogue/astuces-et-deco/planifier-son-agrandissement-de-maison-options-et-etapes-cles) for Quebec as a whole, with no breakdown by region.",
+    },
+    {
+      type: "table",
+      caption: "Estimated prices published by Centris on April 17, 2025, before taxes. They vary with the region, the materials and how complex the work is.",
+      head: ["Type of addition", "Price per sq. ft.", "For 200 sq. ft."],
+      rows: [
+        ["Extension on piles", "$225 to $335", "$45,000 to $67,000"],
+        ["Extension on a concrete slab", "$200 to $335", "$40,000 to $67,000"],
+        ["Extension on a foundation (with basement)", "$250 to $450", "$50,000 to $90,000"],
+        ["Second storey added", "$225 to $500", "$45,000 to $100,000"],
+        ["Attached garage", "$180 to $240", "$36,000 to $48,000"],
+        ["Four-season sunroom on piles", "$225 to $350", "$45,000 to $70,000"],
+      ],
+    },
+    {
+      type: "p",
+      text: "These per-square-foot prices leave out the plans, the permit and the tie-in to the existing house (roof, opened walls, heating). That is why a small extension costs more per square foot than a large one: the fixed costs are spread over less floor area.",
     },
     {
       type: "h2",

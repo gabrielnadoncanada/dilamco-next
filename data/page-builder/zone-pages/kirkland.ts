@@ -32,9 +32,9 @@ import { SITE } from "@/seo/schema/site";
 export const zoneKirklandPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Agrandissement de maison et rénovation à Kirkland",
+    title: "Entrepreneur en rénovation et agrandissement à Kirkland",
     description:
-      "Agrandissement de maison à Kirkland : rallonge, étage ou solarium, permis et certificat d'excavation déposés pour vous. Cuisine et salle de bain aussi.",
+      "Entrepreneur en rénovation à Kirkland, licencié RBQ : agrandissement (rallonge, étage, solarium) avec permis déposés pour vous, cuisine et salle de bain.",
     path: "/zones/kirkland",
     ogAlt: "Rénovation résidentielle à Kirkland par Dilamco",
   },

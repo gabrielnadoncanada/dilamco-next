@@ -1,3 +1,5 @@
+// Mise à jour 2026-12-22 : section « vérifier en ligne » (étapes de la page RBQ, vérifiée le 2026-12-22 ;
+// registre https://www.pes.rbq.gouv.qc.ca/RegistreLicences, 1 800 361-0761). Retiré « gratuit, par nom » : non confirmé par la page.
 // Article: checking a contractor's RBQ licence (queries "check contractor RBQ
 // licence", "RBQ licence contractor"). Sources consulted on 2026-10-08:
 // - RBQ, "Check a contractor's licence" (registry, valid / not valid /
@@ -24,10 +26,11 @@ export const post: BlogPost = {
   locale: "en",
   category: "entrepreneur",
   publishedAt: "2026-10-08",
+  updatedAt: "2026-12-22",
   title: "How to check a contractor's RBQ licence before you sign",
-  metaTitle: "How to check a contractor's RBQ licence",
+  metaTitle: "RBQ licence check: verify a Quebec contractor",
   description:
-    "Valid licence, right subclasses, security, claims: the 5 points to check in the RBQ registry before you sign with a contractor.",
+    "RBQ licence check: find the 10-digit number, look it up in the RBQ registry, then confirm status, subclasses, security and claims before you sign.",
   excerpt:
     "Five minutes in the RBQ registry tell you if the contractor may legally do your work, and what protects you if it goes wrong.",
   cover: {
@@ -42,6 +45,20 @@ export const post: BlogPost = {
         "Look up the company in the RBQ [licence holder registry](https://www.rbq.gouv.qc.ca/en/you-are/citizen/check-a-contractors-licence/).",
         "The status must be **valid** and the subclasses must cover your work.",
         "The name and number on the contract must match the record. If not, the licence security does not cover you.",
+      ],
+    },
+    {
+      type: "h2",
+      text: "How to check an RBQ licence online",
+      id: "check-online",
+    },
+    {
+      type: "ol",
+      items: [
+        "Find the contractor's **10-digit licence number** on the quote, the website or the business card.",
+        "Open the RBQ [licence holders' registry](https://www.pes.rbq.gouv.qc.ca/RegistreLicences) and enter the number.",
+        "Open the company's record and go through the five points below: status, subclasses, name, security, claims.",
+        "If something does not match, call the RBQ at **1-800-361-0761** before you sign anything.",
       ],
     },
     {
@@ -66,7 +83,7 @@ export const post: BlogPost = {
     },
     {
       type: "p",
-      text: "The registry is free to search online, by company name or by number. The company's record answers the following five questions.",
+      text: "Once you have the number, the company's record in the registry answers the following five questions.",
     },
     {
       type: "h3",

@@ -41,6 +41,9 @@
 // « cout-agrandissement » donne les prix du MARCHÉ déjà affichés sur
 // /services/renovation/agrandissement-de-maison (sources en tête de ce fichier :
 // Précellence, RenoQuotes). Gabriel (2026-12-17) : les prix de Dilamco sont ceux du marché.
+// Mise à jour 2026-12-22 : tableau des prix au pi² par type (Centris, 17 avril 2025,
+// vérifié le 2026-12-22) ; l'aperçu IA de Google cite ce genre de tableau sur
+// « agrandissement maison prix ».
 // Contradiction connue : Beaconsfield publie « minimum 4 months » (page permis) et
 // « minimum 2 months » à ajouter (tableau des délais) ; on cite la page permis.
 
@@ -51,7 +54,7 @@ export const post: BlogPost = {
   locale: "fr",
   category: "permis",
   publishedAt: "2026-11-24",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   title: "Combien coûte un agrandissement de maison en 2026, permis compris",
   metaTitle: "Agrandissement de maison : prix, permis et délais (2026)",
   description:
@@ -135,7 +138,32 @@ export const post: BlogPost = {
     },
     {
       type: "p",
-      text: "Ajouter un étage au-dessus de la maison existante se calcule plutôt au pied carré : de 175 $ à 400 $, à condition que l'ingénieur confirme que la fondation peut porter le poids. Les détails de ce qui est compris dans chaque fourchette sont sur notre page [Agrandissement de maison](/services/renovation/agrandissement-de-maison).",
+      text: "Ajouter un étage au-dessus de la maison existante se calcule plutôt au pied carré : de 175 $ à 400 $ selon les sources de notre page service, jusqu'à 500 $ selon Centris, à condition que l'ingénieur confirme que la fondation peut porter le poids. Les détails de ce qui est compris dans chaque fourchette sont sur notre page [Agrandissement de maison](/services/renovation/agrandissement-de-maison).",
+    },
+    {
+      type: "h3",
+      text: "Prix au pied carré selon le type d'agrandissement",
+    },
+    {
+      type: "p",
+      text: "Ce qui porte la rallonge fait le plus grand écart de prix. Des pieux coûtent moins cher qu'une fondation de béton, mais ne donnent pas de sous-sol. [Centris publie ces fourchettes](https://www.centris.ca/fr/blogue/astuces-et-deco/planifier-son-agrandissement-de-maison-options-et-etapes-cles) pour le Québec, sans distinguer les régions.",
+    },
+    {
+      type: "table",
+      caption: "Prix estimés publiés par Centris le 17 avril 2025, avant taxes. Ils varient selon la région, les matériaux et la complexité des travaux.",
+      head: ["Type d'agrandissement", "Prix au pi²", "Pour 200 pi²"],
+      rows: [
+        ["Rallonge sur pieux", "225 $ à 335 $", "45 000 $ à 67 000 $"],
+        ["Rallonge sur dalle de béton", "200 $ à 335 $", "40 000 $ à 67 000 $"],
+        ["Rallonge sur fondation (avec sous-sol)", "250 $ à 450 $", "50 000 $ à 90 000 $"],
+        ["Ajout d'un étage", "225 $ à 500 $", "45 000 $ à 100 000 $"],
+        ["Garage attenant", "180 $ à 240 $", "36 000 $ à 48 000 $"],
+        ["Solarium quatre saisons sur pieux", "225 $ à 350 $", "45 000 $ à 70 000 $"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Ces prix au pi² ne comprennent ni les plans, ni le permis, ni le raccord à la maison existante (toiture, murs ouverts, chauffage). C'est pourquoi une petite rallonge revient plus cher au pi² qu'une grande : les frais fixes se répartissent sur moins de surface.",
     },
     {
       type: "h2",
