@@ -59,7 +59,7 @@ export const zoneIleBizardSainteGenevievePageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-            alt: "Home addition on a single-family house",
+            alt: "Illustration: home addition on a single-family house",
           },
           facts: [
             {
@@ -113,7 +113,57 @@ export const zoneIleBizardSainteGenevievePageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-materials-01.webp",
-            alt: "Materials staged to rebuild a basement",
+            alt: "Illustration: materials staged to rebuild a basement",
+          },
+        },
+      },
+    },
+    {
+      id: "prix-agrandissement",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "What an addition costs on Île Bizard",
+          intro:
+            "Greater Montreal prices for 2026, then what the flood zone changes here.",
+          items: [
+            {
+              title: "One-storey extension",
+              description: "$125,000 to $200,000, from 12 x 12 to 12 x 25 ft",
+            },
+            {
+              title: "Adding a storey",
+              description: "$175 to $400 per sq. ft., if the foundation can carry it",
+            },
+            {
+              title: "Borough permit",
+              description: "$9.80 per $1,000 of work",
+            },
+            {
+              title: "Flood plain",
+              description: "a permit for any work, flood-proofed building in the 20-100 year zone",
+            },
+            {
+              title: "Required plans",
+              description: "structure signed by an engineer, detailed quote",
+            },
+          ],
+          actions: [
+            {
+              label: "See home additions",
+              href: "/services/renovation/agrandissement-de-maison",
+              variant: "primary",
+            },
+            {
+              label: "Permits by city",
+              href: "/blogue/permis-agrandissement-maison",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/generated/renovation/renovation-extension-hero-01.webp",
+            alt: "Illustration: extension added at the back of a house",
           },
         },
       },
@@ -133,7 +183,7 @@ export const zoneIleBizardSainteGenevievePageEn: PageTemplateData = {
                 "We check the drain, the backflow valve and the pump before the walls close",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-cinema-01.webp",
-                alt: "Basement finished as a home cinema",
+                alt: "Illustration: basement finished as a home cinema",
               },
               footerCtaLabel: "See basements",
             },
@@ -144,7 +194,7 @@ export const zoneIleBizardSainteGenevievePageEn: PageTemplateData = {
                 "We restore the homes hit by the flood waters around Île Mercier",
               image: {
                 src: "/images/generated/services/service-renovation-project-03.webp",
-                alt: "Interior rebuild after flooding",
+                alt: "Illustration: interior rebuild after flooding",
               },
               footerCtaLabel: "See the service",
             },
@@ -155,7 +205,7 @@ export const zoneIleBizardSainteGenevievePageEn: PageTemplateData = {
                 "We confirm the shoreline strip, the setbacks and the fill before drawing",
               image: {
                 src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-                alt: "Planning an addition on a riverside lot",
+                alt: "Illustration: planning an addition on a riverside lot",
               },
               footerCtaLabel: "See additions",
             },

@@ -56,7 +56,7 @@ export const zoneVaudreuilDorionPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/home/home-hero-premium-kitchen-01.webp",
-            alt: "Rebuilt kitchen in a recent home",
+            alt: "Illustration: rebuilt kitchen in a recent home",
           },
           facts: [
             {
@@ -105,7 +105,7 @@ export const zoneVaudreuilDorionPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-rangement-01.webp",
-            alt: "Finished basement with storage in a home",
+            alt: "Illustration: finished basement with storage in a home",
           },
         },
       },
@@ -155,7 +155,7 @@ export const zoneVaudreuilDorionPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-            alt: "Addition plans spread on a job-site table",
+            alt: "Illustration: addition plans on a table",
           },
         },
       },
@@ -175,7 +175,7 @@ export const zoneVaudreuilDorionPageEn: PageTemplateData = {
                 "We finish the bare basement the builder handed over",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-bibliotheque-bureau-01.webp",
-                alt: "Basement turned into an office in a home",
+                alt: "Illustration: basement turned into an office in a home",
               },
               footerCtaLabel: "See the service",
             },
@@ -186,7 +186,7 @@ export const zoneVaudreuilDorionPageEn: PageTemplateData = {
                 "We replace the original cabinets of a 2008 house and rework the island",
               image: {
                 src: "/images/generated/spaces/espaces-featured-cuisine-project-01.webp",
-                alt: "Island replacing the original kitchen of a 2008 house",
+                alt: "Illustration: island replacing the original kitchen of a recent house",
               },
               footerCtaLabel: "See kitchens",
             },
@@ -197,7 +197,7 @@ export const zoneVaudreuilDorionPageEn: PageTemplateData = {
                 "We add a room or a garage, permit fees included in the price",
               image: {
                 src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-                alt: "Addition blended into a Vaudreuil-Dorion house",
+                alt: "Illustration: addition blended into a house",
               },
               footerCtaLabel: "See the service",
             },

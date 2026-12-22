@@ -58,7 +58,7 @@ export const zoneLavalPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-cuisine-hero-01.webp",
-            alt: "Renovated kitchen in a bungalow",
+            alt: "Illustration: renovated kitchen in a bungalow",
           },
           facts: [
             {
@@ -107,7 +107,7 @@ export const zoneLavalPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-salle-jeux-01.webp",
-            alt: "Basement finished as a games room in a home",
+            alt: "Illustration: basement finished as a games room in a home",
           },
         },
       },
@@ -157,7 +157,7 @@ export const zoneLavalPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-            alt: "Planning an extension on a lot",
+            alt: "Illustration: planning an extension on a lot",
           },
         },
       },
@@ -177,7 +177,7 @@ export const zoneLavalPageEn: PageTemplateData = {
                 "We add an extension or a storey to a Chomedey or Duvernay bungalow",
               image: {
                 src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-                alt: "Addition to a bungalow",
+                alt: "Illustration: addition to a bungalow",
               },
               footerCtaLabel: "See home additions",
             },
@@ -188,7 +188,7 @@ export const zoneLavalPageEn: PageTemplateData = {
                 "We build a family room and a bedroom under a Vimont bungalow",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-bar-01.webp",
-                alt: "Basement with a bar area in a home",
+                alt: "Illustration: basement with a bar area in a home",
               },
               footerCtaLabel: "See the service",
             },
@@ -199,7 +199,7 @@ export const zoneLavalPageEn: PageTemplateData = {
                 "We take down the wall of a closed kitchen in a 1960s bungalow",
               image: {
                 src: "/images/generated/spaces/space-cuisine-project-02.webp",
-                alt: "Kitchen opened to the dining room of a bungalow",
+                alt: "Illustration: kitchen opened to the dining room of a bungalow",
               },
               footerCtaLabel: "See kitchens",
             },
@@ -210,7 +210,7 @@ export const zoneLavalPageEn: PageTemplateData = {
                 "We restore Laval-Ouest basements after a flood from the river",
               image: {
                 src: "/images/generated/services/service-renovation-project-02.webp",
-                alt: "Interior rebuild after flooding",
+                alt: "Illustration: interior redone after a flood",
               },
               footerCtaLabel: "See the service",
             },

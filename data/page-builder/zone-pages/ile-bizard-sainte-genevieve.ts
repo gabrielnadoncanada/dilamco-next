@@ -91,7 +91,7 @@ export const zoneIleBizardSainteGenevievePage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-            alt: "Agrandissement d'une maison unifamiliale",
+            alt: "Illustration : agrandissement d'une maison unifamiliale",
           },
           facts: [
             {
@@ -145,7 +145,57 @@ export const zoneIleBizardSainteGenevievePage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-materials-01.webp",
-            alt: "Matériaux préparés pour reprendre un sous-sol",
+            alt: "Illustration : matériaux préparés pour reprendre un sous-sol",
+          },
+        },
+      },
+    },
+    {
+      id: "prix-agrandissement",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Combien coûte agrandir sur l'île Bizard",
+          intro:
+            "Prix courants du grand Montréal en 2026, puis ce que la zone inondable change ici.",
+          items: [
+            {
+              title: "Rallonge d'un étage",
+              description: "de 125 000 $ à 200 000 $, de 12 x 12 à 12 x 25 pi",
+            },
+            {
+              title: "Ajout d'un étage",
+              description: "de 175 $ à 400 $ le pi², si la fondation le porte",
+            },
+            {
+              title: "Permis de l'arrondissement",
+              description: "9,80 $ par tranche de 1 000 $ de travaux",
+            },
+            {
+              title: "Plaine inondable",
+              description: "permis pour tout, et construction immunisée en zone 20-100 ans",
+            },
+            {
+              title: "Plans exigés",
+              description: "structure signée par un ingénieur, soumission détaillée",
+            },
+          ],
+          actions: [
+            {
+              label: "Voir l'agrandissement",
+              href: "/services/renovation/agrandissement-de-maison",
+              variant: "primary",
+            },
+            {
+              label: "Permis par ville",
+              href: "/blogue/permis-agrandissement-maison",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/generated/renovation/renovation-extension-hero-01.webp",
+            alt: "Illustration : rallonge ajoutée à l'arrière d'une maison",
           },
         },
       },
@@ -165,7 +215,7 @@ export const zoneIleBizardSainteGenevievePage: PageTemplateData = {
                 "On revoit le drain, le clapet et la pompe avant de refermer les murs",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-cinema-01.webp",
-                alt: "Sous-sol aménagé en salle de cinéma",
+                alt: "Illustration : sous-sol aménagé en salle de cinéma",
               },
               footerCtaLabel: "Voir le sous-sol",
             },
@@ -176,7 +226,7 @@ export const zoneIleBizardSainteGenevievePage: PageTemplateData = {
                 "On remet en état les maisons touchées par la crue autour de l'île Mercier",
               image: {
                 src: "/images/generated/services/service-renovation-project-03.webp",
-                alt: "Reconstruction intérieure après une inondation",
+                alt: "Illustration : reconstruction intérieure après une inondation",
               },
               footerCtaLabel: "Voir le service",
             },
@@ -187,7 +237,7 @@ export const zoneIleBizardSainteGenevievePage: PageTemplateData = {
                 "On vérifie la bande riveraine, les marges et les remblais avant de dessiner",
               image: {
                 src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-                alt: "Planification d'un agrandissement sur un lot riverain",
+                alt: "Illustration : planification d'un agrandissement sur un lot riverain",
               },
               footerCtaLabel: "Voir l'agrandissement",
             },

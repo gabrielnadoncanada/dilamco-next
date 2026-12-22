@@ -48,7 +48,7 @@ export const renovationCommercialPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-commercial-hero-01.webp",
-            alt: "Bureau réaménagé dans un immeuble du centre-ville de Montréal",
+            alt: "Illustration : bureau réaménagé dans un immeuble",
           },
         },
       },
@@ -74,7 +74,7 @@ export const renovationCommercialPage: PageTemplateData = {
               span: "tall",
               image: {
                 src: "/images/generated/spaces/space-commercial-project-02.webp",
-                alt: "Améliorations locatives réalisées dans un local de Laval",
+                alt: "Illustration : améliorations locatives dans un local",
               },
               caption: "Laval",
             },
@@ -87,7 +87,7 @@ export const renovationCommercialPage: PageTemplateData = {
               kind: "image",
               image: {
                 src: "/images/generated/spaces/space-commercial-project-01.webp",
-                alt: "Local commercial livré prêt à occuper au centre-ville de Montréal",
+                alt: "Illustration : local commercial prêt à occuper",
               },
               caption: "Montréal",
             },

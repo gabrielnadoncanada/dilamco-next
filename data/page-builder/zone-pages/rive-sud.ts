@@ -108,7 +108,7 @@ export const zoneRiveSudPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-02.webp",
-            alt: "Rénovation intérieure complète menée",
+            alt: "Illustration : rénovation intérieure complète",
           },
           facts: [
             {
@@ -157,7 +157,7 @@ export const zoneRiveSudPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-            alt: "Agrandissement livré dans une municipalité",
+            alt: "Illustration : agrandissement terminé",
           },
         },
       },
@@ -177,7 +177,7 @@ export const zoneRiveSudPage: PageTemplateData = {
                 "On ajoute une rallonge ou un étage sur un bungalow du Vieux-Longueuil",
               image: {
                 src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-                alt: "Plan d'agrandissement pour un bungalow",
+                alt: "Illustration : plan d'agrandissement pour un bungalow",
               },
               footerCtaLabel: "Voir le service",
             },
@@ -188,7 +188,7 @@ export const zoneRiveSudPage: PageTemplateData = {
                 "On reprend une maison de Brossard d'un bout à l'autre",
               image: {
                 src: "/images/generated/services/service-renovation-project-03.webp",
-                alt: "Rénovation complète d'une maison",
+                alt: "Illustration : rénovation complète d'une maison",
               },
               footerCtaLabel: "Voir le service",
             },
@@ -199,7 +199,7 @@ export const zoneRiveSudPage: PageTemplateData = {
                 "On remet en état après un refoulement ou un dégât d'eau à Châteauguay",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-materials-01.webp",
-                alt: "Matériaux prêts pour une reconstruction de sous-sol",
+                alt: "Illustration : matériaux prêts pour une reconstruction de sous-sol",
               },
               footerCtaLabel: "Voir le service",
             },

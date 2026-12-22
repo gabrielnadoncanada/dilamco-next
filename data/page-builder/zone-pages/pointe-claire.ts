@@ -84,7 +84,7 @@ export const zonePointeClairePage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-bath-hero-01.webp",
-            alt: "Salle de bain rénovée dans une maison",
+            alt: "Illustration : salle de bain rénovée dans une maison",
           },
           facts: [
             {
@@ -138,7 +138,7 @@ export const zonePointeClairePage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-03.webp",
-            alt: "Rénovation intérieure d'une maison ancienne",
+            alt: "Illustration : rénovation intérieure d'une maison ancienne",
           },
         },
       },
@@ -234,7 +234,7 @@ export const zonePointeClairePage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-02.webp",
-            alt: "Rallonge en construction derrière une maison",
+            alt: "Illustration : rallonge en construction derrière une maison",
           },
         },
       },
@@ -265,7 +265,7 @@ export const zonePointeClairePage: PageTemplateData = {
                 "On ajoute une rallonge en suivant les critères d'apparence du Village et des secteurs anciens",
               image: {
                 src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-                alt: "Planification d'un agrandissement pour une maison",
+                alt: "Illustration : planification d'un agrandissement pour une maison",
               },
               footerCtaLabel: "Voir l'agrandissement",
             },
@@ -276,7 +276,7 @@ export const zonePointeClairePage: PageTemplateData = {
                 "On relève les niveaux, la fondation de pierre et la charpente avant de dessiner",
               image: {
                 src: "/images/generated/services/service-renovation-hero-01.webp",
-                alt: "Chantier de rénovation",
+                alt: "Illustration : chantier de rénovation",
               },
               footerCtaLabel: "Voir le service",
             },

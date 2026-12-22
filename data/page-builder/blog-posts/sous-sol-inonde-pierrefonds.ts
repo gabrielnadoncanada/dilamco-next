@@ -34,7 +34,7 @@ export const post: BlogPost = {
     "Ce qui change quand le sous-sol à rebâtir est à Pierrefonds ou à Roxboro, près de la rivière des Prairies.",
   cover: {
     src: "/images/generated/services/service-renovation-project-02.webp",
-    alt: "Reconstruction d'un sous-sol après un dégât d'eau à Pierrefonds-Roxboro",
+    alt: "Illustration : reconstruction d'un sous-sol après un dégât d'eau",
   },
   body: [
     {

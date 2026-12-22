@@ -61,7 +61,7 @@ export const zoneMontrealPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-cuisine-hero-01.webp",
-            alt: "Kitchen redone in a Montreal plex unit",
+            alt: "Illustration: kitchen redone in a plex unit",
           },
           facts: [
             {
@@ -115,7 +115,7 @@ export const zoneMontrealPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-bath-project-03.webp",
-            alt: "Bathroom redone on the upper floor of a triplex",
+            alt: "Illustration: bathroom redone on the upper floor of a triplex",
           },
         },
       },
@@ -135,7 +135,7 @@ export const zoneMontrealPageEn: PageTemplateData = {
                 "We open up the closed kitchen of a plex unit without touching the neighbour's",
               image: {
                 src: "/images/generated/spaces/space-cuisine-project-01.webp",
-                alt: "Open kitchen in a Rosemont duplex",
+                alt: "Illustration: open kitchen in a duplex",
               },
               footerCtaLabel: "See the kitchen",
             },
@@ -146,7 +146,7 @@ export const zoneMontrealPageEn: PageTemplateData = {
                 "We coordinate the plumber and electrician for an upstairs unit's bathroom",
               image: {
                 src: "/images/generated/spaces/space-bath-project-02.webp",
-                alt: "Bathroom redone in a Plateau triplex",
+                alt: "Illustration: bathroom redone in a triplex",
               },
               footerCtaLabel: "See the bathroom",
             },
@@ -157,7 +157,7 @@ export const zoneMontrealPageEn: PageTemplateData = {
                 "We check your borough's rules before ordering a single window",
               image: {
                 src: "/images/generated/renovation/renovation-portes-fenetres-hero-01.webp",
-                alt: "Windows replaced on the front of a Montreal plex",
+                alt: "Illustration: windows replaced on the front of a plex",
               },
               footerCtaLabel: "See doors and windows",
             },

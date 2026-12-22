@@ -48,7 +48,7 @@ export const renovationCommercialPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-commercial-hero-01.webp",
-            alt: "Office refitted in a downtown Montréal building",
+            alt: "Illustration: office refitted in a building",
           },
         },
       },
@@ -74,7 +74,7 @@ export const renovationCommercialPageEn: PageTemplateData = {
               span: "tall",
               image: {
                 src: "/images/generated/spaces/space-commercial-project-02.webp",
-                alt: "Leasehold improvements carried out in a Laval unit",
+                alt: "Illustration: leasehold improvements in a unit",
               },
               caption: "Laval",
             },
@@ -87,7 +87,7 @@ export const renovationCommercialPageEn: PageTemplateData = {
               kind: "image",
               image: {
                 src: "/images/generated/spaces/space-commercial-project-01.webp",
-                alt: "Commercial unit delivered ready to occupy in downtown Montréal",
+                alt: "Illustration: commercial unit ready to occupy",
               },
               caption: "Montréal",
             },

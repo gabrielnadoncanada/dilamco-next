@@ -85,7 +85,7 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/home/home-hero-premium-kitchen-01.webp",
-            alt: "Cuisine refaite dans une maison récente",
+            alt: "Illustration : cuisine refaite dans une maison récente",
           },
           facts: [
             {
@@ -134,7 +134,7 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-rangement-01.webp",
-            alt: "Sous-sol fini avec rangements dans une maison",
+            alt: "Illustration : sous-sol fini avec rangements dans une maison",
           },
         },
       },
@@ -184,7 +184,7 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-            alt: "Plans d'agrandissement étalés sur une table de chantier",
+            alt: "Illustration : plans d'agrandissement sur une table",
           },
         },
       },
@@ -204,7 +204,7 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
                 "On termine le sous-sol brut livré par le promoteur du quartier",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-bibliotheque-bureau-01.webp",
-                alt: "Sous-sol converti en bureau dans une maison",
+                alt: "Illustration : sous-sol converti en bureau dans une maison",
               },
               footerCtaLabel: "Voir le service",
             },
@@ -215,7 +215,7 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
                 "On remplace les armoires d'origine d'une maison de 2008 et on revoit l'îlot",
               image: {
                 src: "/images/generated/spaces/espaces-featured-cuisine-project-01.webp",
-                alt: "Îlot central remplaçant la cuisine d'origine d'une maison de 2008",
+                alt: "Illustration : îlot central remplaçant la cuisine d'origine d'une maison récente",
               },
               footerCtaLabel: "Voir la cuisine",
             },
@@ -226,7 +226,7 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
                 "On ajoute une pièce ou un garage, frais de permis compris dans le prix",
               image: {
                 src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-                alt: "Agrandissement intégré à une maison",
+                alt: "Illustration : agrandissement intégré à une maison",
               },
               footerCtaLabel: "Voir le service",
             },

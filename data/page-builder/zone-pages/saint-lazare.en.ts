@@ -56,7 +56,7 @@ export const zoneSaintLazarePageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-            alt: "Addition to a single-family house",
+            alt: "Illustration: addition to a single-family house",
           },
           facts: [
             {
@@ -110,7 +110,7 @@ export const zoneSaintLazarePageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-            alt: "Planning an addition on a lot",
+            alt: "Illustration: plans to enlarge a house",
           },
         },
       },
@@ -160,7 +160,7 @@ export const zoneSaintLazarePageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-02.webp",
-            alt: "Extension under construction behind a house",
+            alt: "Illustration: extension under construction behind a house",
           },
         },
       },
@@ -180,7 +180,7 @@ export const zoneSaintLazarePageEn: PageTemplateData = {
                 "We add a room or a garage while working around the trees on the lot",
               image: {
                 src: "/images/generated/services/service-renovation-project-03.webp",
-                alt: "Addition built onto a house",
+                alt: "Illustration: addition built onto a house",
               },
               footerCtaLabel: "See home additions",
             },
@@ -191,7 +191,7 @@ export const zoneSaintLazarePageEn: PageTemplateData = {
                 "We turn the basement of a 1990s house into rooms you can live in",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-rangement-01.webp",
-                alt: "Finished basement in a house",
+                alt: "Illustration: finished basement in a house",
               },
               footerCtaLabel: "See the service",
             },
@@ -202,7 +202,7 @@ export const zoneSaintLazarePageEn: PageTemplateData = {
                 "We open the original kitchen to the dining room and redo the finishes",
               image: {
                 src: "/images/generated/home/home-featured-cuisine-project-01.webp",
-                alt: "Kitchen redone in a house",
+                alt: "Illustration: kitchen redone in a house",
               },
               footerCtaLabel: "See kitchens",
             },

@@ -85,7 +85,7 @@ export const zoneDollardDesOrmeauxPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-cuisine-hero-01.webp",
-            alt: "Cuisine rénovée dans une maison",
+            alt: "Illustration : cuisine rénovée dans une maison",
           },
           facts: [
             {
@@ -134,7 +134,7 @@ export const zoneDollardDesOrmeauxPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-bath-hero-01.webp",
-            alt: "Salle de bain refaite dans un split-level",
+            alt: "Illustration : salle de bain refaite dans un split-level",
           },
         },
       },
@@ -184,7 +184,7 @@ export const zoneDollardDesOrmeauxPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-            alt: "Plans d'agrandissement étalés sur une table de chantier",
+            alt: "Illustration : plans d'agrandissement étalés sur une table de chantier",
           },
         },
       },
@@ -215,7 +215,7 @@ export const zoneDollardDesOrmeauxPage: PageTemplateData = {
                 "On refait l'isolation et le pare-vapeur selon le code actuel, pas celui de 1975",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
-                alt: "Sous-sol aménagé en salle familiale",
+                alt: "Illustration : sous-sol aménagé en salle familiale",
               },
               footerCtaLabel: "Voir le sous-sol",
             },
@@ -226,7 +226,7 @@ export const zoneDollardDesOrmeauxPage: PageTemplateData = {
                 "On valide la rallonge ou le solarium sous le règlement de zonage de 2025",
               image: {
                 src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-                alt: "Agrandissement arrière d'une maison",
+                alt: "Illustration : agrandissement arrière d'une maison",
               },
               footerCtaLabel: "Voir l'agrandissement",
             },

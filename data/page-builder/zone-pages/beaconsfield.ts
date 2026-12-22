@@ -88,7 +88,7 @@ export const zoneBeaconsfieldPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/espaces-hero-overview-01.webp",
-            alt: "Intérieur rénové d'une maison",
+            alt: "Illustration : intérieur rénové d'une maison",
           },
           facts: [
             {
@@ -137,7 +137,7 @@ export const zoneBeaconsfieldPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/espaces-card-cuisine-01.webp",
-            alt: "Cuisine refaite dans une maison",
+            alt: "Illustration : cuisine refaite dans une maison",
           },
         },
       },
@@ -191,7 +191,7 @@ export const zoneBeaconsfieldPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-02.webp",
-            alt: "Rallonge en construction sur un terrain boisé",
+            alt: "Illustration : rallonge en construction sur un terrain boisé",
           },
         },
       },
@@ -223,7 +223,7 @@ export const zoneBeaconsfieldPage: PageTemplateData = {
                 "On reprend une maison de 1955 au complet, dans une seule séquence de travaux",
               image: {
                 src: "/images/generated/services/service-renovation-project-01.webp",
-                alt: "Rénovation majeure d'une maison",
+                alt: "Illustration : rénovation majeure d'une maison",
               },
               footerCtaLabel: "Voir le service",
             },
@@ -234,7 +234,7 @@ export const zoneBeaconsfieldPage: PageTemplateData = {
                 "On place la rallonge autour des arbres que le règlement de la Ville protège",
               image: {
                 src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-                alt: "Planification d'un agrandissement sur un terrain boisé",
+                alt: "Illustration : planification d'un agrandissement sur un terrain boisé",
               },
               footerCtaLabel: "Voir l'agrandissement",
             },
@@ -245,7 +245,7 @@ export const zoneBeaconsfieldPage: PageTemplateData = {
                 "On sort la ventilation dehors plutôt que dans l'entretoit de la maison",
               image: {
                 src: "/images/generated/spaces/space-bath-hero-01.webp",
-                alt: "Salle de bain rénovée dans une maison",
+                alt: "Illustration : salle de bain rénovée dans une maison",
               },
               footerCtaLabel: "Voir la salle de bain",
             },
@@ -256,7 +256,7 @@ export const zoneBeaconsfieldPage: PageTemplateData = {
                 "Dans les maisons bâties de 1951 à 1963, on refait le toit et l'entretoit ensemble",
               image: {
                 src: "/images/generated/renovation/renovation-toiture-approach-01.webp",
-                alt: "Réfection d'un toit",
+                alt: "Illustration : réfection d'un toit",
               },
               footerCtaLabel: "Voir la toiture",
             },

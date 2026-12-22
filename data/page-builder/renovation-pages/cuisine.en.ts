@@ -60,7 +60,7 @@ export const renovationCuisinePageEn: PageTemplateData = {
           badges: ["Permit filed", "Trades coordinated", "Firm price"],
           image: {
             src: "/images/generated/renovation/renovation-cuisine-hero-01.webp",
-            alt: "Kitchen renovated by a general contractor in Montreal",
+            alt: "Illustration: kitchen renovated by a general contractor",
           },
           imageSide: "left",
           caption: "Kitchens delivered across Greater Montreal",

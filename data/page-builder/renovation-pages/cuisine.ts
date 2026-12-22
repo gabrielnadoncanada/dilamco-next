@@ -60,7 +60,7 @@ export const renovationCuisinePage: PageTemplateData = {
           badges: ["Permis déposé", "Métiers coordonnés", "Prix ferme"],
           image: {
             src: "/images/generated/renovation/renovation-cuisine-hero-01.webp",
-            alt: "Cuisine rénovée par un entrepreneur général à Montréal",
+            alt: "Illustration : cuisine rénovée par un entrepreneur général",
           },
           imageSide: "left",
           caption: "Cuisines livrées dans le Grand Montréal",

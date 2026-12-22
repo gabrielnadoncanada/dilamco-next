@@ -90,7 +90,7 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-hero-01.webp",
-            alt: "Rénovation résidentielle par un entrepreneur général",
+            alt: "Illustration : rénovation résidentielle par un entrepreneur général",
           },
           facts: [
             {
@@ -144,7 +144,7 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
-            alt: "Sous-sol fini dans un bungalow",
+            alt: "Illustration : sous-sol fini dans un bungalow",
           },
         },
       },
@@ -225,7 +225,7 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
                 "On valide le clapet et la pompe avant d'isoler, parce que le secteur est riverain",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-salle-jeux-01.webp",
-                alt: "Sous-sol aménagé en salle de jeux",
+                alt: "Illustration : sous-sol aménagé en salle de jeux",
               },
               footerCtaLabel: "Voir le sous-sol",
             },
@@ -236,7 +236,7 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
                 "On rebâtit après un refoulement ou une crue, avec un dossier pour l'assureur",
               image: {
                 src: "/images/generated/services/service-renovation-project-02.webp",
-                alt: "Chantier de reconstruction après un dégât d'eau",
+                alt: "Illustration : chantier de reconstruction après un dégât d'eau",
               },
               footerCtaLabel: "Voir le service",
             },
@@ -247,7 +247,7 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
                 "Zone inondable, clapet, permis : ce qu'il faut savoir avant de rebâtir près de la rivière",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
-                alt: "Sous-sol remis à neuf après un dégât d'eau",
+                alt: "Illustration : sous-sol remis à neuf après un dégât d'eau",
               },
               footerCtaLabel: "Lire le guide",
             },
@@ -269,7 +269,7 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
                 "On refait le toit des bungalows et des cottages, de l'entretoit aux gouttières",
               image: {
                 src: "/images/generated/renovation/renovation-toiture-hero-01.webp",
-                alt: "Bungalow avec une toiture neuve en bardeaux",
+                alt: "Illustration : bungalow avec une toiture neuve en bardeaux",
               },
               footerCtaLabel: "Voir la toiture",
             },

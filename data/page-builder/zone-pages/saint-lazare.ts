@@ -75,7 +75,7 @@ export const zoneSaintLazarePage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-            alt: "Agrandissement d'une maison unifamiliale",
+            alt: "Illustration : agrandissement d'une maison unifamiliale",
           },
           facts: [
             {
@@ -129,7 +129,7 @@ export const zoneSaintLazarePage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-            alt: "Planification d'un agrandissement sur un terrain",
+            alt: "Illustration : plans pour agrandir une maison",
           },
         },
       },
@@ -179,7 +179,7 @@ export const zoneSaintLazarePage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-02.webp",
-            alt: "Rallonge en construction derrière une maison",
+            alt: "Illustration : rallonge en construction derrière une maison",
           },
         },
       },
@@ -199,7 +199,7 @@ export const zoneSaintLazarePage: PageTemplateData = {
                 "On ajoute une pièce ou un garage en tenant compte des arbres du terrain",
               image: {
                 src: "/images/generated/services/service-renovation-project-03.webp",
-                alt: "Agrandissement intégré à une maison",
+                alt: "Illustration : agrandissement intégré à une maison",
               },
               footerCtaLabel: "Voir l'agrandissement",
             },
@@ -210,7 +210,7 @@ export const zoneSaintLazarePage: PageTemplateData = {
                 "On transforme le sous-sol d'une maison des années 1990 en pièces habitables",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-rangement-01.webp",
-                alt: "Sous-sol fini dans une maison",
+                alt: "Illustration : sous-sol fini dans une maison",
               },
               footerCtaLabel: "Voir le service",
             },
@@ -221,7 +221,7 @@ export const zoneSaintLazarePage: PageTemplateData = {
                 "On ouvre la cuisine d'origine sur la salle à manger et on refait les finis",
               image: {
                 src: "/images/generated/home/home-featured-cuisine-project-01.webp",
-                alt: "Cuisine refaite dans une maison",
+                alt: "Illustration : cuisine refaite dans une maison",
               },
               footerCtaLabel: "Voir la cuisine",
             },

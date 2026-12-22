@@ -173,7 +173,7 @@ export const pageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-hero-01.webp",
-            alt: "Renovation site run from our Pierrefonds-Roxboro base",
+            alt: "Illustration: a renovation job site",
           },
         },
       },

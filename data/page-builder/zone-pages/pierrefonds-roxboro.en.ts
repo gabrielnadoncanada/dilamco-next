@@ -61,7 +61,7 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-hero-01.webp",
-            alt: "Home renovation by a general contractor",
+            alt: "Illustration: home renovation by a general contractor",
           },
           facts: [
             {
@@ -115,7 +115,7 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
-            alt: "Finished basement in a bungalow",
+            alt: "Illustration: finished basement in a bungalow",
           },
         },
       },
@@ -196,7 +196,7 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
                 "We check the backflow valve and the pump before insulating, because the sector is riverside",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-salle-jeux-01.webp",
-                alt: "Basement finished as a games room",
+                alt: "Illustration: basement finished as a games room",
               },
               footerCtaLabel: "See basements",
             },
@@ -207,7 +207,7 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
                 "We rebuild after a sewer backup or a spring flood, with a file for your insurer",
               image: {
                 src: "/images/generated/services/service-renovation-project-02.webp",
-                alt: "Rebuilding work after water damage",
+                alt: "Illustration: rebuilding work after water damage",
               },
               footerCtaLabel: "See the service",
             },
@@ -218,7 +218,7 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
                 "Floodplain, backwater valve, permits: what to know before rebuilding near the river",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
-                alt: "Basement rebuilt after water damage",
+                alt: "Illustration: basement rebuilt after water damage",
               },
               footerCtaLabel: "Read the guide",
             },
@@ -240,7 +240,7 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
                 "We redo roofs on bungalows and cottages, from the attic to the gutters",
               image: {
                 src: "/images/generated/renovation/renovation-toiture-hero-01.webp",
-                alt: "Bungalow with a new shingle roof",
+                alt: "Illustration: bungalow with a new shingle roof",
               },
               footerCtaLabel: "See roofing",
             },

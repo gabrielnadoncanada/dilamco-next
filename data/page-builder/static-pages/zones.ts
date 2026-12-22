@@ -180,7 +180,7 @@ export const page: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-hero-01.webp",
-            alt: "Chantier de rénovation suivi depuis notre base de Pierrefonds-Roxboro",
+            alt: "Illustration : chantier de rénovation",
           },
         },
       },

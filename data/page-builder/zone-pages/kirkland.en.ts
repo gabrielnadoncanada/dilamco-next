@@ -57,7 +57,7 @@ export const zoneKirklandPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-            alt: "Addition to a single-family house",
+            alt: "Illustration: addition to a single-family house",
           },
           facts: [
             {
@@ -106,7 +106,7 @@ export const zoneKirklandPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-            alt: "Planning an addition on a lot",
+            alt: "Illustration: planning an addition on a lot",
           },
         },
       },
@@ -156,7 +156,7 @@ export const zoneKirklandPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-02.webp",
-            alt: "Extension under construction behind a house",
+            alt: "Illustration: extension under construction behind a house",
           },
         },
       },
@@ -188,7 +188,7 @@ export const zoneKirklandPageEn: PageTemplateData = {
                 "We add a side extension when the setbacks allow it",
               image: {
                 src: "/images/generated/services/service-renovation-project-02.webp",
-                alt: "Addition under construction",
+                alt: "Illustration: addition under construction",
               },
               footerCtaLabel: "See additions",
             },
@@ -199,7 +199,7 @@ export const zoneKirklandPageEn: PageTemplateData = {
                 "We redo the roof, the windows, the electrical panel and the bathrooms",
               image: {
                 src: "/images/generated/services/service-renovation-project-03.webp",
-                alt: "Full renovation of a house",
+                alt: "Illustration: full renovation of a house",
               },
               footerCtaLabel: "See the service",
             },
@@ -232,7 +232,7 @@ export const zoneKirklandPageEn: PageTemplateData = {
                 "We redo the roof and attic insulation on Kirkland's 1970s homes",
               image: {
                 src: "/images/generated/renovation/renovation-toiture-hero-01.webp",
-                alt: "New shingle roof on a house",
+                alt: "Illustration: new shingle roof on a house",
               },
               footerCtaLabel: "See roofing",
             },

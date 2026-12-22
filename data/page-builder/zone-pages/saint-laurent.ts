@@ -78,7 +78,7 @@ export const zoneSaintLaurentPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-bath-hero-01.webp",
-            alt: "Salle de bain refaite dans un plex de Saint-Laurent",
+            alt: "Illustration : salle de bain refaite dans un plex",
           },
           facts: [
             {
@@ -127,7 +127,7 @@ export const zoneSaintLaurentPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/espaces-card-bath-01.webp",
-            alt: "Salle de bain rénovée à l'étage d'un duplex laurentien",
+            alt: "Illustration : salle de bain rénovée à l'étage d'un duplex",
           },
         },
       },
@@ -147,7 +147,7 @@ export const zoneSaintLaurentPage: PageTemplateData = {
                 "On repère la colonne de plomberie commune du plex avant de déplacer un drain",
               image: {
                 src: "/images/generated/spaces/space-bath-project-02.webp",
-                alt: "Salle de bain refaite dans un logement de Norgate",
+                alt: "Illustration : salle de bain refaite dans un logement",
               },
               footerCtaLabel: "Voir la salle de bain",
             },
@@ -158,7 +158,7 @@ export const zoneSaintLaurentPage: PageTemplateData = {
                 "On valide la structure avant d'ouvrir la cuisine fermée d'un bungalow",
               image: {
                 src: "/images/generated/spaces/space-cuisine-project-01.webp",
-                alt: "Cuisine ouverte dans un bungalow du secteur Côte-Vertu",
+                alt: "Illustration : cuisine ouverte dans un bungalow",
               },
               footerCtaLabel: "Voir la cuisine",
             },
@@ -169,7 +169,7 @@ export const zoneSaintLaurentPage: PageTemplateData = {
                 "On mesure la hauteur libre et la sortie de secours sous un duplex",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
-                alt: "Sous-sol transformé en pièce de vie sous un duplex",
+                alt: "Illustration : sous-sol transformé en pièce de vie sous un duplex",
               },
               footerCtaLabel: "Voir le sous-sol",
             },

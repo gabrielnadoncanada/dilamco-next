@@ -58,7 +58,7 @@ export const zonePointeClairePageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-bath-hero-01.webp",
-            alt: "Renovated bathroom in a home",
+            alt: "Illustration: renovated bathroom in a home",
           },
           facts: [
             {
@@ -112,7 +112,7 @@ export const zonePointeClairePageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-03.webp",
-            alt: "Interior renovation of an older home",
+            alt: "Illustration: interior renovation of an older home",
           },
         },
       },
@@ -208,7 +208,7 @@ export const zonePointeClairePageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-02.webp",
-            alt: "Extension under construction behind a house",
+            alt: "Illustration: extension under construction behind a house",
           },
         },
       },
@@ -239,7 +239,7 @@ export const zonePointeClairePageEn: PageTemplateData = {
                 "We add an extension that meets the appearance criteria of the Village and older sectors",
               image: {
                 src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-                alt: "Planning a home addition for a house",
+                alt: "Illustration: planning a home addition for a house",
               },
               footerCtaLabel: "See additions",
             },
@@ -250,7 +250,7 @@ export const zonePointeClairePageEn: PageTemplateData = {
                 "We survey the levels, the stone foundation and the framing before drawing",
               image: {
                 src: "/images/generated/services/service-renovation-hero-01.webp",
-                alt: "Renovation job site",
+                alt: "Illustration: renovation job site",
               },
               footerCtaLabel: "See the service",
             },

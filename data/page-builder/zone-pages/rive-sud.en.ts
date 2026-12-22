@@ -58,7 +58,7 @@ export const zoneRiveSudPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-02.webp",
-            alt: "Full interior renovation carried out",
+            alt: "Illustration: full interior renovation",
           },
           facts: [
             {
@@ -107,7 +107,7 @@ export const zoneRiveSudPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-            alt: "Completed addition",
+            alt: "Illustration: completed addition",
           },
         },
       },
@@ -127,7 +127,7 @@ export const zoneRiveSudPageEn: PageTemplateData = {
                 "We add a rear extension or a storey on an Old Longueuil bungalow",
               image: {
                 src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-                alt: "Addition plan for an Old Longueuil bungalow",
+                alt: "Illustration: addition plan for a bungalow",
               },
               footerCtaLabel: "See the service",
             },
@@ -138,7 +138,7 @@ export const zoneRiveSudPageEn: PageTemplateData = {
                 "We take a Brossard home from end to end in one go",
               image: {
                 src: "/images/generated/services/service-renovation-project-03.webp",
-                alt: "Full renovation of a house in a Brossard sector",
+                alt: "Illustration: full renovation of a house",
               },
               footerCtaLabel: "See the service",
             },
@@ -149,7 +149,7 @@ export const zoneRiveSudPageEn: PageTemplateData = {
                 "We restore a home after a sewer backup or water damage in Châteauguay",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-materials-01.webp",
-                alt: "Materials ready for a basement rebuild",
+                alt: "Illustration: materials ready for a basement rebuild",
               },
               footerCtaLabel: "See the service",
             },

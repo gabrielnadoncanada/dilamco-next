@@ -85,7 +85,7 @@ export const zoneKirklandPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-            alt: "Agrandissement d'une maison unifamiliale",
+            alt: "Illustration : agrandissement d'une maison unifamiliale",
           },
           facts: [
             { label: "Notre base", value: "Pierrefonds-Roxboro, à quinze minutes d'ici" },
@@ -131,7 +131,7 @@ export const zoneKirklandPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-            alt: "Planification d'un agrandissement sur un terrain",
+            alt: "Illustration : planification d'un agrandissement sur un terrain",
           },
         },
       },
@@ -181,7 +181,7 @@ export const zoneKirklandPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-02.webp",
-            alt: "Rallonge en construction derrière une maison",
+            alt: "Illustration : rallonge en construction derrière une maison",
           },
         },
       },
@@ -213,7 +213,7 @@ export const zoneKirklandPage: PageTemplateData = {
                 "On ajoute une rallonge sur le côté quand les marges de recul le permettent",
               image: {
                 src: "/images/generated/services/service-renovation-project-02.webp",
-                alt: "Chantier d'agrandissement",
+                alt: "Illustration : chantier d'agrandissement",
               },
               footerCtaLabel: "Voir l'agrandissement",
             },
@@ -224,7 +224,7 @@ export const zoneKirklandPage: PageTemplateData = {
                 "On refait la toiture, les fenêtres, l'entrée électrique et les salles de bain",
               image: {
                 src: "/images/generated/services/service-renovation-project-03.webp",
-                alt: "Rénovation complète d'une maison",
+                alt: "Illustration : rénovation complète d'une maison",
               },
               footerCtaLabel: "Voir le service",
             },
@@ -257,7 +257,7 @@ export const zoneKirklandPage: PageTemplateData = {
                 "On refait le toit et l'isolation de l'entretoit des maisons des années 1970",
               image: {
                 src: "/images/generated/renovation/renovation-toiture-hero-01.webp",
-                alt: "Toiture neuve en bardeaux sur une maison",
+                alt: "Illustration : toiture neuve en bardeaux sur une maison",
               },
               footerCtaLabel: "Voir la toiture",
             },

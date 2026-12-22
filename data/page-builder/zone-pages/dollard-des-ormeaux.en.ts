@@ -60,7 +60,7 @@ export const zoneDollardDesOrmeauxPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-cuisine-hero-01.webp",
-            alt: "Renovated kitchen in a home",
+            alt: "Illustration: renovated kitchen in a home",
           },
           facts: [
             {
@@ -109,7 +109,7 @@ export const zoneDollardDesOrmeauxPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-bath-hero-01.webp",
-            alt: "Bathroom redone in a split-level",
+            alt: "Illustration: bathroom redone in a split-level",
           },
         },
       },
@@ -159,7 +159,7 @@ export const zoneDollardDesOrmeauxPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-            alt: "Addition plans spread on a job-site table",
+            alt: "Illustration: addition plans spread on a job-site table",
           },
         },
       },
@@ -190,7 +190,7 @@ export const zoneDollardDesOrmeauxPageEn: PageTemplateData = {
                 "We redo the insulation and vapour barrier to today's code, not to 1975",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
-                alt: "Basement family room finished",
+                alt: "Illustration: basement family room finished",
               },
               footerCtaLabel: "See basements",
             },
@@ -201,7 +201,7 @@ export const zoneDollardDesOrmeauxPageEn: PageTemplateData = {
                 "We clear the rear addition or sunroom under the 2025 zoning by-law",
               image: {
                 src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-                alt: "Rear addition on a house",
+                alt: "Illustration: rear addition on a house",
               },
               footerCtaLabel: "See additions",
             },

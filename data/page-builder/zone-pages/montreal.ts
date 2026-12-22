@@ -80,7 +80,7 @@ export const zoneMontrealPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-cuisine-hero-01.webp",
-            alt: "Cuisine refaite dans un logement de plex à Montréal",
+            alt: "Illustration : cuisine refaite dans un logement de plex",
           },
           facts: [
             {
@@ -134,7 +134,7 @@ export const zoneMontrealPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-bath-project-03.webp",
-            alt: "Salle de bain refaite à l'étage d'un triplex",
+            alt: "Illustration : salle de bain refaite à l'étage d'un triplex",
           },
         },
       },
@@ -154,7 +154,7 @@ export const zoneMontrealPage: PageTemplateData = {
                 "On ouvre la cuisine fermée d'un logement de plex sans toucher au voisin",
               image: {
                 src: "/images/generated/spaces/space-cuisine-project-01.webp",
-                alt: "Cuisine ouverte dans un duplex de Rosemont",
+                alt: "Illustration : cuisine ouverte dans un duplex",
               },
               footerCtaLabel: "Voir la cuisine",
             },
@@ -165,7 +165,7 @@ export const zoneMontrealPage: PageTemplateData = {
                 "On coordonne plombier et électricien pour la salle de bain d'un logement à l'étage",
               image: {
                 src: "/images/generated/spaces/space-bath-project-02.webp",
-                alt: "Salle de bain refaite dans un triplex du Plateau",
+                alt: "Illustration : salle de bain refaite dans un triplex",
               },
               footerCtaLabel: "Voir la salle de bain",
             },
@@ -176,7 +176,7 @@ export const zoneMontrealPage: PageTemplateData = {
                 "On vérifie les règles de votre arrondissement avant de commander une fenêtre",
               image: {
                 src: "/images/generated/renovation/renovation-portes-fenetres-hero-01.webp",
-                alt: "Fenêtres remplacées sur la façade d'un plex montréalais",
+                alt: "Illustration : fenêtres remplacées sur la façade d'un plex",
               },
               footerCtaLabel: "Voir les portes et fenêtres",
             },

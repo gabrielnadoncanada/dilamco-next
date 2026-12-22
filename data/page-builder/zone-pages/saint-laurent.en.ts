@@ -57,7 +57,7 @@ export const zoneSaintLaurentPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-bath-hero-01.webp",
-            alt: "Bathroom rebuilt in a Saint-Laurent plex",
+            alt: "Illustration: bathroom rebuilt in a plex",
           },
           facts: [
             {
@@ -106,7 +106,7 @@ export const zoneSaintLaurentPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/espaces-card-bath-01.webp",
-            alt: "Renovated bathroom on the upper floor of a local duplex",
+            alt: "Illustration: renovated bathroom on the upper floor of a duplex",
           },
         },
       },
@@ -126,7 +126,7 @@ export const zoneSaintLaurentPageEn: PageTemplateData = {
                 "We locate the plex's shared plumbing stack before moving any drain",
               image: {
                 src: "/images/generated/spaces/space-bath-project-02.webp",
-                alt: "Bathroom rebuilt in a Norgate apartment",
+                alt: "Illustration: bathroom rebuilt in an apartment",
               },
               footerCtaLabel: "See bathrooms",
             },
@@ -137,7 +137,7 @@ export const zoneSaintLaurentPageEn: PageTemplateData = {
                 "We check the structure before opening a bungalow's closed kitchen",
               image: {
                 src: "/images/generated/spaces/space-cuisine-project-01.webp",
-                alt: "Open kitchen in a bungalow near Côte-Vertu",
+                alt: "Illustration: open kitchen in a bungalow",
               },
               footerCtaLabel: "See kitchens",
             },
@@ -148,7 +148,7 @@ export const zoneSaintLaurentPageEn: PageTemplateData = {
                 "We measure the headroom and the exit route under a duplex",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
-                alt: "Basement turned into living space under a duplex",
+                alt: "Illustration: basement turned into living space under a duplex",
               },
               footerCtaLabel: "See basements",
             },

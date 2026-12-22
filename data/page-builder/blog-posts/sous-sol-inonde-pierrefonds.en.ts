@@ -16,7 +16,7 @@ export const post: BlogPost = {
     "What changes when the basement to rebuild is in Pierrefonds or Roxboro, close to the Rivière des Prairies.",
   cover: {
     src: "/images/generated/services/service-renovation-project-02.webp",
-    alt: "Basement rebuild after water damage in Pierrefonds-Roxboro",
+    alt: "Illustration: basement rebuild after water damage",
   },
   body: [
     {
