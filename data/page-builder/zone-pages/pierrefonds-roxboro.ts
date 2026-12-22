@@ -12,6 +12,10 @@
 //   permis selon montreal.ca/demarches/renover-linterieur-dun-batiment (sans permis au
 //   même endroit, permis si dimensions, division ou usage changent) ; clapet obligatoire
 //   (règlement 11-010, cité dans blog-posts/sous-sol-inonde-pierrefonds.ts).
+// Cuisine (ajout 2026-12-22) : prix de renovation-pages/cuisine.ts et de
+//   blog-posts/cout-renovation-cuisine.ts ; permis selon la même page de la Ville
+//   (armoires, comptoir, évier sans permis ; permis si structure ou division changent).
+//   La photo vient d'un chantier de Montréal (case-pages), pas de Pierrefonds.
 // - Wikipédia, « Pierrefonds-Roxboro » (70 382 hab. en 2021, 27 km², statut bilingue,
 //   parcs-nature Bois-de-Liesse, Cap-Saint-Jacques, Anse-à-l'Orme) :
 //   https://fr.wikipedia.org/wiki/Pierrefonds-Roxboro
@@ -200,6 +204,52 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
       },
     },
     {
+      id: "cuisine",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Rénover une cuisine à Pierrefonds-Roxboro",
+          intro:
+            "Nos prix publiés pour une cuisine, avant taxes et sans les électroménagers.",
+          items: [
+            {
+              title: "Rafraîchissement",
+              description: "à partir de 20 000 $, comptoir et dosseret neufs, armoires conservées",
+            },
+            {
+              title: "Cuisine complète",
+              description: "de 25 000 $ à 50 000 $, plomberie, électricité et armoires comprises",
+            },
+            {
+              title: "Cuisine ouverte sur le salon",
+              description: "au-delà de 50 000 $, avec une poutre calculée par un ingénieur",
+            },
+            {
+              title: "Permis de cuisine",
+              description: "aucun pour changer comptoir, évier ou armoires, un si on retire un mur",
+            },
+          ],
+          actions: [
+            {
+              label: "Estimer ma cuisine",
+              href: "/blogue/cout-renovation-cuisine",
+              variant: "primary",
+            },
+            {
+              label: "Voir la cuisine",
+              href: "/services/renovation/cuisine",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/realisations/cuisine-shaker-en-u-dosseret-metro-01.webp",
+            alt: "Cuisine en U blanche avec dosseret métro, chantier Dilamco à Montréal",
+          },
+        },
+      },
+    },
+    {
       id: "services",
       content: {
         type: "grid",
@@ -311,6 +361,14 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
             {
               q: "Combien coûte une salle de bain à Pierrefonds-Roxboro ?",
               a: "Avec douche, bain et vanité, une salle de bain refaite au complet se chiffre de 15 000 $ à 35 000 $ avant taxes. Pour une simple salle d'eau, prévoyez au moins 10 000 $, et près de 35 000 $ pour une douche de plain-pied. Déplacer la plomberie fait monter le total.",
+            },
+            {
+              q: "Combien coûte une rénovation de cuisine à Pierrefonds-Roxboro ?",
+              a: "Une cuisine refaite au complet coûte de 25 000 $ à 50 000 $ avant taxes, électroménagers exclus. Deux de nos soumissions, sur la Rive-Nord, s'élevaient à 29 250 $ et à 49 225 $. C'est le plancher neuf qui creusait le plus l'écart.",
+            },
+            {
+              q: "Peut-on ouvrir la cuisine d'un bungalow de Pierrefonds sur le salon ?",
+              a: "Souvent oui. Si le mur central porte une charge, un ingénieur calcule la poutre et ses appuis, et son plan accompagne la demande de permis. Prévoyez alors plus de 50 000 $ avant taxes.",
             },
             {
               q: "Où obtient-on un permis de rénovation à Pierrefonds-Roxboro ?",

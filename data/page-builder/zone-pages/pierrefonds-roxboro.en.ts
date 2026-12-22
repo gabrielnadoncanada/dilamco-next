@@ -171,6 +171,52 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
       },
     },
     {
+      id: "cuisine",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Kitchen renovation in Pierrefonds-Roxboro",
+          intro:
+            "Our published kitchen prices, before tax and without appliances.",
+          items: [
+            {
+              title: "Refresh",
+              description: "from $20,000, new countertop and backsplash, cabinets kept",
+            },
+            {
+              title: "Full kitchen",
+              description: "$25,000 to $50,000, plumbing, electrical and cabinets included",
+            },
+            {
+              title: "Kitchen open to the living room",
+              description: "above $50,000, with a beam sized by an engineer",
+            },
+            {
+              title: "Kitchen permit",
+              description: "none to change the counter, sink or cabinets, one if a wall comes out",
+            },
+          ],
+          actions: [
+            {
+              label: "Estimate my kitchen",
+              href: "/blogue/cout-renovation-cuisine",
+              variant: "primary",
+            },
+            {
+              label: "See kitchens",
+              href: "/services/renovation/cuisine",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/realisations/cuisine-shaker-en-u-dosseret-metro-01.webp",
+            alt: "White U-shaped kitchen with a subway tile backsplash, a Dilamco project in Montreal",
+          },
+        },
+      },
+    },
+    {
       id: "services",
       content: {
         type: "grid",
@@ -282,6 +328,14 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
             {
               q: "What does a bathroom remodel cost in Pierrefonds-Roxboro?",
               a: "With a shower, a tub and a vanity, a full bathroom remodel runs $15,000 to $35,000 before taxes. A simple powder room starts at about $10,000, and a curbless walk-in shower comes close to $35,000. Moving the plumbing raises the total.",
+            },
+            {
+              q: "What does a kitchen renovation cost in Pierrefonds-Roxboro?",
+              a: "A kitchen redone from top to bottom costs $25,000 to $50,000 before tax, appliances excluded. Two of our quotes, on the North Shore, came to $29,250 and $49,225. New flooring made the biggest difference.",
+            },
+            {
+              q: "Can a Pierrefonds bungalow kitchen be opened to the living room?",
+              a: "Often yes. If the centre wall carries a load, an engineer sizes the beam and its supports, and that drawing goes in with the permit application. Plan for more than $50,000 before tax in that case.",
             },
             {
               q: "Where do I get a renovation permit in Pierrefonds-Roxboro?",

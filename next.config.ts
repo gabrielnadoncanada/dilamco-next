@@ -326,6 +326,21 @@ const redirectRules = [
     source: "/en/services/:slug(design|fabrication|installation)",
     destination: "/en/services/renovation/kitchen",
   },
+  // Fiche « cuisine sur mesure Pierrefonds » : encore affichée par Google, elle
+  // mène à la section cuisine de la zone (2026-12-22). La variante /fr a sa
+  // propre règle pour éviter deux redirections de suite.
+  {
+    source: "/projets/cuisine/cuisine-sur-mesure-pierrefonds",
+    destination: "/zones/pierrefonds-roxboro",
+  },
+  {
+    source: "/fr/projets/cuisine/cuisine-sur-mesure-pierrefonds",
+    destination: "/zones/pierrefonds-roxboro",
+  },
+  {
+    source: "/en/projects/kitchen/custom-kitchen-pierrefonds",
+    destination: "/en/areas/pierrefonds-roxboro",
+  },
   { source: "/projets/cuisine/:path*", destination: "/services/renovation/cuisine" },
   {
     source: "/projets/salle-de-bain/:path*",
