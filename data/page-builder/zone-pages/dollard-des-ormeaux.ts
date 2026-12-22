@@ -29,7 +29,7 @@ import { SITE } from "@/seo/schema/site";
 export const zoneDollardDesOrmeauxPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Agrandissement de maison à Dollard-des-Ormeaux",
+    title: "Entrepreneur général et agrandissement, Dollard-des-Ormeaux",
     description:
       "Agrandissement de maison à Dollard-des-Ormeaux : rallonge sur bungalow ou split-level, demande au comité d'urbanisme préparée. Cuisine et sous-sol aussi.",
     path: "/zones/dollard-des-ormeaux",
@@ -85,7 +85,7 @@ export const zoneDollardDesOrmeauxPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-cuisine-hero-01.webp",
-            alt: "Cuisine rénovée dans une maison de Dollard-des-Ormeaux",
+            alt: "Cuisine rénovée dans une maison",
           },
           facts: [
             {
@@ -134,7 +134,57 @@ export const zoneDollardDesOrmeauxPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-bath-hero-01.webp",
-            alt: "Salle de bain refaite dans un split-level de Dollard-des-Ormeaux",
+            alt: "Salle de bain refaite dans un split-level",
+          },
+        },
+      },
+    },
+    {
+      id: "prix-agrandissement",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Combien coûte agrandir à Dollard-des-Ormeaux",
+          intro:
+            "Prix du marché du grand Montréal en 2026, puis le tarif et les étapes propres à DDO.",
+          items: [
+            {
+              title: "Rallonge d'un étage",
+              description: "de 125 000 $ à 200 000 $, de 12 x 12 à 12 x 25 pi",
+            },
+            {
+              title: "Ajout d'un étage",
+              description: "de 175 $ à 400 $ le pi², si la fondation le porte",
+            },
+            {
+              title: "Permis de DDO",
+              description: "100 $ sous 25 000 $ de travaux, puis 11 $ par 1 000 $",
+            },
+            {
+              title: "Comité d'urbanisme",
+              description: "tout agrandissement y passe, puis le conseil l'approuve",
+            },
+            {
+              title: "Délai",
+              description: "30 jours pour la Ville, une fois le dossier complet",
+            },
+          ],
+          actions: [
+            {
+              label: "Voir l'agrandissement",
+              href: "/services/renovation/agrandissement-de-maison",
+              variant: "primary",
+            },
+            {
+              label: "Permis par ville",
+              href: "/blogue/permis-agrandissement-maison",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/generated/renovation/renovation-extension-approach-01.webp",
+            alt: "Plans d'agrandissement étalés sur une table de chantier",
           },
         },
       },
@@ -165,7 +215,7 @@ export const zoneDollardDesOrmeauxPage: PageTemplateData = {
                 "On refait l'isolation et le pare-vapeur selon le code actuel, pas celui de 1975",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
-                alt: "Sous-sol aménagé en salle familiale à Dollard-des-Ormeaux",
+                alt: "Sous-sol aménagé en salle familiale",
               },
               footerCtaLabel: "Voir le sous-sol",
             },
@@ -176,7 +226,7 @@ export const zoneDollardDesOrmeauxPage: PageTemplateData = {
                 "On valide la rallonge ou le solarium sous le règlement de zonage de 2025",
               image: {
                 src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-                alt: "Agrandissement arrière d'une maison de Dollard-des-Ormeaux",
+                alt: "Agrandissement arrière d'une maison",
               },
               footerCtaLabel: "Voir l'agrandissement",
             },

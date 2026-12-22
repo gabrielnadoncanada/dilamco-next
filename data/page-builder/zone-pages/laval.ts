@@ -94,7 +94,7 @@ export const zoneLavalPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-cuisine-hero-01.webp",
-            alt: "Cuisine rénovée dans un bungalow de Chomedey",
+            alt: "Cuisine rénovée dans un bungalow",
           },
           facts: [
             {
@@ -143,7 +143,7 @@ export const zoneLavalPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-salle-jeux-01.webp",
-            alt: "Sous-sol aménagé en salle de jeux dans une maison de Vimont",
+            alt: "Sous-sol aménagé en salle de jeux dans une maison",
           },
         },
       },
@@ -193,7 +193,7 @@ export const zoneLavalPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-            alt: "Planification d'une rallonge sur un terrain de Laval",
+            alt: "Planification d'une rallonge sur un terrain",
           },
         },
       },
@@ -213,7 +213,7 @@ export const zoneLavalPage: PageTemplateData = {
                 "On ajoute une rallonge ou un étage à un bungalow de Chomedey ou de Duvernay",
               image: {
                 src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-                alt: "Agrandissement d'un bungalow à Laval",
+                alt: "Agrandissement d'un bungalow",
               },
               footerCtaLabel: "Voir l'agrandissement",
             },
@@ -224,7 +224,7 @@ export const zoneLavalPage: PageTemplateData = {
                 "On aménage une salle familiale et une chambre sous un bungalow de Vimont",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-bar-01.webp",
-                alt: "Sous-sol aménagé avec coin bar dans une maison lavalloise",
+                alt: "Sous-sol aménagé avec coin bar dans une maison",
               },
               footerCtaLabel: "Voir le service",
             },
@@ -235,7 +235,7 @@ export const zoneLavalPage: PageTemplateData = {
                 "On abat le mur d'une cuisine fermée dans un bungalow des années 1960",
               image: {
                 src: "/images/generated/spaces/space-cuisine-project-02.webp",
-                alt: "Cuisine ouverte sur la salle à manger d'un bungalow de Laval",
+                alt: "Cuisine ouverte sur la salle à manger d'un bungalow",
               },
               footerCtaLabel: "Voir la cuisine",
             },
@@ -246,7 +246,7 @@ export const zoneLavalPage: PageTemplateData = {
                 "On remet en état les sous-sols de Laval-Ouest après une crue de la rivière",
               image: {
                 src: "/images/generated/services/service-renovation-project-02.webp",
-                alt: "Reconstruction intérieure après une inondation à Laval-Ouest",
+                alt: "Reconstruction intérieure après une inondation",
               },
               footerCtaLabel: "Voir le service",
             },

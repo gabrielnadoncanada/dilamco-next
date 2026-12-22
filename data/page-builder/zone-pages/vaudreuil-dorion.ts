@@ -33,7 +33,7 @@ import { SITE } from "@/seo/schema/site";
 export const zoneVaudreuilDorionPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Agrandissement de maison à Vaudreuil-Dorion",
+    title: "Entrepreneur général et agrandissement à Vaudreuil-Dorion",
     description:
       "Agrandissement de maison à Vaudreuil-Dorion : pièce ou garage ajouté, permis déposé à la Ville. Sous-sol et cuisine aussi, par un entrepreneur général RBQ.",
     path: "/zones/vaudreuil-dorion",
@@ -85,7 +85,7 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/home/home-hero-premium-kitchen-01.webp",
-            alt: "Cuisine refaite dans une maison récente de Vaudreuil-Dorion",
+            alt: "Cuisine refaite dans une maison récente",
           },
           facts: [
             {
@@ -134,7 +134,57 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-rangement-01.webp",
-            alt: "Sous-sol fini avec rangements dans une maison de Vaudreuil-Dorion",
+            alt: "Sous-sol fini avec rangements dans une maison",
+          },
+        },
+      },
+    },
+    {
+      id: "prix-agrandissement",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Combien coûte agrandir à Vaudreuil-Dorion",
+          intro:
+            "Prix du marché du grand Montréal en 2026 et tarif du règlement 1709 de la Ville.",
+          items: [
+            {
+              title: "Rallonge d'un étage",
+              description: "de 125 000 $ à 200 000 $, de 12 x 12 à 12 x 25 pi",
+            },
+            {
+              title: "Ajout d'un étage",
+              description: "de 175 $ à 400 $ le pi², si la fondation le porte",
+            },
+            {
+              title: "Permis de Vaudreuil-Dorion",
+              description: "3,50 $ par m² de plancher ajouté, au moins 200 $",
+            },
+            {
+              title: "Exemple",
+              description: "une rallonge de 60 m² paie 210 $ de permis",
+            },
+            {
+              title: "Dépôt",
+              description: "en ligne seulement, aucun permis remis sur place",
+            },
+          ],
+          actions: [
+            {
+              label: "Voir l'agrandissement",
+              href: "/services/renovation/agrandissement-de-maison",
+              variant: "primary",
+            },
+            {
+              label: "Permis par ville",
+              href: "/blogue/permis-agrandissement-maison",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/generated/renovation/renovation-extension-approach-01.webp",
+            alt: "Plans d'agrandissement étalés sur une table de chantier",
           },
         },
       },
@@ -154,7 +204,7 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
                 "On termine le sous-sol brut livré par le promoteur du quartier",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-bibliotheque-bureau-01.webp",
-                alt: "Sous-sol converti en bureau dans une maison de Cité-des-Jeunes",
+                alt: "Sous-sol converti en bureau dans une maison",
               },
               footerCtaLabel: "Voir le service",
             },
@@ -176,7 +226,7 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
                 "On ajoute une pièce ou un garage, frais de permis compris dans le prix",
               image: {
                 src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-                alt: "Agrandissement intégré à une maison de Vaudreuil-Dorion",
+                alt: "Agrandissement intégré à une maison",
               },
               footerCtaLabel: "Voir le service",
             },

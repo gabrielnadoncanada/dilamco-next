@@ -58,7 +58,7 @@ export const zoneRiveSudPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-02.webp",
-            alt: "Full interior renovation carried out on Montreal's South Shore",
+            alt: "Full interior renovation carried out",
           },
           facts: [
             {
@@ -107,7 +107,7 @@ export const zoneRiveSudPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-            alt: "Completed addition in a South Shore municipality",
+            alt: "Completed addition",
           },
         },
       },
@@ -149,7 +149,7 @@ export const zoneRiveSudPageEn: PageTemplateData = {
                 "We restore a home after a sewer backup or water damage in Châteauguay",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-materials-01.webp",
-                alt: "Materials ready for a basement rebuild in Châteauguay",
+                alt: "Materials ready for a basement rebuild",
               },
               footerCtaLabel: "See the service",
             },

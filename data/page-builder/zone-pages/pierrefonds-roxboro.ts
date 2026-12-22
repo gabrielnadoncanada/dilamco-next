@@ -8,6 +8,10 @@
 //   sacs de sable) : https://montreal.ca/articles/crue-printaniere-pierrefonds-roxboro-4810
 // - Banque d'information 311, « Pierrefonds-Roxboro – Construction, transformation ou
 //   rénovation » : http://www1.ville.montreal.qc.ca/banque311/content/pierrefonds-roxboro-–-construction-transformation-ou-rénovation
+// Salle de bain (ajout 2026-12-22) : prix de renovation-pages/salle-de-bain.ts ;
+//   permis selon montreal.ca/demarches/renover-linterieur-dun-batiment (sans permis au
+//   même endroit, permis si dimensions, division ou usage changent) ; clapet obligatoire
+//   (règlement 11-010, cité dans blog-posts/sous-sol-inonde-pierrefonds.ts).
 // - Wikipédia, « Pierrefonds-Roxboro » (70 382 hab. en 2021, 27 km², statut bilingue,
 //   parcs-nature Bois-de-Liesse, Cap-Saint-Jacques, Anse-à-l'Orme) :
 //   https://fr.wikipedia.org/wiki/Pierrefonds-Roxboro
@@ -29,7 +33,7 @@ import { SITE } from "@/seo/schema/site";
 export const zonePierrefondsRoxboroPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Entrepreneur général à Pierrefonds-Roxboro",
+    title: "Rénovation salle de bain et sous-sol, Pierrefonds-Roxboro",
     description:
       "Salle de bain, cuisine, sous-sol, agrandissement et reconstruction après sinistre à Pierrefonds-Roxboro. Entrepreneur RBQ basé rue Larocque.",
     path: "/zones/pierrefonds-roxboro",
@@ -86,7 +90,7 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-hero-01.webp",
-            alt: "Rénovation résidentielle à Pierrefonds-Roxboro",
+            alt: "Rénovation résidentielle par un entrepreneur général",
           },
           facts: [
             {
@@ -140,7 +144,57 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
-            alt: "Sous-sol fini dans un bungalow de Pierrefonds-Roxboro",
+            alt: "Sous-sol fini dans un bungalow",
+          },
+        },
+      },
+    },
+    {
+      id: "salle-de-bain",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Rénover une salle de bain à Pierrefonds-Roxboro",
+          intro:
+            "Nos prix publiés, avant taxes, et la règle de l'arrondissement sur le permis.",
+          items: [
+            {
+              title: "Salle d'eau",
+              description: "à partir de 10 000 $, toilette et lavabo refaits",
+            },
+            {
+              title: "Salle de bain complète",
+              description: "de 15 000 $ à 35 000 $, selon la plomberie et la céramique",
+            },
+            {
+              title: "Douche de plain-pied",
+              description: "près de 35 000 $, plancher abaissé entre les poutres",
+            },
+            {
+              title: "Permis",
+              description: "aucun pour remplacer au même endroit, un si la pièce change de taille",
+            },
+            {
+              title: "Au sous-sol",
+              description: "un clapet antiretour est exigé sur chaque appareil de plomberie",
+            },
+          ],
+          actions: [
+            {
+              label: "Estimer mon budget",
+              href: "/blogue/cout-renovation-salle-de-bain",
+              variant: "primary",
+            },
+            {
+              label: "Voir la salle de bain",
+              href: "/services/renovation/salle-de-bain",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
+            alt: "Douche à l'italienne avec paroi de verre, chantier Dilamco",
           },
         },
       },
@@ -154,13 +208,24 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
           heading: "Nos services à Pierrefonds-Roxboro",
           items: [
             {
+              title: "Salle de bain",
+              href: "/services/renovation/salle-de-bain",
+              description:
+                "On refait la salle de bain du bungalow, ou on en ajoute une au sous-sol",
+              image: {
+                src: "/images/realisations/salle-de-bain-douche-pierre-claire-01.webp",
+                alt: "Douche en pierre claire avec paroi vitrée",
+              },
+              footerCtaLabel: "Voir la salle de bain",
+            },
+            {
               title: "Sous-sol",
               href: "/services/renovation/sous-sol",
               description:
                 "On valide le clapet et la pompe avant d'isoler, parce que le secteur est riverain",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-salle-jeux-01.webp",
-                alt: "Sous-sol aménagé en salle de jeux à Pierrefonds",
+                alt: "Sous-sol aménagé en salle de jeux",
               },
               footerCtaLabel: "Voir le sous-sol",
             },
@@ -171,9 +236,20 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
                 "On rebâtit après un refoulement ou une crue, avec un dossier pour l'assureur",
               image: {
                 src: "/images/generated/services/service-renovation-project-02.webp",
-                alt: "Reconstruction après un dégât d'eau à Roxboro",
+                alt: "Chantier de reconstruction après un dégât d'eau",
               },
               footerCtaLabel: "Voir le service",
+            },
+            {
+              title: "Sous-sol inondé",
+              href: "/blogue/sous-sol-inonde-pierrefonds",
+              description:
+                "Zone inondable, clapet, permis : ce qu'il faut savoir avant de rebâtir près de la rivière",
+              image: {
+                src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
+                alt: "Sous-sol remis à neuf après un dégât d'eau",
+              },
+              footerCtaLabel: "Lire le guide",
             },
             {
               title: "Cuisine",
@@ -193,7 +269,7 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
                 "On refait le toit des bungalows et des cottages, de l'entretoit aux gouttières",
               image: {
                 src: "/images/generated/renovation/renovation-toiture-hero-01.webp",
-                alt: "Bungalow de Pierrefonds avec une toiture neuve",
+                alt: "Bungalow avec une toiture neuve en bardeaux",
               },
               footerCtaLabel: "Voir la toiture",
             },

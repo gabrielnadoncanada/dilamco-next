@@ -4,7 +4,7 @@ import { SITE } from "@/seo/schema/site";
 export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "General contractor in Pierrefonds-Roxboro",
+    title: "Bathroom and basement renovation in Pierrefonds-Roxboro",
     description:
       "RBQ-licensed general contractor based on rue Larocque in Pierrefonds-Roxboro: renovations, basements, additions and post-disaster reconstruction.",
     path: "/zones/pierrefonds-roxboro",
@@ -61,7 +61,7 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-hero-01.webp",
-            alt: "Home renovation in Pierrefonds-Roxboro",
+            alt: "Home renovation by a general contractor",
           },
           facts: [
             {
@@ -115,7 +115,57 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
-            alt: "Finished basement in a Pierrefonds-Roxboro bungalow",
+            alt: "Finished basement in a bungalow",
+          },
+        },
+      },
+    },
+    {
+      id: "salle-de-bain",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Bathroom renovation in Pierrefonds-Roxboro",
+          intro:
+            "Our published prices, before tax, and the borough's rule on permits.",
+          items: [
+            {
+              title: "Powder room",
+              description: "from $10,000, toilet and sink redone",
+            },
+            {
+              title: "Full bathroom",
+              description: "$15,000 to $35,000, depending on plumbing and tile",
+            },
+            {
+              title: "Curbless shower",
+              description: "close to $35,000, floor lowered between the joists",
+            },
+            {
+              title: "Permit",
+              description: "none to replace in place, one if the room changes size",
+            },
+            {
+              title: "In the basement",
+              description: "a backwater valve is required on every plumbing fixture",
+            },
+          ],
+          actions: [
+            {
+              label: "Estimate my budget",
+              href: "/blogue/cout-renovation-salle-de-bain",
+              variant: "primary",
+            },
+            {
+              label: "See bathrooms",
+              href: "/services/renovation/salle-de-bain",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
+            alt: "Walk-in shower with a glass panel, a Dilamco project",
           },
         },
       },
@@ -129,13 +179,24 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
           heading: "Our services in Pierrefonds-Roxboro",
           items: [
             {
+              title: "Bathroom",
+              href: "/services/renovation/salle-de-bain",
+              description:
+                "We redo the bungalow's bathroom, or add one in the basement",
+              image: {
+                src: "/images/realisations/salle-de-bain-douche-pierre-claire-01.webp",
+                alt: "Light stone shower with a glass panel",
+              },
+              footerCtaLabel: "See bathrooms",
+            },
+            {
               title: "Basement",
               href: "/services/renovation/sous-sol",
               description:
                 "We check the backflow valve and the pump before insulating, because the sector is riverside",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-salle-jeux-01.webp",
-                alt: "Basement games room finished in Pierrefonds",
+                alt: "Basement finished as a games room",
               },
               footerCtaLabel: "See basements",
             },
@@ -146,9 +207,20 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
                 "We rebuild after a sewer backup or a spring flood, with a file for your insurer",
               image: {
                 src: "/images/generated/services/service-renovation-project-02.webp",
-                alt: "Rebuilding after water damage in Roxboro",
+                alt: "Rebuilding work after water damage",
               },
               footerCtaLabel: "See the service",
+            },
+            {
+              title: "Flooded basement",
+              href: "/blogue/sous-sol-inonde-pierrefonds",
+              description:
+                "Floodplain, backwater valve, permits: what to know before rebuilding near the river",
+              image: {
+                src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
+                alt: "Basement rebuilt after water damage",
+              },
+              footerCtaLabel: "Read the guide",
             },
             {
               title: "Kitchen",
@@ -168,7 +240,7 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
                 "We redo roofs on bungalows and cottages, from the attic to the gutters",
               image: {
                 src: "/images/generated/renovation/renovation-toiture-hero-01.webp",
-                alt: "Pierrefonds bungalow with a new roof",
+                alt: "Bungalow with a new shingle roof",
               },
               footerCtaLabel: "See roofing",
             },

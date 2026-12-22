@@ -4,7 +4,7 @@ import { SITE } from "@/seo/schema/site";
 export const zoneVaudreuilDorionPageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "General Contractor in Vaudreuil-Dorion — Renovation",
+    title: "Home renovation contractor in Vaudreuil-Dorion",
     description:
       "RBQ-licensed general contractor in Vaudreuil-Dorion: renovating 2000s homes, finishing basements, permits filed with the City's permits division.",
     path: "/zones/vaudreuil-dorion",
@@ -56,7 +56,7 @@ export const zoneVaudreuilDorionPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/home/home-hero-premium-kitchen-01.webp",
-            alt: "Rebuilt kitchen in a recent Vaudreuil-Dorion home",
+            alt: "Rebuilt kitchen in a recent home",
           },
           facts: [
             {
@@ -105,7 +105,57 @@ export const zoneVaudreuilDorionPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-rangement-01.webp",
-            alt: "Finished basement with storage in a Vaudreuil-Dorion home",
+            alt: "Finished basement with storage in a home",
+          },
+        },
+      },
+    },
+    {
+      id: "prix-agrandissement",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "What an addition costs in Vaudreuil-Dorion",
+          intro:
+            "Greater Montreal market prices for 2026 and the fee set by the City's by-law 1709.",
+          items: [
+            {
+              title: "One-storey extension",
+              description: "$125,000 to $200,000, from 12 x 12 to 12 x 25 ft",
+            },
+            {
+              title: "Adding a storey",
+              description: "$175 to $400 per sq. ft., if the foundation can carry it",
+            },
+            {
+              title: "Vaudreuil-Dorion permit",
+              description: "$3.50 per m² of floor added, $200 minimum",
+            },
+            {
+              title: "Example",
+              description: "a 60 m² extension pays $210 for the permit",
+            },
+            {
+              title: "Filing",
+              description: "online only, no permit handed out at the counter",
+            },
+          ],
+          actions: [
+            {
+              label: "See home additions",
+              href: "/services/renovation/agrandissement-de-maison",
+              variant: "primary",
+            },
+            {
+              label: "Permits by city",
+              href: "/blogue/permis-agrandissement-maison",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/generated/renovation/renovation-extension-approach-01.webp",
+            alt: "Addition plans spread on a job-site table",
           },
         },
       },
@@ -125,7 +175,7 @@ export const zoneVaudreuilDorionPageEn: PageTemplateData = {
                 "We finish the bare basement the builder handed over",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-bibliotheque-bureau-01.webp",
-                alt: "Basement turned into an office in a Cité-des-Jeunes home",
+                alt: "Basement turned into an office in a home",
               },
               footerCtaLabel: "See the service",
             },

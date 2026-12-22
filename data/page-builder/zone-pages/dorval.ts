@@ -83,7 +83,7 @@ export const zoneDorvalPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-cuisine-approach-01.webp",
-            alt: "Rénovation intérieure d'une maison de Dorval",
+            alt: "Rénovation intérieure d'une maison",
           },
           facts: [
             {
@@ -137,7 +137,7 @@ export const zoneDorvalPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-salle-jeux-01.webp",
-            alt: "Sous-sol aménagé dans un bungalow de Dorval",
+            alt: "Sous-sol aménagé dans un bungalow",
           },
         },
       },
@@ -168,7 +168,7 @@ export const zoneDorvalPage: PageTemplateData = {
                 "On monte le dossier présenté au conseil avant que le permis soit émis",
               image: {
                 src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-                alt: "Agrandissement résidentiel planifié à Dorval",
+                alt: "Agrandissement résidentiel planifié",
               },
               footerCtaLabel: "Voir l'agrandissement",
             },
@@ -179,7 +179,7 @@ export const zoneDorvalPage: PageTemplateData = {
                 "On mesure la hauteur libre et l'humidité dans les fondations de blocs",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
-                alt: "Sous-sol fini dans une maison de Dorval",
+                alt: "Sous-sol fini dans une maison",
               },
               footerCtaLabel: "Voir le sous-sol",
             },

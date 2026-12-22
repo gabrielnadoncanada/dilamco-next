@@ -57,7 +57,7 @@ export const zoneDorvalPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-cuisine-approach-01.webp",
-            alt: "Interior renovation of a Dorval home",
+            alt: "Interior renovation of a home",
           },
           facts: [
             {
@@ -111,7 +111,7 @@ export const zoneDorvalPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-salle-jeux-01.webp",
-            alt: "Basement finished in a Dorval bungalow",
+            alt: "Basement finished in a bungalow",
           },
         },
       },
@@ -142,7 +142,7 @@ export const zoneDorvalPageEn: PageTemplateData = {
                 "We prepare the file presented to council before the permit is issued",
               image: {
                 src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-                alt: "Residential addition planned in Dorval",
+                alt: "Residential addition planned",
               },
               footerCtaLabel: "See additions",
             },
@@ -153,7 +153,7 @@ export const zoneDorvalPageEn: PageTemplateData = {
                 "We measure the headroom and the moisture inside block foundations",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
-                alt: "Finished basement in a Dorval house",
+                alt: "Finished basement in a house",
               },
               footerCtaLabel: "See basements",
             },

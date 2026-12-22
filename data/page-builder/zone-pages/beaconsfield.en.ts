@@ -59,7 +59,7 @@ export const zoneBeaconsfieldPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/espaces-hero-overview-01.webp",
-            alt: "Renovated interior of a Beaconsfield home",
+            alt: "Renovated interior of a home",
           },
           facts: [
             {
@@ -108,7 +108,7 @@ export const zoneBeaconsfieldPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/espaces-card-cuisine-01.webp",
-            alt: "Kitchen rebuilt in a Beaconsfield home",
+            alt: "Kitchen rebuilt in a home",
           },
         },
       },
@@ -162,7 +162,7 @@ export const zoneBeaconsfieldPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-02.webp",
-            alt: "Extension under construction on a wooded Beaconsfield lot",
+            alt: "Extension under construction on a wooded lot",
           },
         },
       },
@@ -194,7 +194,7 @@ export const zoneBeaconsfieldPageEn: PageTemplateData = {
                 "We take a 1955 house back and rebuild it in a single sequence",
               image: {
                 src: "/images/generated/services/service-renovation-project-01.webp",
-                alt: "Major renovation of a Beaconsfield house",
+                alt: "Major renovation of a house",
               },
               footerCtaLabel: "See the service",
             },
@@ -205,7 +205,7 @@ export const zoneBeaconsfieldPageEn: PageTemplateData = {
                 "We place the addition around the trees the city by-law protects",
               image: {
                 src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-                alt: "Planning an addition on a wooded Beaconsfield lot",
+                alt: "Planning an addition on a wooded lot",
               },
               footerCtaLabel: "See additions",
             },
@@ -216,7 +216,7 @@ export const zoneBeaconsfieldPageEn: PageTemplateData = {
                 "We vent the exhaust outdoors rather than into the attic",
               image: {
                 src: "/images/generated/spaces/space-bath-hero-01.webp",
-                alt: "Bathroom renovated in a Beacon Hill home",
+                alt: "Bathroom renovated in a home",
               },
               footerCtaLabel: "See bathrooms",
             },
@@ -227,7 +227,7 @@ export const zoneBeaconsfieldPageEn: PageTemplateData = {
                 "In homes built from 1951 to 1963, we redo the roof and the attic together",
               image: {
                 src: "/images/generated/renovation/renovation-toiture-approach-01.webp",
-                alt: "Roof replacement in a Beaconsfield neighbourhood",
+                alt: "Roof replacement",
               },
               footerCtaLabel: "See roofing",
             },

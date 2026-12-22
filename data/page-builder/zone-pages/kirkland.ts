@@ -85,7 +85,7 @@ export const zoneKirklandPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-            alt: "Agrandissement d'une maison unifamiliale à Kirkland",
+            alt: "Agrandissement d'une maison unifamiliale",
           },
           facts: [
             { label: "Notre base", value: "Pierrefonds-Roxboro, à quinze minutes d'ici" },
@@ -131,7 +131,7 @@ export const zoneKirklandPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-            alt: "Planification d'un agrandissement sur un terrain de Kirkland",
+            alt: "Planification d'un agrandissement sur un terrain",
           },
         },
       },
@@ -181,7 +181,7 @@ export const zoneKirklandPage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-02.webp",
-            alt: "Rallonge en construction derrière une maison de Kirkland",
+            alt: "Rallonge en construction derrière une maison",
           },
         },
       },
@@ -213,7 +213,7 @@ export const zoneKirklandPage: PageTemplateData = {
                 "On ajoute une rallonge sur le côté quand les marges de recul le permettent",
               image: {
                 src: "/images/generated/services/service-renovation-project-02.webp",
-                alt: "Chantier d'agrandissement dans une rue de Kirkland",
+                alt: "Chantier d'agrandissement",
               },
               footerCtaLabel: "Voir l'agrandissement",
             },
@@ -224,9 +224,20 @@ export const zoneKirklandPage: PageTemplateData = {
                 "On refait la toiture, les fenêtres, l'entrée électrique et les salles de bain",
               image: {
                 src: "/images/generated/services/service-renovation-project-03.webp",
-                alt: "Rénovation complète d'une maison de Kirkland",
+                alt: "Rénovation complète d'une maison",
               },
               footerCtaLabel: "Voir le service",
+            },
+            {
+              title: "Salle de bain",
+              href: "/services/renovation/salle-de-bain",
+              description:
+                "On refait la salle de bain d'origine et on ajoute une douche vitrée à l'étage",
+              image: {
+                src: "/images/realisations/salle-de-bain-marbre-meuble-lavabo-flottant-01.webp",
+                alt: "Salle de bain en marbre avec meuble-lavabo flottant",
+              },
+              footerCtaLabel: "Voir la salle de bain",
             },
             {
               title: "Cuisine",
@@ -246,7 +257,7 @@ export const zoneKirklandPage: PageTemplateData = {
                 "On refait le toit et l'isolation de l'entretoit des maisons des années 1970",
               image: {
                 src: "/images/generated/renovation/renovation-toiture-hero-01.webp",
-                alt: "Toiture neuve en bardeaux sur une maison de Kirkland",
+                alt: "Toiture neuve en bardeaux sur une maison",
               },
               footerCtaLabel: "Voir la toiture",
             },
@@ -304,6 +315,10 @@ export const zoneKirklandPage: PageTemplateData = {
             {
               q: "Combien coûte de rénover une maison de Kirkland au complet ?",
               a: "Refaire la toiture, les fenêtres, l'entrée électrique et les salles de bain se compte en dizaines de milliers de dollars. Nos plus petits mandats partent vers 25 000 $.",
+            },
+            {
+              q: "Combien coûte une salle de bain à Kirkland ?",
+              a: "Une salle d'eau part de 10 000 $ et une salle de bain complète coûte de 15 000 $ à 35 000 $ avant taxes. L'écart vient surtout de la plomberie déplacée et de la céramique. Kirkland demande un permis ou un certificat pour la plupart des rénovations intérieures : nous le déposons sur le portail de la Ville.",
             },
             {
               q: "Combien coûte un permis d'agrandissement à Kirkland ?",

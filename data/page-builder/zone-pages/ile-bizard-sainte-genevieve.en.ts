@@ -59,7 +59,7 @@ export const zoneIleBizardSainteGenevievePageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-            alt: "Home addition on a single-family house in L'Île-Bizard",
+            alt: "Home addition on a single-family house",
           },
           facts: [
             {
@@ -113,7 +113,7 @@ export const zoneIleBizardSainteGenevievePageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-materials-01.webp",
-            alt: "Materials staged to rebuild a basement on Île Bizard",
+            alt: "Materials staged to rebuild a basement",
           },
         },
       },
@@ -133,7 +133,7 @@ export const zoneIleBizardSainteGenevievePageEn: PageTemplateData = {
                 "We check the drain, the backflow valve and the pump before the walls close",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-cinema-01.webp",
-                alt: "Basement finished as a home cinema on Île Bizard",
+                alt: "Basement finished as a home cinema",
               },
               footerCtaLabel: "See basements",
             },
@@ -144,7 +144,7 @@ export const zoneIleBizardSainteGenevievePageEn: PageTemplateData = {
                 "We restore the homes hit by the flood waters around Île Mercier",
               image: {
                 src: "/images/generated/services/service-renovation-project-03.webp",
-                alt: "Interior rebuild after flooding near Île Mercier",
+                alt: "Interior rebuild after flooding",
               },
               footerCtaLabel: "See the service",
             },
@@ -155,7 +155,7 @@ export const zoneIleBizardSainteGenevievePageEn: PageTemplateData = {
                 "We confirm the shoreline strip, the setbacks and the fill before drawing",
               image: {
                 src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-                alt: "Planning an addition on a riverside lot on the island",
+                alt: "Planning an addition on a riverside lot",
               },
               footerCtaLabel: "See additions",
             },

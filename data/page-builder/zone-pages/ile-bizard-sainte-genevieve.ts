@@ -91,7 +91,7 @@ export const zoneIleBizardSainteGenevievePage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-            alt: "Agrandissement d'une maison unifamiliale à L'Île-Bizard",
+            alt: "Agrandissement d'une maison unifamiliale",
           },
           facts: [
             {
@@ -145,7 +145,7 @@ export const zoneIleBizardSainteGenevievePage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-sous-sol-materials-01.webp",
-            alt: "Matériaux préparés pour reprendre un sous-sol de l'île Bizard",
+            alt: "Matériaux préparés pour reprendre un sous-sol",
           },
         },
       },
@@ -165,7 +165,7 @@ export const zoneIleBizardSainteGenevievePage: PageTemplateData = {
                 "On revoit le drain, le clapet et la pompe avant de refermer les murs",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-cinema-01.webp",
-                alt: "Sous-sol aménagé en salle de cinéma sur l'île Bizard",
+                alt: "Sous-sol aménagé en salle de cinéma",
               },
               footerCtaLabel: "Voir le sous-sol",
             },
@@ -176,7 +176,7 @@ export const zoneIleBizardSainteGenevievePage: PageTemplateData = {
                 "On remet en état les maisons touchées par la crue autour de l'île Mercier",
               image: {
                 src: "/images/generated/services/service-renovation-project-03.webp",
-                alt: "Reconstruction intérieure après une inondation sur l'île Mercier",
+                alt: "Reconstruction intérieure après une inondation",
               },
               footerCtaLabel: "Voir le service",
             },
@@ -187,7 +187,7 @@ export const zoneIleBizardSainteGenevievePage: PageTemplateData = {
                 "On vérifie la bande riveraine, les marges et les remblais avant de dessiner",
               image: {
                 src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-                alt: "Planification d'un agrandissement sur un lot riverain de l'île",
+                alt: "Planification d'un agrandissement sur un lot riverain",
               },
               footerCtaLabel: "Voir l'agrandissement",
             },

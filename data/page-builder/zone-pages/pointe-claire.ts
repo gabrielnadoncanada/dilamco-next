@@ -84,7 +84,7 @@ export const zonePointeClairePage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-bath-hero-01.webp",
-            alt: "Salle de bain rénovée dans une maison de Pointe-Claire",
+            alt: "Salle de bain rénovée dans une maison",
           },
           facts: [
             {
@@ -138,7 +138,53 @@ export const zonePointeClairePage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-03.webp",
-            alt: "Rénovation intérieure d'une maison ancienne du Village de Pointe-Claire",
+            alt: "Rénovation intérieure d'une maison ancienne",
+          },
+        },
+      },
+    },
+    {
+      id: "salle-de-bain",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Rénover une salle de bain à Pointe-Claire",
+          intro:
+            "Nos prix publiés, avant taxes, et ce qui les fait monter dans les maisons anciennes.",
+          items: [
+            {
+              title: "Salle d'eau",
+              description: "à partir de 10 000 $",
+            },
+            {
+              title: "Salle de bain complète",
+              description: "de 15 000 $ à 35 000 $, selon la plomberie et la céramique",
+            },
+            {
+              title: "Maison d'avant 1950",
+              description: "à partir de 25 000 $, plomberie et sous-plancher refaits",
+            },
+            {
+              title: "Douche de plain-pied",
+              description: "près de 35 000 $, plancher abaissé entre les poutres",
+            },
+          ],
+          actions: [
+            {
+              label: "Estimer mon budget",
+              href: "/blogue/cout-renovation-salle-de-bain",
+              variant: "primary",
+            },
+            {
+              label: "Voir la salle de bain",
+              href: "/services/renovation/salle-de-bain",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/realisations/salle-de-bain-vanite-miroir-del-quartz-01.webp",
+            alt: "Vanité en quartz et miroir éclairé, chantier Dilamco",
           },
         },
       },
@@ -188,7 +234,7 @@ export const zonePointeClairePage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-02.webp",
-            alt: "Rallonge en construction derrière une maison de Pointe-Claire",
+            alt: "Rallonge en construction derrière une maison",
           },
         },
       },
@@ -219,7 +265,7 @@ export const zonePointeClairePage: PageTemplateData = {
                 "On ajoute une rallonge en suivant les critères d'apparence du Village et des secteurs anciens",
               image: {
                 src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-                alt: "Planification d'un agrandissement pour une maison de Pointe-Claire",
+                alt: "Planification d'un agrandissement pour une maison",
               },
               footerCtaLabel: "Voir l'agrandissement",
             },
@@ -230,7 +276,7 @@ export const zonePointeClairePage: PageTemplateData = {
                 "On relève les niveaux, la fondation de pierre et la charpente avant de dessiner",
               image: {
                 src: "/images/generated/services/service-renovation-hero-01.webp",
-                alt: "Chantier de rénovation dans le Village de Pointe-Claire",
+                alt: "Chantier de rénovation",
               },
               footerCtaLabel: "Voir le service",
             },

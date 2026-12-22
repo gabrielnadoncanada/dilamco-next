@@ -57,7 +57,7 @@ export const zoneKirklandPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-            alt: "Addition to a single-family house in Kirkland",
+            alt: "Addition to a single-family house",
           },
           facts: [
             {
@@ -106,7 +106,7 @@ export const zoneKirklandPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-            alt: "Planning an addition on a Kirkland lot",
+            alt: "Planning an addition on a lot",
           },
         },
       },
@@ -156,7 +156,7 @@ export const zoneKirklandPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-02.webp",
-            alt: "Extension under construction behind a Kirkland house",
+            alt: "Extension under construction behind a house",
           },
         },
       },
@@ -188,7 +188,7 @@ export const zoneKirklandPageEn: PageTemplateData = {
                 "We add a side extension when the setbacks allow it",
               image: {
                 src: "/images/generated/services/service-renovation-project-02.webp",
-                alt: "Addition under construction on a Kirkland street",
+                alt: "Addition under construction",
               },
               footerCtaLabel: "See additions",
             },
@@ -199,9 +199,20 @@ export const zoneKirklandPageEn: PageTemplateData = {
                 "We redo the roof, the windows, the electrical panel and the bathrooms",
               image: {
                 src: "/images/generated/services/service-renovation-project-03.webp",
-                alt: "Full renovation of a Kirkland house",
+                alt: "Full renovation of a house",
               },
               footerCtaLabel: "See the service",
+            },
+            {
+              title: "Bathroom",
+              href: "/services/renovation/salle-de-bain",
+              description:
+                "We redo the original bathroom and add a glass shower upstairs",
+              image: {
+                src: "/images/realisations/salle-de-bain-marbre-meuble-lavabo-flottant-01.webp",
+                alt: "Marble bathroom with a floating vanity",
+              },
+              footerCtaLabel: "See bathrooms",
             },
             {
               title: "Kitchen",
@@ -221,7 +232,7 @@ export const zoneKirklandPageEn: PageTemplateData = {
                 "We redo the roof and attic insulation on Kirkland's 1970s homes",
               image: {
                 src: "/images/generated/renovation/renovation-toiture-hero-01.webp",
-                alt: "New shingle roof on a Kirkland house",
+                alt: "New shingle roof on a house",
               },
               footerCtaLabel: "See roofing",
             },
@@ -279,6 +290,10 @@ export const zoneKirklandPageEn: PageTemplateData = {
             {
               q: "What does renovating a whole Kirkland house cost?",
               a: "Redoing the roof, the windows, the electrical panel and the bathrooms in one sequence runs into tens of thousands of dollars. Our smallest mandates start near $25,000.",
+            },
+            {
+              q: "What does a bathroom cost in Kirkland?",
+              a: "A powder room starts at $10,000 and a full bathroom runs $15,000 to $35,000 before tax. The gap comes mostly from moving the plumbing and from the tile you pick. Kirkland asks for a permit or certificate for most interior renovations: we file it on the City's portal.",
             },
             {
               q: "What does an addition permit cost in Kirkland?",

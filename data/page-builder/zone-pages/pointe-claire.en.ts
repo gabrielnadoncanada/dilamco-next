@@ -4,7 +4,7 @@ import { SITE } from "@/seo/schema/site";
 export const zonePointeClairePageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Pointe-Claire general contractor & bathrooms",
+    title: "Bathroom remodels & general contractor in Pointe-Claire",
     description:
       "RBQ-licensed general contractor in Pointe-Claire: bathroom remodels, kitchens, basements and additions, with Village heritage permits handled.",
     path: "/zones/pointe-claire",
@@ -58,7 +58,7 @@ export const zonePointeClairePageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-bath-hero-01.webp",
-            alt: "Renovated bathroom in a Pointe-Claire home",
+            alt: "Renovated bathroom in a home",
           },
           facts: [
             {
@@ -112,7 +112,53 @@ export const zonePointeClairePageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-03.webp",
-            alt: "Interior renovation of an older home in Pointe-Claire Village",
+            alt: "Interior renovation of an older home",
+          },
+        },
+      },
+    },
+    {
+      id: "salle-de-bain",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Bathroom renovation in Pointe-Claire",
+          intro:
+            "Our published prices, before tax, and what pushes them up in older houses.",
+          items: [
+            {
+              title: "Powder room",
+              description: "from $10,000",
+            },
+            {
+              title: "Full bathroom",
+              description: "$15,000 to $35,000, depending on plumbing and tile",
+            },
+            {
+              title: "House built before 1950",
+              description: "from $25,000, plumbing and subfloor redone",
+            },
+            {
+              title: "Curbless shower",
+              description: "close to $35,000, floor lowered between the joists",
+            },
+          ],
+          actions: [
+            {
+              label: "Estimate my budget",
+              href: "/blogue/cout-renovation-salle-de-bain",
+              variant: "primary",
+            },
+            {
+              label: "See bathrooms",
+              href: "/services/renovation/salle-de-bain",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/realisations/salle-de-bain-vanite-miroir-del-quartz-01.webp",
+            alt: "Quartz vanity and lit mirror, a Dilamco project",
           },
         },
       },
@@ -162,7 +208,7 @@ export const zonePointeClairePageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/services/service-renovation-project-02.webp",
-            alt: "Extension under construction behind a Pointe-Claire house",
+            alt: "Extension under construction behind a house",
           },
         },
       },
@@ -193,7 +239,7 @@ export const zonePointeClairePageEn: PageTemplateData = {
                 "We add an extension that meets the appearance criteria of the Village and older sectors",
               image: {
                 src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-                alt: "Planning a home addition for a Pointe-Claire house",
+                alt: "Planning a home addition for a house",
               },
               footerCtaLabel: "See additions",
             },
@@ -204,7 +250,7 @@ export const zonePointeClairePageEn: PageTemplateData = {
                 "We survey the levels, the stone foundation and the framing before drawing",
               image: {
                 src: "/images/generated/services/service-renovation-hero-01.webp",
-                alt: "Renovation job site in Pointe-Claire Village",
+                alt: "Renovation job site",
               },
               footerCtaLabel: "See the service",
             },

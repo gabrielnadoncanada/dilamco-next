@@ -4,7 +4,7 @@ import { SITE } from "@/seo/schema/site";
 export const zoneDollardDesOrmeauxPageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Basement & home renovation in Dollard-des-Ormeaux",
+    title: "General contractor & basements in Dollard-des-Ormeaux",
     description:
       "Basement remodels, home renovations, kitchens, bathrooms and additions in Dollard-des-Ormeaux. RBQ-licensed, based in Pierrefonds, ten minutes away.",
     path: "/zones/dollard-des-ormeaux",
@@ -60,7 +60,7 @@ export const zoneDollardDesOrmeauxPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-cuisine-hero-01.webp",
-            alt: "Renovated kitchen in a Dollard-des-Ormeaux home",
+            alt: "Renovated kitchen in a home",
           },
           facts: [
             {
@@ -109,7 +109,57 @@ export const zoneDollardDesOrmeauxPageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/spaces/space-bath-hero-01.webp",
-            alt: "Bathroom redone in a Dollard-des-Ormeaux split-level",
+            alt: "Bathroom redone in a split-level",
+          },
+        },
+      },
+    },
+    {
+      id: "prix-agrandissement",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "What an addition costs in Dollard-des-Ormeaux",
+          intro:
+            "Greater Montreal market prices for 2026, then DDO's own fee and steps.",
+          items: [
+            {
+              title: "One-storey extension",
+              description: "$125,000 to $200,000, from 12 x 12 to 12 x 25 ft",
+            },
+            {
+              title: "Adding a storey",
+              description: "$175 to $400 per sq. ft., if the foundation can carry it",
+            },
+            {
+              title: "DDO permit",
+              description: "$100 under $25,000 of work, then $11 per $1,000",
+            },
+            {
+              title: "Planning committee",
+              description: "every addition goes before it, then council approves",
+            },
+            {
+              title: "Timeline",
+              description: "30 days for the City once the file is complete",
+            },
+          ],
+          actions: [
+            {
+              label: "See home additions",
+              href: "/services/renovation/agrandissement-de-maison",
+              variant: "primary",
+            },
+            {
+              label: "Permits by city",
+              href: "/blogue/permis-agrandissement-maison",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/generated/renovation/renovation-extension-approach-01.webp",
+            alt: "Addition plans spread on a job-site table",
           },
         },
       },
@@ -140,7 +190,7 @@ export const zoneDollardDesOrmeauxPageEn: PageTemplateData = {
                 "We redo the insulation and vapour barrier to today's code, not to 1975",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
-                alt: "Basement family room finished in Dollard-des-Ormeaux",
+                alt: "Basement family room finished",
               },
               footerCtaLabel: "See basements",
             },
@@ -151,7 +201,7 @@ export const zoneDollardDesOrmeauxPageEn: PageTemplateData = {
                 "We clear the rear addition or sunroom under the 2025 zoning by-law",
               image: {
                 src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-                alt: "Rear addition on a Dollard-des-Ormeaux house",
+                alt: "Rear addition on a house",
               },
               footerCtaLabel: "See additions",
             },
