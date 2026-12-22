@@ -49,7 +49,7 @@ export const page: PageTemplateData = {
           },
           caption: "Salle de montre à Dorval",
           badges: ["Ouest-de-l'Île", "Montréal", "Laval"],
-          heading: "Treize secteurs desservis, ville par ville",
+          heading: "Quatorze secteurs desservis, ville par ville",
           description:
             "Notre bureau est à Pierrefonds-Roxboro, rue Larocque. Nous rénovons dans l'Ouest-de-l'Île, à Montréal, à Laval, dans Vaudreuil-Soulanges et sur la Rive-Sud.",
           actions: [
@@ -110,6 +110,11 @@ export const page: PageTemplateData = {
               title: "L'Île-Bizard–Sainte-Geneviève",
               href: "/zones/ile-bizard-sainte-genevieve",
               description: "Zones inondables à vérifier avant tout",
+            },
+            {
+              title: "Ahuntsic-Cartierville",
+              href: "/zones/ahuntsic-cartierville",
+              description: "Jumelés, duplex et rues ombragées au nord de l'île",
             },
             {
               title: "Saint-Laurent",

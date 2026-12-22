@@ -152,6 +152,11 @@ export const MAIN_NAV: MenuItem[] = [
             icon: MapPin,
           },
           {
+            label: "Ahuntsic-Cartierville",
+            url: "/zones/ahuntsic-cartierville/",
+            icon: MapPin,
+          },
+          {
             label: "Saint-Laurent",
             url: "/zones/saint-laurent/",
             icon: MapPin,

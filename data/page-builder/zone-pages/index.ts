@@ -14,6 +14,7 @@ import { zoneVaudreuilDorionPage } from "./vaudreuil-dorion";
 import { zoneRiveSudPage } from "./rive-sud";
 import { zoneMontrealPage } from "./montreal";
 import { zoneSaintLazarePage } from "./saint-lazare";
+import { zoneAhuntsicCartiervillePage } from "./ahuntsic-cartierville";
 import { zonePierrefondsRoxboroPageEn } from "./pierrefonds-roxboro.en";
 import { zoneDollardDesOrmeauxPageEn } from "./dollard-des-ormeaux.en";
 import { zoneKirklandPageEn } from "./kirkland.en";
@@ -27,6 +28,7 @@ import { zoneVaudreuilDorionPageEn } from "./vaudreuil-dorion.en";
 import { zoneRiveSudPageEn } from "./rive-sud.en";
 import { zoneMontrealPageEn } from "./montreal.en";
 import { zoneSaintLazarePageEn } from "./saint-lazare.en";
+import { zoneAhuntsicCartiervillePageEn } from "./ahuntsic-cartierville.en";
 
 // Pages géo (SEO local) : une par ville desservie. Les slugs sont bornés par
 // ZONE_EN (seo/i18n-path.ts) — une assertion ci-dessous garantit la synchro.
@@ -44,6 +46,7 @@ const zonePages = {
   "rive-sud": zoneRiveSudPage,
   montreal: zoneMontrealPage,
   "saint-lazare": zoneSaintLazarePage,
+  "ahuntsic-cartierville": zoneAhuntsicCartiervillePage,
 } satisfies Record<string, PageTemplateData>;
 
 const zonePagesEn: Partial<Record<keyof typeof zonePages, PageTemplateData>> = {
@@ -60,6 +63,7 @@ const zonePagesEn: Partial<Record<keyof typeof zonePages, PageTemplateData>> = {
   "rive-sud": zoneRiveSudPageEn,
   montreal: zoneMontrealPageEn,
   "saint-lazare": zoneSaintLazarePageEn,
+  "ahuntsic-cartierville": zoneAhuntsicCartiervillePageEn,
 };
 
 export const PUBLIC_ZONE_PAGE_SLUGS = Object.keys(zonePages);

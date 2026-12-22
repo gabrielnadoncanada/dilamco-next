@@ -203,8 +203,12 @@ export const zoneMontrealPage: PageTemplateData = {
         variant: "link-cards-compact",
         props: {
           heading: "Aussi desservies autour de Montréal",
-          columns: "2",
+          columns: "3",
           items: [
+            {
+              title: "Ahuntsic-Cartierville",
+              href: "/zones/ahuntsic-cartierville",
+            },
             {
               title: "Saint-Laurent",
               href: "/zones/saint-laurent",

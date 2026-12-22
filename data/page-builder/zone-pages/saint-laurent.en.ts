@@ -175,8 +175,12 @@ export const zoneSaintLaurentPageEn: PageTemplateData = {
         variant: "link-cards-compact",
         props: {
           heading: "Also served near Saint-Laurent",
-          columns: "2",
+          columns: "3",
           items: [
+            {
+              title: "Ahuntsic-Cartierville",
+              href: "/zones/ahuntsic-cartierville",
+            },
             {
               title: "Dorval",
               href: "/zones/dorval",

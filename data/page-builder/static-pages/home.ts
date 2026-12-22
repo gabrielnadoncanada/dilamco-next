@@ -208,6 +208,7 @@ export const page: PageTemplateData = {
             { title: "Dorval", href: "/zones/dorval" },
             { title: "L'Île-Bizard–Sainte-Geneviève", href: "/zones/ile-bizard-sainte-genevieve" },
             { title: "Saint-Laurent", href: "/zones/saint-laurent" },
+            { title: "Ahuntsic-Cartierville", href: "/zones/ahuntsic-cartierville" },
             { title: "Laval", href: "/zones/laval" },
             { title: "Vaudreuil-Dorion", href: "/zones/vaudreuil-dorion" },
             { title: "Saint-Lazare", href: "/zones/saint-lazare" },

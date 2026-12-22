@@ -105,6 +105,11 @@ export const pageEn: PageTemplateData = {
               description: "Flood zones to check before anything",
             },
             {
+              title: "Ahuntsic-Cartierville",
+              href: "/zones/ahuntsic-cartierville",
+              description: "Semis, duplexes and shaded streets in the north of the island",
+            },
+            {
               title: "Saint-Laurent",
               href: "/zones/saint-laurent",
               description: "Post-war plexes and newer condos",
