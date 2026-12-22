@@ -166,7 +166,7 @@ Constat : sur « agrandissement de maison beaconsfield », l'aperçu IA de Googl
 
 ## Autres chantiers ouverts le même jour
 
-- [ ] **PostHog** : créer le compte `gabriel@dilamco.com` (région US), ajouter la clé `phc_…` dans Vercel, activer les enregistrements de session. Le courriel de confirmation n'était pas arrivé : vérifier le filtre anti-pourriel **Rackspace** (dilamco.com est chez `emailsrvr.com`).
+- [x] **PostHog** : clé posée dans Vercel le 22 déc. 2026, même projet que rcvn.ca et loranzi.com (`site` les distingue). Enregistrements de session et témoins fermés dans `instrumentation-client.ts` tant que le site n'a pas d'avis de consentement.
 - [x] **IndexNow** : `scripts/indexnow-submit.mjs` + `.github/workflows/indexnow.yml` (après chaque déploiement de production ; lançable à la main avec « toutes les URL »).
 - [x] **Origine dans le courriel de demande** : source (Google, IA, UTM, Ads, direct), page d'arrivée, 1re visite et lien PostHog dans le courriel des 3 formulaires (commit c09d23b).
 - [x] **Redirection `dilamco.com/avis`** vers le lien « Demander des avis » de la fiche Google (2026-11-24).

@@ -10,7 +10,8 @@ export function LeadAttributionInput() {
   const [value, setValue] = useState("");
 
   useEffect(() => {
-    const replay = posthog.__loaded
+    // Pas de lien dans le courriel quand la visite n'est pas enregistrée.
+    const replay = posthog.__loaded && posthog.sessionRecordingStarted()
       ? posthog.get_session_replay_url({ withTimestamp: true })
       : undefined;
     setValue(JSON.stringify(readLeadAttribution(replay)));
