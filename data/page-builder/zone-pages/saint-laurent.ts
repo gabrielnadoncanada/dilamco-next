@@ -231,6 +231,10 @@ export const zoneSaintLaurentPage: PageTemplateData = {
           heading: "Questions fréquentes à Saint-Laurent",
           items: [
             {
+              q: "Combien coûte agrandir une maison à Saint-Laurent ?",
+              a: "Aux prix du marché montréalais de 2026, une rallonge d'un étage coûte de 125 000 $ à 200 000 $ et l'ajout d'un étage de 175 $ à 400 $ le pi², si la fondation le permet. Le zonage de l'adresse dit d'abord ce qui est permis, et nous le lisons avant de chiffrer.",
+            },
+            {
               q: "Comment dépose-t-on une demande de permis à Saint-Laurent ?",
               a: "En ligne, avec un compte des services numériques de la Ville, ou au comptoir de la Division des permis et des inspections, 777, boulevard Marcel-Laurin. Nous montons le dossier et nous le suivons.",
             },

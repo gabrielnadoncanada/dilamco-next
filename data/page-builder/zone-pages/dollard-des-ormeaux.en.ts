@@ -237,6 +237,10 @@ export const zoneDollardDesOrmeauxPageEn: PageTemplateData = {
           heading: "Dollard-des-Ormeaux questions we get",
           items: [
             {
+              q: "What does finishing a basement cost in Dollard-des-Ormeaux?",
+              a: "One large open room starts around $25,000, and a full basement with a bedroom, a bathroom and storage runs $40,000 to $80,000. Drainage or foundation repairs are priced on top. We check for moisture before quoting the finish.",
+            },
+            {
               q: "Does the new 2025 zoning change my DDO project?",
               a: "It may. Setbacks, heights and where the building sits were revised when the by-law came into force on 16 May 2025. We read your zone sheet before anything gets drawn.",
             },

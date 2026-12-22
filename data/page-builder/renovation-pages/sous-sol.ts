@@ -253,6 +253,10 @@ export const renovationSousSolPage: PageTemplateData = {
           heading: "Questions sur la finition de sous-sol",
           items: [
             {
+              q: "Combien coûte finir un sous-sol ?",
+              a: "Une grande pièce ouverte, sans chambre ni salle de bain, part de 25 000 $. Un sous-sol complet avec chambre, salle de bain et rangement se chiffre de 40 000 $ à 80 000 $. Les réparations de drain ou de fondation s'ajoutent, et on les fait avant de fermer les murs.",
+            },
+            {
               q: "Mon sous-sol prend l'eau, peut-on le finir quand même ?",
               a: "Pas avant d'avoir arrêté l'eau : une fissure, un drain bouché, un terrain qui verse vers la maison ou une pompe qui ne fonctionne plus. Finir par-dessus, c'est tout recommencer.",
             },

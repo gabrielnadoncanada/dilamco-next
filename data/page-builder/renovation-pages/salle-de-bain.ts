@@ -265,6 +265,10 @@ export const renovationSalleDeBainPage: PageTemplateData = {
           heading: "Questions sur la rénovation de salle de bain",
           items: [
             {
+              q: "Combien coûte une rénovation de salle de bain ?",
+              a: "Une salle de bain complète coûte de 15 000 $ à 35 000 $ avant taxes, avec membrane d'étanchéité, plomberie, ventilation, céramique et vanité. Une salle d'eau sans douche part de 10 000 $. Une douche de plain-pied, plancher abaissé et verre sur mesure, approche 35 000 $.",
+            },
+            {
               q: "C'est quoi, une membrane d'étanchéité ?",
               a: "C'est une couche posée sous la céramique, remontée sur les murs de la douche et collée au drain. Elle arrête l'eau avant qu'elle atteigne le bois de la maison.",
             },

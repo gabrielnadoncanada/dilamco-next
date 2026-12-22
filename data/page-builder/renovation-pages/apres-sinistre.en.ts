@@ -322,6 +322,10 @@ export const renovationApresSinistrePageEn: PageTemplateData = {
           heading: "Questions about rebuilding after a loss",
           items: [
             {
+              q: "How much does rebuilding a basement after water damage cost?",
+              a: "Our 2026 quotes in the West Island ranged from $35,000 to $85,000 before taxes for 350 to 1,100 sq. ft., depending on finishes. If the water reached an electric furnace, add $12,000 to $21,000. A large basement with a bathroom and a rebuilt staircase goes past $100,000.",
+            },
+            {
               q: "Do you handle pumping and drying?",
               a: "No. Emergency work, pumping and decontamination go to specialized firms, often sent by the insurer. We take over once the place is dry.",
             },

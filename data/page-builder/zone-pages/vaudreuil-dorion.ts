@@ -324,6 +324,10 @@ export const zoneVaudreuilDorionPage: PageTemplateData = {
           heading: "Questions fréquentes à Vaudreuil-Dorion",
           items: [
             {
+              q: "Combien coûte agrandir une maison à Vaudreuil-Dorion ?",
+              a: "Pour une rallonge d'un étage de 12 x 12 à 12 x 25 pi sur fondation, comptez de 125 000 $ à 200 000 $, selon les prix du marché montréalais de 2026. Ajouter un étage complet se calcule plutôt au pied carré. Le prix ferme est écrit après la visite.",
+            },
+            {
               q: "Comment obtient-on un permis à Vaudreuil-Dorion ?",
               a: "Par la Division permis et inspections. La Ville recommande la demande en ligne, qui affiche la liste des documents exigés. Aucun permis n'est remis sur place et la facture se paie avant la délivrance.",
             },

@@ -210,6 +210,10 @@ export const zoneSaintLaurentPageEn: PageTemplateData = {
           heading: "Saint-Laurent questions we get",
           items: [
             {
+              q: "What does a home addition cost in Saint-Laurent?",
+              a: "At 2026 Montreal-area market prices, a one-storey extension costs $125,000 to $200,000, and adding a storey $175 to $400 per sq. ft. if the foundation allows it. The zoning of your address decides first what is allowed, and we read it before pricing.",
+            },
+            {
               q: "How do you file a permit application in Saint-Laurent?",
               a: "Online, with a City digital services account, or at the counter of the permits and inspections division, 777 Marcel-Laurin Boulevard. We build the file and we follow it through.",
             },

@@ -335,6 +335,10 @@ export const renovationApresSinistrePage: PageTemplateData = {
           heading: "Questions sur la reconstruction après sinistre",
           items: [
             {
+              q: "Combien coûte reconstruire un sous-sol après un dégât d'eau ?",
+              a: "Nos soumissions de 2026 dans l'Ouest-de-l'Île allaient de 35 000 $ à 85 000 $ avant taxes pour 350 à 1 100 pi², selon les finis. Si l'eau a atteint la fournaise électrique, ajoutez de 12 000 $ à 21 000 $. Un grand sous-sol avec salle de bain et escalier refait dépasse 100 000 $.",
+            },
+            {
               q: "Faites-vous le pompage et l'assèchement ?",
               a: "Non. L'urgence, le pompage et la décontamination reviennent à des firmes spécialisées, souvent envoyées par l'assureur. On prend la suite quand les lieux sont secs.",
             },

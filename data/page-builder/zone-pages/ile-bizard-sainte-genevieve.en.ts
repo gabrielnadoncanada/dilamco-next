@@ -251,6 +251,10 @@ export const zoneIleBizardSainteGenevievePageEn: PageTemplateData = {
           heading: "Questions we hear on the island",
           items: [
             {
+              q: "What does a home addition cost on Île Bizard?",
+              a: "A one-storey extension on a foundation runs $125,000 to $200,000, and a two-storey one $150,000 to $260,000, at 2026 market prices for the area. In a flood zone, we first confirm the addition is allowed at your address.",
+            },
+            {
               q: "Where do you file a permit application on Île Bizard?",
               a: "At the permit counter, 15795 Gouin Boulevard West, or with the urban planning, permits and inspections division at 406 Montée de l'Église, 514 620-6607. We prepare and file the application.",
             },

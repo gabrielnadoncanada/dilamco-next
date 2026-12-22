@@ -283,6 +283,10 @@ export const zoneIleBizardSainteGenevievePage: PageTemplateData = {
           heading: "Questions fréquentes sur l'île",
           items: [
             {
+              q: "Combien coûte un agrandissement de maison sur l'île Bizard ?",
+              a: "Une rallonge d'un étage revient de 125 000 $ à 200 000 $ sur fondation, et une rallonge de deux étages de 150 000 $ à 260 000 $, aux prix du marché de 2026 dans la région. En zone inondable, nous validons d'abord si l'agrandissement est permis à votre adresse.",
+            },
+            {
               q: "Où dépose-t-on une demande de permis sur l'île Bizard ?",
               a: "Au comptoir des permis du 15795, boulevard Gouin Ouest, ou à la Division de l'urbanisme, des permis et des inspections, 406, montée de l'Église, 514 620-6607. Nous montons le dossier et nous le déposons.",
             },

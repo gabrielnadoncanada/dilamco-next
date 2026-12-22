@@ -295,6 +295,10 @@ export const zoneVaudreuilDorionPageEn: PageTemplateData = {
           heading: "Vaudreuil-Dorion questions we get",
           items: [
             {
+              q: "What does a home addition cost in Vaudreuil-Dorion?",
+              a: "For a one-storey extension of 12 x 12 to 12 x 25 ft on a foundation, plan on $125,000 to $200,000, based on Montreal-area market prices in 2026. Adding a full storey is priced by the square foot instead. The firm price is written after the visit.",
+            },
+            {
               q: "How do you obtain a permit in Vaudreuil-Dorion?",
               a: "Through the permits and inspections division. The City recommends applying online, where the required document list is shown. No permit is handed over on the spot and the invoice is paid before release.",
             },

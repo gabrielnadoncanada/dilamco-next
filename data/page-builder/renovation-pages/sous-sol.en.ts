@@ -253,6 +253,10 @@ export const renovationSousSolPageEn: PageTemplateData = {
           heading: "Questions about basement finishing",
           items: [
             {
+              q: "How much does it cost to finish a basement?",
+              a: "One large open room, with no bedroom or bathroom, starts at $25,000. A full basement with a bedroom, a bathroom and storage runs $40,000 to $80,000. Drain or foundation repairs come on top, and we do them before the walls are closed.",
+            },
+            {
               q: "My basement takes on water, can it still be finished?",
               a: "Not before the water is stopped: a crack, a blocked weeping tile, ground sloping toward the house or a pump that no longer works. Finishing over it means starting again.",
             },

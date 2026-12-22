@@ -5,7 +5,7 @@ import { SITE } from "@/seo/schema/site";
 export const renovationPortesFenetresPageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Window and door replacement in the West Island",
+    title: "Window and door installation, West Island and Montreal",
     description:
       "Window, patio door, entry door and basement egress window replacement. Measuring, sealed installation, permits and trim by an RBQ contractor.",
     path: "/services/renovation/portes-et-fenetres",

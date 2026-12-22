@@ -265,6 +265,10 @@ export const renovationSalleDeBainPageEn: PageTemplateData = {
           heading: "Questions about bathroom renovation",
           items: [
             {
+              q: "How much does a bathroom renovation cost?",
+              a: "A full bathroom costs $15,000 to $35,000 before taxes, with waterproofing membrane, plumbing, ventilation, tile and vanity. A powder room with no shower starts at $10,000. A curbless shower, with a lowered floor and custom glass, comes close to $35,000.",
+            },
+            {
               q: "What is a waterproofing membrane?",
               a: "It is a layer set under the tile, carried up the shower walls and sealed to the drain. It stops water before it reaches the wood of the house.",
             },

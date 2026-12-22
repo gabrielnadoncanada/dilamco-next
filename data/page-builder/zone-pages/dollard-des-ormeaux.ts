@@ -262,6 +262,10 @@ export const zoneDollardDesOrmeauxPage: PageTemplateData = {
           heading: "Questions fréquentes à Dollard-des-Ormeaux",
           items: [
             {
+              q: "Combien coûte agrandir une maison à Dollard-des-Ormeaux ?",
+              a: "Sur un bungalow ou un split-level de DDO, une rallonge d'un étage de 12 x 12 à 12 x 25 pi se situe entre 125 000 $ et 200 000 $ aux prix du marché de 2026, et entre 150 000 $ et 260 000 $ sur deux étages. Le permis et l'avis du comité d'urbanisme sont détaillés plus bas.",
+            },
+            {
               q: "Le nouveau zonage de 2025 change-t-il mon projet à DDO ?",
               a: "Peut-être. Les marges, les hauteurs et la position du bâtiment ont été revues quand le règlement est entré en vigueur, le 16 mai 2025. Nous lisons la fiche de votre zone avant de faire dessiner quoi que ce soit.",
             },

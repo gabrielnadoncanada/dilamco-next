@@ -309,6 +309,10 @@ export const zonePierrefondsRoxboroPage: PageTemplateData = {
           heading: "Questions fréquentes à Pierrefonds-Roxboro",
           items: [
             {
+              q: "Combien coûte une salle de bain à Pierrefonds-Roxboro ?",
+              a: "Avec douche, bain et vanité, une salle de bain refaite au complet se chiffre de 15 000 $ à 35 000 $ avant taxes. Pour une simple salle d'eau, prévoyez au moins 10 000 $, et près de 35 000 $ pour une douche de plain-pied. Déplacer la plomberie fait monter le total.",
+            },
+            {
               q: "Où obtient-on un permis de rénovation à Pierrefonds-Roxboro ?",
               a: "Au comptoir des permis de l'arrondissement, 13665, boulevard de Pierrefonds. Les plans partent par courriel et la signature se prend sur rendez-vous. Nous montons le dossier et nous suivons son avancement.",
             },

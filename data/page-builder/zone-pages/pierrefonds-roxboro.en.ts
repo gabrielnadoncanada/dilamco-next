@@ -280,6 +280,10 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
           heading: "Pierrefonds-Roxboro questions we get",
           items: [
             {
+              q: "What does a bathroom remodel cost in Pierrefonds-Roxboro?",
+              a: "With a shower, a tub and a vanity, a full bathroom remodel runs $15,000 to $35,000 before taxes. A simple powder room starts at about $10,000, and a curbless walk-in shower comes close to $35,000. Moving the plumbing raises the total.",
+            },
+            {
               q: "Where do I get a renovation permit in Pierrefonds-Roxboro?",
               a: "At the borough permit counter, 13665 boulevard de Pierrefonds. Drawings go in by email and the signature is booked by appointment. We assemble the file and we follow its progress.",
             },

@@ -16,7 +16,7 @@ export const post: BlogPost = {
   category: "sinistre",
   publishedAt: "2026-10-08",
   title: "Flooded basement: the steps, from drying out to rebuilding",
-  metaTitle: "Rebuilding a basement after water damage: the steps",
+  metaTitle: "Basement water damage: what to do, step by step",
   description:
     "Rebuilding after basement water damage: what to do in the first hours, who dries it out, what to throw away, how to find the cause and avoid a repeat.",
   excerpt:

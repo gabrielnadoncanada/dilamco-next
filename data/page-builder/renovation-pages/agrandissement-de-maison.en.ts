@@ -7,7 +7,7 @@ import { SITE } from "@/seo/schema/site";
 export const agrandissementMaisonPageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Home addition in the West Island and Montreal",
+    title: "Home additions and house extensions, Montreal & West Island",
     description:
       "Home addition in Montreal's West Island: $125,000 to $200,000 for a one-storey extension in 2026. We handle the drawings and the permit.",
     path: "/services/renovation/agrandissement-de-maison",
