@@ -209,6 +209,40 @@ export const renovationToiturePage: PageTemplateData = {
       },
     },
     {
+      id: "guides-rcvn",
+      content: {
+        type: "grid",
+        variant: "link-cards-compact",
+        props: {
+          heading: "Guides de toiture de RCVN",
+          intro: "RCVN est une autre entreprise, un couvreur de la Rive-Nord et de la Rive-Sud.",
+          columns: "2",
+          items: [
+            {
+              title: "Barrage de glace : causes et solutions",
+              href: "https://rcvn.ca/guides/barrage-de-glace",
+              description: "Quoi faire quand la glace est déjà là.",
+            },
+            {
+              title: "Ventilation de toiture et d'entretoit",
+              href: "https://rcvn.ca/guides/ventilation-toiture",
+              description: "Le ratio du Code, les entrées et les sorties d'air.",
+            },
+            {
+              title: "Durée de vie d'une toiture en bardeaux",
+              href: "https://rcvn.ca/guides/duree-de-vie-toiture-bardeau",
+              description: "Trois pattes ou architectural, et les signes d'usure.",
+            },
+            {
+              title: "Prix d'une toiture en bardeaux au Québec",
+              href: "https://rcvn.ca/guides/prix-refaire-toiture",
+              description: "Calculateur de surface et prix publiés.",
+            },
+          ],
+        },
+      },
+    },
+    {
       id: "faq",
       content: {
         type: "faq",

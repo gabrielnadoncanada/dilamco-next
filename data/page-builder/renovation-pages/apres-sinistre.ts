@@ -319,6 +319,16 @@ export const renovationApresSinistrePage: PageTemplateData = {
               description: "Contactez directement l’autre entreprise. Vos coordonnées ne lui sont pas transmises automatiquement."
             },
             {
+              title: "Toit qui coule : les gestes à poser",
+              href: "https://rcvn.ca/guides/toit-qui-coule",
+              description: "Le guide de RCVN, même en hiver."
+            },
+            {
+              title: "Glace au bord du toit",
+              href: "https://rcvn.ca/guides/barrage-de-glace",
+              description: "Comment l’eau passe sous les bardeaux."
+            },
+            {
               title: "Reconstruction du sous-sol après un dégât d’eau",
               href: "/blogue/sous-sol-apres-degat-eau"
             }

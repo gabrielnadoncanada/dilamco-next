@@ -306,6 +306,16 @@ export const renovationApresSinistrePageEn: PageTemplateData = {
               description: "Contact the other company directly. Your details are never forwarded automatically."
             },
             {
+              title: "Leaking roof: what to do first",
+              href: "https://rcvn.ca/en/guides/leaking-roof",
+              description: "RCVN's guide, winter included."
+            },
+            {
+              title: "Ice at the roof edge",
+              href: "https://rcvn.ca/en/guides/ice-dams",
+              description: "How water gets under the shingles."
+            },
+            {
               title: "Rebuilding a flooded basement",
               href: "/blogue/sous-sol-apres-degat-eau"
             }

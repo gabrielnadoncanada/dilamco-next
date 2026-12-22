@@ -209,6 +209,40 @@ export const renovationToiturePageEn: PageTemplateData = {
       },
     },
     {
+      id: "guides-rcvn",
+      content: {
+        type: "grid",
+        variant: "link-cards-compact",
+        props: {
+          heading: "Roofing guides from RCVN",
+          intro: "RCVN is a separate company, a roofer on the North Shore and South Shore.",
+          columns: "2",
+          items: [
+            {
+              title: "Ice dams: causes and solutions",
+              href: "https://rcvn.ca/en/guides/ice-dams",
+              description: "What to do when the ice is already there.",
+            },
+            {
+              title: "Roof and attic ventilation",
+              href: "https://rcvn.ca/en/guides/roof-ventilation",
+              description: "The Code ratio, air intake and exhaust.",
+            },
+            {
+              title: "How long a shingle roof lasts",
+              href: "https://rcvn.ca/en/guides/asphalt-shingle-roof-lifespan",
+              description: "Three-tab or architectural, and the signs of wear.",
+            },
+            {
+              title: "Shingle roof prices in Quebec",
+              href: "https://rcvn.ca/en/guides/roof-replacement-cost",
+              description: "Roof area calculator and published prices.",
+            },
+          ],
+        },
+      },
+    },
+    {
       id: "faq",
       content: {
         type: "faq",
