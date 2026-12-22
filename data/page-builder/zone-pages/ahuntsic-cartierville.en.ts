@@ -59,7 +59,7 @@ export const zoneAhuntsicCartiervillePageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-            alt: "Living room extended toward the yard and open to the kitchen of a brick house",
+            alt: "Illustration of a living room extended toward the yard and open to the kitchen",
           },
           facts: [
             {
@@ -113,7 +113,7 @@ export const zoneAhuntsicCartiervillePageEn: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-            alt: "Plans, samples and a scale model of a glazed extension behind a house",
+            alt: "Illustration of plans and a scale model of a glazed extension",
           },
         },
       },
@@ -165,7 +165,7 @@ export const zoneAhuntsicCartiervillePageEn: PageTemplateData = {
         type: "grid",
         variant: "image-cards-slider",
         props: {
-          heading: "Our work in Ahuntsic-Cartierville",
+          heading: "Services offered in Ahuntsic-Cartierville",
           items: [
             {
               title: "Extension or added storey",
@@ -174,7 +174,7 @@ export const zoneAhuntsicCartiervillePageEn: PageTemplateData = {
                 "A large kitchen on the yard side, or bedrooms on top of a bungalow",
               image: {
                 src: "/images/generated/services/service-renovation-project-03.webp",
-                alt: "Large oak kitchen with an island and windows on the yard",
+                alt: "Illustration of a large oak kitchen with an island",
               },
               footerCtaLabel: "See prices",
             },
@@ -185,7 +185,7 @@ export const zoneAhuntsicCartiervillePageEn: PageTemplateData = {
                 "Best redone while the excavator is there to dig for the extension",
               image: {
                 src: "/images/generated/renovation/renovation-drain-fondation-hero-01.webp",
-                alt: "Mini excavator beside the exposed foundation of a brick house",
+                alt: "Illustration of an exposed foundation with a mini excavator",
               },
               footerCtaLabel: "See drain work",
             },
@@ -196,7 +196,7 @@ export const zoneAhuntsicCartiervillePageEn: PageTemplateData = {
                 "One more room without touching the lot, if the ceiling height allows it",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
-                alt: "Finished basement used as a family room",
+                alt: "Illustration of a basement finished as a family room",
               },
               footerCtaLabel: "See basements",
             },

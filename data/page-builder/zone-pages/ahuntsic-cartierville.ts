@@ -95,7 +95,7 @@ export const zoneAhuntsicCartiervillePage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-hero-01.webp",
-            alt: "Séjour agrandi vers la cour, ouvert sur la cuisine d'une maison de brique",
+            alt: "Illustration d'un séjour agrandi vers la cour et ouvert sur la cuisine",
           },
           facts: [
             {
@@ -149,7 +149,7 @@ export const zoneAhuntsicCartiervillePage: PageTemplateData = {
           ],
           image: {
             src: "/images/generated/renovation/renovation-extension-approach-01.webp",
-            alt: "Plans, échantillons et maquette d'une rallonge vitrée à l'arrière d'une maison",
+            alt: "Illustration de plans et d'une maquette de rallonge vitrée",
           },
         },
       },
@@ -201,7 +201,7 @@ export const zoneAhuntsicCartiervillePage: PageTemplateData = {
         type: "grid",
         variant: "image-cards-slider",
         props: {
-          heading: "Nos travaux à Ahuntsic-Cartierville",
+          heading: "Travaux offerts à Ahuntsic-Cartierville",
           items: [
             {
               title: "Rallonge ou étage",
@@ -210,7 +210,7 @@ export const zoneAhuntsicCartiervillePage: PageTemplateData = {
                 "Une grande cuisine côté cour, ou des chambres au-dessus d'un bungalow",
               image: {
                 src: "/images/generated/services/service-renovation-project-03.webp",
-                alt: "Grande cuisine en chêne avec îlot et fenêtres sur la cour",
+                alt: "Illustration d'une grande cuisine en chêne avec îlot",
               },
               footerCtaLabel: "Voir les prix",
             },
@@ -221,7 +221,7 @@ export const zoneAhuntsicCartiervillePage: PageTemplateData = {
                 "À refaire pendant que la pelle est là pour creuser la rallonge",
               image: {
                 src: "/images/generated/renovation/renovation-drain-fondation-hero-01.webp",
-                alt: "Mini-pelle devant la fondation dégagée d'une maison de brique",
+                alt: "Illustration d'une fondation dégagée avec une mini-pelle",
               },
               footerCtaLabel: "Voir le drain",
             },
@@ -232,7 +232,7 @@ export const zoneAhuntsicCartiervillePage: PageTemplateData = {
                 "Une pièce de plus sans toucher au terrain, si la hauteur le permet",
               image: {
                 src: "/images/generated/spaces/space-sous-sol-hero-01.webp",
-                alt: "Sous-sol fini en salle familiale",
+                alt: "Illustration d'un sous-sol fini en salle familiale",
               },
               footerCtaLabel: "Voir le sous-sol",
             },
