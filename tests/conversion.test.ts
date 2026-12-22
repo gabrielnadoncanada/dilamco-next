@@ -18,8 +18,8 @@ it("reconcilie les deux devis de cuisine", () => {
   expect(difference).toBe(19975);
   expect(floorDifference).toBe(7800);
 });
-it("a quatre traductions uniques de chantiers", () => {
-  expect(new Set(Object.values(CASE_EN)).size).toBe(4);
+it("a une traduction unique par chantier", () => {
+  expect(new Set(Object.values(CASE_EN)).size).toBe(Object.keys(CASE_EN).length);
   for (const [fr, en] of Object.entries(CASE_EN))
     expect(localizePath("/chantiers/" + fr, "en")).toBe("/en/case-studies/" + en);
 });
