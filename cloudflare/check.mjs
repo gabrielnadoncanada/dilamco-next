@@ -34,6 +34,8 @@ const normal = (name, value, base) => {
   if (!value) return "";
   if (name === "location") return value.replace(base, "");
   if (name === "content-type") return value.toLowerCase().replace("; ", ";");
+  // `next start` répète parfois cet en-tête.
+  if (name === "x-nextjs-prerender") return value.split(", ")[0];
   if (name === "vary") return [...new Set(value.toLowerCase().split(/,\s*/))].filter((v) => v !== "accept-encoding").sort().join();
   return value;
 };
