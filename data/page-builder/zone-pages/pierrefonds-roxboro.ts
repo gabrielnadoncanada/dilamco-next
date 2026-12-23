@@ -37,7 +37,7 @@ import { SITE } from "@/seo/schema/site";
 export const zonePierrefondsRoxboroPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Rénovation salle de bain et sous-sol, Pierrefonds-Roxboro",
+    title: "Rénovation salle de bain, cuisine, sous-sol à Pierrefonds",
     description:
       "Salle de bain, cuisine, sous-sol, agrandissement et reconstruction après sinistre à Pierrefonds-Roxboro. Entrepreneur RBQ basé rue Larocque.",
     path: "/zones/pierrefonds-roxboro",

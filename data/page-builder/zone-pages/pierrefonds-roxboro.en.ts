@@ -4,7 +4,7 @@ import { SITE } from "@/seo/schema/site";
 export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Bathroom and basement renovation in Pierrefonds-Roxboro",
+    title: "Bathroom, kitchen & basement renovation, Pierrefonds-Roxboro",
     description:
       "RBQ-licensed general contractor based on rue Larocque in Pierrefonds-Roxboro: renovations, basements, additions and post-disaster reconstruction.",
     path: "/zones/pierrefonds-roxboro",
