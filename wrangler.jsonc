@@ -22,5 +22,6 @@
     "RESEND_CONTACT_TO_EMAIL": "ventes@dilamco.com"
   },
   "observability": { "enabled": true },
-  "workers_dev": true
+  "workers_dev": true,
+  "preview_urls": false
 }

@@ -40,6 +40,7 @@ const normal = (name, value, base) => {
   return value;
 };
 let failures = 0;
+const kinds = new Map();
 let total = 0;
 async function compare(path, init = {}, { body = true } = {}) {
   total++;
@@ -53,7 +54,13 @@ async function compare(path, init = {}, { body = true } = {}) {
   if (a.status !== b.status) diff.push(`statut ${a.status} → ${b.status}`);
   for (const n of NAMES) if (a.headers[n] !== b.headers[n]) diff.push(`${n} « ${a.headers[n].slice(0, 90)} » → « ${b.headers[n].slice(0, 90)} »`);
   if (body && a.text !== b.text) diff.push(`contenu différent (${a.text.length} → ${b.text.length})`);
-  if (diff.length && ++failures <= 60) console.log(`≠ ${init.method ?? "GET"} ${path} ${JSON.stringify(init.headers ?? {})}\n    ${diff.join("\n    ")}`);
+  if (diff.length) {
+    failures++;
+    // Une ligne par sorte de différence, avec trois exemples.
+    const kind = diff.map((d) => (d.startsWith("location ") ? "location" : d.replace(/\(\d+ → \d+\)/, ""))).join(" | ");
+    const example = `${init.method ?? "GET"} ${path} ${JSON.stringify(init.headers ?? {})}\n      ${diff.join("\n      ")}`;
+    kinds.set(kind, [...(kinds.get(kind) ?? []), example]);
+  }
 }
 const each = async (list, fn, size = 8) => {
   for (let i = 0; i < list.length; i += size) await Promise.all(list.slice(i, i + size).map(fn));
@@ -82,6 +89,7 @@ try {
     await compare(`/api/lead/${p}`, { method: "POST", body: form() });
     await compare(`/api/lead/${p}`, { method: "POST", body: "x", headers: { "Content-Type": "text/plain" } });
   }
+  for (const list of kinds.values()) console.log(`≠ ${list.length} fois :\n    ${list.slice(0, 3).join("\n    ")}`);
   console.log(`${total} requêtes comparées, ${failures} différences`);
 } finally {
   for (const s of servers) try { process.kill(-s.pid); } catch {}

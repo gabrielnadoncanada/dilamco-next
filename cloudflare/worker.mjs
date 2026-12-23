@@ -123,6 +123,7 @@ async function servePage(request, url, target, env) {
     const segment = request.headers.get("next-router-segment-prefetch");
     if (segment) {
       headers.set("x-nextjs-postponed", "2");
+      headers.delete("x-nextjs-stale-time");
       const file = await asset(request, `${path}.segments/${segmentFile(segment)}`, env);
       if (file.status === 404) return new Response(null, { status: 204, headers });
       return reply(file, headers);
