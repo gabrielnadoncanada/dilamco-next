@@ -1,10 +1,11 @@
 name: IndexNow
 
-# Après chaque déploiement de production réussi (statut publié par Vercel),
-# signale à Bing & co les pages modifiées. Lançable à la main pour tout
-# resoumettre.
+# Après chaque push sur master, on attend que Cloudflare ait mis la nouvelle
+# version en ligne, puis on signale à Bing & co les pages modifiées. Lançable à
+# la main pour tout resoumettre.
 on:
-  deployment_status:
+  push:
+    branches: [master]
   workflow_dispatch:
     inputs:
       all:
@@ -14,14 +15,13 @@ on:
 
 jobs:
   submit:
-    if: >-
-      github.event_name == 'workflow_dispatch' ||
-      (github.event.deployment_status.state == 'success' &&
-       github.event.deployment.environment == 'Production')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Attendre la mise en ligne Cloudflare (build ~3-4 min)
+        if: github.event_name == 'push'
+        run: sleep 300
       - run: node scripts/indexnow-submit.mjs ${{ inputs.all && '--all' || '' }}
