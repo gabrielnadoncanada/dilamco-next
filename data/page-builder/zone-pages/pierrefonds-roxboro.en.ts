@@ -6,7 +6,7 @@ export const zonePierrefondsRoxboroPageEn: PageTemplateData = {
   metadata: {
     title: "Bathroom, kitchen & basement renovation, Pierrefonds-Roxboro",
     description:
-      "RBQ-licensed general contractor based on rue Larocque in Pierrefonds-Roxboro: renovations, basements, additions and post-disaster reconstruction.",
+      "RBQ-licensed general contractor based on rue Larocque in Pierrefonds-Roxboro: bathrooms, kitchens, basements, additions and post-disaster rebuilds.",
     path: "/zones/pierrefonds-roxboro",
     ogAlt: "Home renovation in Pierrefonds-Roxboro by Dilamco",
   },
