@@ -21,3 +21,7 @@ Chaque push sur `master` lance ces étapes chez Cloudflare (Workers & Pages > le
 - Les redirections de `next.config.ts` ne peuvent avoir qu'une condition `has` de type `host`.
 - `RESEND_API_KEY` est un secret du Worker (Settings > Variables and Secrets). Les adresses
   d'envoi et de réception sont dans `wrangler.jsonc`.
+- Si un courriel de formulaire ne peut pas partir (clé absente ou refusée, Resend en panne),
+  la demande est gardée au complet dans l'espace KV `COURRIELS`, puis renvoyée par le cron du
+  Worker toutes les 15 minutes dès que ça remarche. `node cloudflare/check-forms.mjs` le vérifie
+  sans rien envoyer.

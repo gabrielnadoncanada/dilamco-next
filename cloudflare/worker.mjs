@@ -6,6 +6,7 @@
 import { NextRequest } from "next/server";
 import middleware, { config } from "../middleware";
 import data from "../.next/cloudflare/data.json";
+import { NO_KEY, resendKept } from "./resend.mjs";
 import { api, dynamicPages } from "./site.mjs";
 
 const matcher = new RegExp(`^${config.matcher[0]}$`);
@@ -40,6 +41,10 @@ const worker = {
     // Adresse d'essai *.workers.dev : jamais dans Google.
     if (url.hostname.endsWith(".workers.dev")) response.headers.set("X-Robots-Tag", "noindex, nofollow");
     return response;
+  },
+  // Renvoie les demandes gardées pendant une panne de courriel : voir resend.mjs.
+  scheduled() {
+    return resendKept();
   },
 };
 export default worker;
@@ -182,6 +187,8 @@ async function callApi(request, pathname, env) {
   if (Number(request.headers.get("content-length") ?? 0) > MAX_FORM_BYTES) {
     return new Response(null, { status: 413 });
   }
+  // Sans clé, les formulaires refuseraient la demande : resend.mjs la garde.
+  process.env.RESEND_API_KEY ||= NO_KEY;
   return handler(request);
 }
 

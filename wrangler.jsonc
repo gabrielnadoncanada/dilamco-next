@@ -21,6 +21,9 @@
     "RESEND_FROM_EMAIL": "Dilamco <noreply@dilamco.com>",
     "RESEND_CONTACT_TO_EMAIL": "ventes@dilamco.com"
   },
+  // Demandes gardées quand un courriel ne part pas, renvoyées par le cron (resend.mjs).
+  "kv_namespaces": [{ "binding": "COURRIELS", "id": "b4aa90bcdd7a4d60953e9675060c62f8" }],
+  "triggers": { "crons": ["*/15 * * * *"] },
   "observability": { "enabled": true },
   "workers_dev": true,
   "preview_urls": false
