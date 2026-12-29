@@ -107,3 +107,27 @@ export async function resendKept() {
     } else if (canRetry(error.statusCode)) return;
   }
 }
+
+/**
+ * Essai unique de la clé en place, à retirer une fois le résultat lu : un courriel
+ * de l'expéditeur du site vers l'adresse d'essai de Resend, qui n'est à personne.
+ * Le résultat (code et message, jamais la clé) reste dans COURRIELS sous « essai/ ».
+ */
+export async function tryKeyOnce() {
+  const key = process.env.RESEND_API_KEY;
+  const name = "essai/cle-2026-12";
+  if (!key || key === NO_KEY || (await env.COURRIELS.get(name)) !== null) return;
+  // Noté avant l'envoi : même si la suite échoue, il ne part jamais deux fois.
+  await env.COURRIELS.put(name, JSON.stringify({ etat: "commencé", date: new Date().toISOString() }));
+  const message = {
+    from: process.env.RESEND_FROM_EMAIL,
+    to: "delivered@resend.dev",
+    subject: "Essai de la clé du site",
+    text: "Essai automatique après le déménagement du site. Rien à faire.",
+  };
+  const { data, error } = await post(key, JSON.stringify(message), name);
+  await env.COURRIELS.put(
+    name,
+    JSON.stringify({ etat: error ? "refusé" : "accepté", id: data?.id, erreur: error, date: new Date().toISOString() }),
+  );
+}
