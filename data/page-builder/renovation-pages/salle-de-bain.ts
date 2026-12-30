@@ -44,7 +44,7 @@ export const renovationSalleDeBainPage: PageTemplateData = {
         props: {
           heading: "Rénovation de salle de bain, de la plomberie à la céramique",
           description:
-            "On refait la plomberie, la ventilation et l'étanchéité, puis on pose la céramique et la vanité.",
+            "Une salle de bain clé en main : plomberie, ventilation, étanchéité, céramique et vanité, avec un seul entrepreneur général.",
           actions: [
             {
               label: "Soumission gratuite",
@@ -57,7 +57,7 @@ export const renovationSalleDeBainPage: PageTemplateData = {
               variant: "ghost",
             },
           ],
-          badges: ["Plomberie inspectée", "Étanchéité complète"],
+          badges: ["Licence RBQ depuis 2004", "Soumission écrite gratuite", "Étanchéité complète"],
           image: {
             src: "/images/generated/renovation/renovation-bath-hero-01.webp",
             alt: "Salle de bain rénovée par un entrepreneur général",
@@ -267,6 +267,10 @@ export const renovationSalleDeBainPage: PageTemplateData = {
             {
               q: "Combien coûte une rénovation de salle de bain ?",
               a: "Une salle de bain complète coûte de 15 000 $ à 35 000 $ avant taxes, avec membrane d'étanchéité, plomberie, ventilation, céramique et vanité. Une salle d'eau sans douche part de 10 000 $. Une douche de plain-pied, plancher abaissé et verre sur mesure, approche 35 000 $.",
+            },
+            {
+              q: "Faites-vous des salles de bain clé en main ?",
+              a: "Oui. Un seul contrat couvre la démolition, la plomberie, l'électricité, la céramique, la vanité et le permis s'il en faut un. Vous choisissez les finis, nous coordonnons les métiers.",
             },
             {
               q: "C'est quoi, une membrane d'étanchéité ?",

@@ -9,6 +9,9 @@
 // - Billdr, « Home addition cost Montreal » (sans date, lu le 2026-12-17) : rallonge sur
 //   fondation 450 $/pi², ajout d'étage 375 $/pi² : https://www.billdr.ai/guides/home-renovation/home-addition-cost-montreal
 // - RenoAssistance, « Cost of adding a second story » (2024) : Montréal 180 à 300 $/pi².
+// Section « pieux » (2026-12-30) : fourchettes de Centris (17 avril 2025, tout le Québec),
+//   déjà publiées dans blog-posts/permis-agrandissement-maison.ts. La page ne dit pas que
+//   Dilamco fait des rallonges sur pieux ou des pièces 4 saisons : à confirmer avec Sean.
 // Gabriel (2026-12-17) : les prix d'agrandissement de Dilamco sont ceux du marché.
 
 import type { PageTemplateData } from "@/features/page-builder";
@@ -57,7 +60,7 @@ export const agrandissementMaisonPage: PageTemplateData = {
         props: {
           heading: "Agrandissement de maison, du zonage à la finition",
           description:
-            "On vérifie le zonage, on fait faire les plans, on coule la fondation et on raccorde à votre maison.",
+            "Rallonge, extension ou étage de plus : zonage, plans, fondation et raccord à votre maison, avec un seul entrepreneur.",
           actions: [
             {
               label: "Estimation gratuite",
@@ -216,6 +219,51 @@ export const agrandissementMaisonPage: PageTemplateData = {
             },
           ],
           note: "Nous suivons les prix du marché du grand Montréal en 2026, avant permis. Le prix ferme est écrit dans votre soumission.",
+        },
+      },
+    },
+    {
+      id: "pieux",
+      content: {
+        type: "grid",
+        variant: "price-tiles",
+        props: {
+          heading: "Rallonge sur pieux et 4 saisons : prix au pi²",
+          tiles: [
+            {
+              title: "Rallonge sur pieux",
+              price: "225 $ à 335 $ le pi²",
+              hint: "45 000 $ à 67 000 $ pour 200 pi²",
+              includes: [
+                "Moins cher qu'une fondation de béton",
+                "Pas de sous-sol sous la pièce",
+              ],
+            },
+            {
+              title: "Solarium 4 saisons sur pieux",
+              price: "225 $ à 350 $ le pi²",
+              hint: "45 000 $ à 70 000 $ pour 200 pi²",
+              includes: [
+                "Pièce utilisable toute l'année",
+                "Permis requis, comme toute rallonge",
+              ],
+            },
+            {
+              title: "Rallonge sur fondation",
+              price: "250 $ à 450 $ le pi²",
+              hint: "50 000 $ à 90 000 $ pour 200 pi²",
+              includes: [
+                "Sous-sol sous la nouvelle pièce",
+                "Le type chiffré dans nos fourchettes",
+              ],
+            },
+          ],
+          note: "Prix de Centris pour tout le Québec, avant taxes. Ils excluent les plans, le permis et le raccord à la maison. Nos fourchettes plus haut sont pour une fondation.",
+          action: {
+            label: "Voir tous les prix au pi²",
+            href: "/blogue/permis-agrandissement-maison",
+            variant: "ghost",
+          },
         },
       },
     },

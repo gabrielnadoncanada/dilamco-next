@@ -7,7 +7,8 @@ export const post: BlogPost = {
   locale: "en",
   category: "budget",
   publishedAt: "2026-12-13",
-  title: "How much does a bathroom renovation cost in 2026",
+  updatedAt: "2026-12-30",
+  title: "How much does a bathroom renovation cost in Quebec in 2026",
   metaTitle: "Bathroom Renovation Cost in Quebec (2026 Prices)",
   description:
     "Bathroom renovation in 2026: powder room from $10,000, full bathroom from $15,000 to $35,000. What moves the price, item by item.",
@@ -107,6 +108,28 @@ export const post: BlogPost = {
           "Less demolition and plumbing, as long as the tub is in good shape.",
         ],
       ],
+    },
+    {
+      type: "h2",
+      text: "How do you redo a bathroom on a small budget?",
+      id: "petit-budget",
+    },
+    {
+      type: "p",
+      text: "Aim for the low end of the range: **$10,000** for a powder room and **$15,000** for a full bathroom, before tax. You get there by leaving the plumbing where it is and choosing standard materials. Here is where to cut without hurting the finished job:",
+    },
+    {
+      type: "ul",
+      items: [
+        "**Drains**: leave the shower, tub and toilet where they are.",
+        "**Tub**: keep it if it is in good condition.",
+        "**Tile**: pick a common size and limit it to the shower and the floor.",
+        "**Vanity**: a standard-size model avoids custom work.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Do not cut the membrane or the ventilation: they are what protects the walls. To compare finishes, look at three of our projects: a [glass shower on the South Shore](/chantiers/douche-vitree-rive-sud), a [quartz vanity on the South Shore](/chantiers/vanite-quartz-rive-sud) and a [bathroom with a freestanding tub in Saint-Laurent](/chantiers/salle-de-bain-saint-laurent).",
     },
     {
       type: "h2",

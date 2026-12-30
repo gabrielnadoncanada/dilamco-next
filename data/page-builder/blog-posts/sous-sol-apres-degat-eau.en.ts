@@ -15,10 +15,11 @@ export const post: BlogPost = {
   locale: "en",
   category: "sinistre",
   publishedAt: "2026-10-08",
+  updatedAt: "2026-12-30",
   title: "Flooded basement: the steps, from drying out to rebuilding",
-  metaTitle: "Basement water damage: what to do, step by step",
+  metaTitle: "Flooded basement in Montreal: what to do and what it costs",
   description:
-    "Rebuilding after basement water damage: what to do in the first hours, who dries it out, what to throw away, how to find the cause and avoid a repeat.",
+    "Basement water damage in Montreal or the West Island: the first hours, who dries it out, how to find the cause, and what rebuilding costs in 2026.",
   excerpt:
     "The order of steps after basement water damage, and the mistakes that bring the moisture back a year later.",
   cover: {
@@ -113,6 +114,28 @@ export const post: BlogPost = {
     },
     {
       type: "h2",
+      text: "Water seepage or a damp basement: what to do",
+      id: "infiltration",
+    },
+    {
+      type: "p",
+      text: "Look first at where the water shows up, because the spot often points to the cause. Note the date and the weather, and take a photo each time. Then compare with these four cases:",
+    },
+    {
+      type: "ul",
+      items: [
+        "**At the foot of one wall**: think of a crack, or a lot that slopes toward the house.",
+        "**Along several walls**: the French drain may be clogged or crushed.",
+        "**Orange sludge in the sump**: this is iron ochre. Flushing the drain may be enough.",
+        "**Through the floor drain**: the sewer is backing up, and you need a backwater valve.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Before anyone digs, have the drain inspected by camera. We replace the [French drain and repair the foundation](/services/renovation/drain-francais-fondation) only if the inspection calls for it. Wait until the cause is fixed before you redo the walls.",
+    },
+    {
+      type: "h2",
       text: "Rebuilding a basement that tolerates moisture",
     },
     {
@@ -132,6 +155,26 @@ export const post: BlogPost = {
     {
       type: "p",
       text: "If the basement was living space, the rebuild often requires a permit, especially if plumbing moves or a bedroom is redone. The technical details of [basement finishing](/services/renovation/sous-sol) are on our dedicated page.",
+    },
+    {
+      type: "h2",
+      text: "What does it cost to rebuild a flooded basement?",
+      id: "prix",
+    },
+    {
+      type: "p",
+      text: "Our 2026 quotes in the West Island run **from $35,000 to $85,000 before tax**, for basements of 350 to 1,100 sq. ft. The amount depends mostly on the finishes you choose. We also rebuild basements in Montreal, and the firm price comes after a visit.",
+    },
+    {
+      type: "ul",
+      items: [
+        "**Electric furnace reached by the water**: add $12,000 to $21,000.",
+        "**Large basement with a bathroom and a rebuilt staircase**: $100,000 and up.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Drying is not included, because a specialized firm handles it before we start. The details are on our [water damage reconstruction](/services/renovation/apres-sinistre) page.",
     },
     {
       type: "h2",

@@ -46,7 +46,7 @@ export const agrandissementMaisonPageEn: PageTemplateData = {
         props: {
           heading: "Home addition, from the zoning to the finishing",
           description:
-            "We check the zoning, have the drawings made, pour the foundation and tie the new space into your house.",
+            "Extension or extra storey: zoning, drawings, foundation and the tie-in to your house, with one contractor.",
           actions: [
             {
               label: "Free estimate",
@@ -205,6 +205,51 @@ export const agrandissementMaisonPageEn: PageTemplateData = {
             },
           ],
           note: "We follow Greater Montreal market prices for 2026, before the permit. The firm price is written into your quote.",
+        },
+      },
+    },
+    {
+      id: "pieux",
+      content: {
+        type: "grid",
+        variant: "price-tiles",
+        props: {
+          heading: "Extension on piles and four-season rooms: price per sq. ft.",
+          tiles: [
+            {
+              title: "Extension on piles",
+              price: "$225 to $335 per sq. ft.",
+              hint: "$45,000 to $67,000 for 200 sq. ft.",
+              includes: [
+                "Costs less than a concrete foundation",
+                "No basement under the room",
+              ],
+            },
+            {
+              title: "Four-season sunroom on piles",
+              price: "$225 to $350 per sq. ft.",
+              hint: "$45,000 to $70,000 for 200 sq. ft.",
+              includes: [
+                "A room you can use all year",
+                "Permit required, as for any extension",
+              ],
+            },
+            {
+              title: "Extension on a foundation",
+              price: "$250 to $450 per sq. ft.",
+              hint: "$50,000 to $90,000 for 200 sq. ft.",
+              includes: [
+                "Basement under the new room",
+                "The type our own ranges cover",
+              ],
+            },
+          ],
+          note: "Centris prices for all of Quebec, before tax. They leave out the drawings, the permit and the tie-in to the house. Our ranges above are for a foundation.",
+          action: {
+            label: "See every price per sq. ft.",
+            href: "/blogue/permis-agrandissement-maison",
+            variant: "ghost",
+          },
         },
       },
     },

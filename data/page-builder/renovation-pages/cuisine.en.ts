@@ -5,9 +5,9 @@ import { SITE } from "@/seo/schema/site";
 export const renovationCuisinePageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Kitchen renovation in the West Island and Montreal",
+    title: "Turnkey kitchen renovation, West Island and Montreal",
     description:
-      "Renovating a kitchen in Montreal or the West Island? Compare two actual quotes of $29,250 and $49,225 before tax and request an estimate for your kitchen.",
+      "Turnkey kitchens in Montreal and the West Island. Compare two actual quotes of $29,250 and $49,225 before tax and request an estimate for your kitchen.",
     path: "/services/renovation/cuisine",
     ogAlt: "Full kitchen renovation by a general contractor",
   },
@@ -42,7 +42,7 @@ export const renovationCuisinePageEn: PageTemplateData = {
         type: "hero",
         variant: "split-image",
         props: {
-          heading: "Complete kitchen renovation, from permit to finishing",
+          heading: "Turnkey kitchen renovation, from permit to finishing",
           description:
             "The same crew handles the demolition, the plumbing, the electrical, the cabinets and the countertop.",
           actions: [
@@ -111,6 +111,34 @@ export const renovationCuisinePageEn: PageTemplateData = {
                 "We set the backsplash, tape the joints and paint",
                 "We install the mouldings, the lighting and the handles",
               ],
+            },
+          ],
+        },
+      },
+    },
+    {
+      id: "cle-en-main",
+      content: {
+        type: "split",
+        variant: "fact-sheet",
+        props: {
+          heading: "A turnkey kitchen: who does what",
+          rows: [
+            {
+              label: "You",
+              value: "You choose the cabinets, the countertop, the tile and the appliances",
+            },
+            {
+              label: "Us",
+              value: "Drawings, permit, demolition, plumbing, electrical, cabinets and finishing",
+            },
+            {
+              label: "The contract",
+              value: "One contract and one invoice for the whole kitchen",
+            },
+            {
+              label: "Not included",
+              value: "The appliances, which you buy and we connect",
             },
           ],
         },

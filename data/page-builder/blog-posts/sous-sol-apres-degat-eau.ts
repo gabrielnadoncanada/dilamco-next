@@ -7,6 +7,8 @@
 // (https://www.rbq.gouv.qc.ca/les-grands-dossiers/inondations/, consulté 2026-10-08) :
 // jamais d'interrupteur les pieds dans l'eau, pas de chauffage inondé pour sécher,
 // vérifier l'égout municipal, électricité par entrepreneur licencié (16).
+// Prix de reconstruction : page apres-sinistre. Signes d'infiltration : page
+// drain-francais-fondation.
 
 import type { BlogPost } from "@/features/blog/model";
 
@@ -15,6 +17,7 @@ export const post: BlogPost = {
   locale: "fr",
   category: "sinistre",
   publishedAt: "2026-10-08",
+  updatedAt: "2026-12-30",
   title: "Sous-sol inondé : les étapes, de l'assèchement à la reconstruction",
   metaTitle: "Reconstruction après un dégât d'eau au sous-sol : étapes",
   description:
@@ -113,6 +116,28 @@ export const post: BlogPost = {
     },
     {
       type: "h2",
+      text: "Infiltration d'eau ou sous-sol humide : quoi faire",
+      id: "infiltration",
+    },
+    {
+      type: "p",
+      text: "Regardez d'abord où l'eau apparaît, car l'endroit indique souvent la cause. Notez la date, la météo et prenez une photo à chaque fois. Ensuite, comparez avec ces quatre cas :",
+    },
+    {
+      type: "ul",
+      items: [
+        "**Au pied d'un seul mur** : pensez à une fissure, ou à un terrain qui penche vers la maison.",
+        "**Le long de plusieurs murs** : le drain français est peut-être colmaté ou écrasé.",
+        "**Boue orangée dans le puisard** : c'est de l'ocre ferreuse. Un nettoyage du drain peut suffire.",
+        "**Par le drain de plancher** : c'est l'égout qui refoule, et il faut un clapet antiretour.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Avant de creuser, faites inspecter le drain par caméra. On remplace le [drain français et on répare la fondation](/services/renovation/drain-francais-fondation) seulement si l'inspection le justifie. Attendez que la cause soit réglée avant de refaire les murs.",
+    },
+    {
+      type: "h2",
       text: "Reconstruire un sous-sol qui tolère l'humidité",
     },
     {
@@ -132,6 +157,26 @@ export const post: BlogPost = {
     {
       type: "p",
       text: "Si le sous-sol était habitable, la reconstruction demande souvent un permis, surtout si la plomberie bouge ou si une chambre est refaite. Les détails techniques d'une [finition de sous-sol](/services/renovation/sous-sol) sont sur notre page dédiée.",
+    },
+    {
+      type: "h2",
+      text: "Combien coûte la reconstruction d'un sous-sol inondé ?",
+      id: "prix",
+    },
+    {
+      type: "p",
+      text: "Nos soumissions de 2026 dans l'Ouest-de-l'Île vont **de 35 000 $ à 85 000 $ avant taxes**, pour des sous-sols de 350 à 1 100 pi². Le montant dépend surtout des finis choisis. Nous reconstruisons aussi à Montréal, et le prix ferme vient après une visite.",
+    },
+    {
+      type: "ul",
+      items: [
+        "**Fournaise électrique touchée par l'eau** : ajoutez 12 000 $ à 21 000 $.",
+        "**Grand sous-sol avec salle de bain et escalier refait** : 100 000 $ et plus.",
+      ],
+    },
+    {
+      type: "p",
+      text: "L'assèchement n'est pas compris, car une firme spécialisée s'en charge avant nous. Le détail est sur notre page de [reconstruction après sinistre](/services/renovation/apres-sinistre).",
     },
     {
       type: "h2",

@@ -32,6 +32,7 @@ export const post: BlogPost = {
   locale: "fr",
   category: "budget",
   publishedAt: "2026-10-08",
+  updatedAt: "2026-12-30",
   title: "Combien coûte une rénovation de cuisine au Québec en 2026",
   metaTitle: "Rénovation de cuisine au Québec : prix et budget 2026",
   description:
@@ -125,6 +126,19 @@ export const post: BlogPost = {
     {
       type: "p",
       text: "Sur nos deux autres soumissions récentes, une cuisine complète à Montréal s'établissait à **25 835 $**, et une cuisine à Laval avec 408 pi² de bois franc, comptoir exclu, à **41 300 $**, toujours avant taxes.",
+    },
+    {
+      type: "h2",
+      text: "Refacing (resurfaçage) de cuisine : quel prix ?",
+      id: "refacing",
+    },
+    {
+      type: "p",
+      text: "Le refacing démarre à **20 000 $ avant taxes** chez nous, avec les nouvelles façades, le comptoir, le dosseret, l'évier, le robinet et la peinture. On garde les caissons et on change ce qui se voit. À titre de comparaison, les armoires neuves de nos deux soumissions coûtaient à elles seules 14 800 $ et 19 500 $.",
+    },
+    {
+      type: "p",
+      text: "Le resurfaçage convient si les caissons sont solides et si la disposition vous plaît. Il ne règle ni un caisson gonflé par l'eau sous l'évier, ni un manque de rangement. Dans ces deux cas, des armoires neuves sont un meilleur achat.",
     },
     {
       type: "h2",

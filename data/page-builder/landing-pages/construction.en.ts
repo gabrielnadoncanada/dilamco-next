@@ -75,7 +75,7 @@ export const serviceVariantsEn: LandingServiceVariants = {
 export const pageEn: PageTemplateData = {
   template: "landing",
   metadata: {
-    title: "General Contractor for Renovations, West Island",
+    title: "General Contractor, West Island and Montreal",
     description:
       "Bathroom, kitchen, basement, roofing or home addition: a general contractor licensed by the RBQ since 2004 handles the permit and the job site.",
     path: "/landing/construction",
@@ -88,9 +88,9 @@ export const pageEn: PageTemplateData = {
         variant: "lead-form",
         props: {
           eyebrow: "West Island · Montreal · Laval",
-          heading: "One general contractor for your whole renovation",
+          heading: "General contractor in the West Island and Montreal",
           description:
-            "Bathroom, kitchen, basement, roofing or home addition. We handle the permit, the trades and the job site.",
+            "One renovation contractor for your bathroom, kitchen, basement or home addition. We handle the permit, the trades and the job site.",
           points: [
             "RBQ licence active since 2004",
             "Free visit and written quote",
@@ -127,7 +127,7 @@ export const pageEn: PageTemplateData = {
         type: "grid",
         variant: "icon-cards-bullets",
         props: {
-          heading: "The work we take on",
+          heading: "Turnkey renovation: the work we take on",
           columns: "2",
           items: [
             {
@@ -167,6 +167,49 @@ export const pageEn: PageTemplateData = {
               ],
             },
           ],
+        },
+      },
+    },
+    {
+      id: "prix",
+      content: {
+        type: "grid",
+        variant: "price-tiles",
+        props: {
+          heading: "What does the work cost?",
+          tiles: [
+            {
+              title: "Full kitchen",
+              price: "$25,000 to $50,000",
+              includes: [
+                "Cabinets, countertop and backsplash",
+                "Plumbing and electrical redone",
+              ],
+            },
+            {
+              title: "Full basement",
+              price: "$40,000 to $80,000",
+              featured: true,
+              includes: [
+                "Insulation, drywall and flooring",
+                "Lighting, outlets and finishing",
+              ],
+            },
+            {
+              title: "One-storey extension",
+              price: "$125,000 to $200,000",
+              includes: [
+                "Foundation, framing and roof",
+                "2026 Montreal market prices",
+              ],
+            },
+          ],
+          note: "Prices before tax. The firm price is written in your quote, after the free visit.",
+          action: {
+            label: "Get my price",
+            href: "#soumission",
+            variant: "primary",
+          },
         },
       },
     },
@@ -275,6 +318,10 @@ export const pageEn: PageTemplateData = {
             {
               q: "How much does a renovation with Dilamco cost?",
               a: "The price depends mostly on the plumbing we move and the finishes you choose. A full bathroom costs $15,000 to $35,000. After the visit, the written quote gives you the price of your project.",
+            },
+            {
+              q: "What does your general contractor service include?",
+              a: "The permit, demolition, plumbing, electrical, materials and finishing, in one contract. You deal with one person in charge and you get one invoice.",
             },
             {
               q: "Which areas do you work in?",

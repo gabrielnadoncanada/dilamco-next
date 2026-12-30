@@ -9,6 +9,11 @@
 // fourchette d'une salle de bain complète 15 000 $ à 35 000 $ (page salle de bain),
 // rappel sous 24 à 48 heures ouvrables (contact).
 //
+// 2026-12-30 : Google Ads note la page « sous la moyenne » pour « entrepreneur
+// général », « rénovation clé en main » et « general contractor west island » :
+// H1 sur ces mots, bloc prix (fourchettes des pages services et du marché pour
+// l'agrandissement) et question « clé en main ».
+//
 // Variantes du hero par type de travaux : fourchettes reprises des pages
 // services (salle de bain, cuisine, sous-sol, après sinistre) ; aucune
 // fourchette inventée pour les autres. Photos réelles seulement.
@@ -87,7 +92,7 @@ export const serviceVariants: LandingServiceVariants = {
 export const page: PageTemplateData = {
   template: "landing",
   metadata: {
-    title: "Entrepreneur général en rénovation, Ouest-de-l'Île",
+    title: "Entrepreneur général, rénovation clé en main à Montréal",
     description:
       "Salle de bain, cuisine, sous-sol, toiture ou agrandissement : un entrepreneur général licencié RBQ depuis 2004 gère le permis et le chantier.",
     path: "/landing/construction",
@@ -100,9 +105,9 @@ export const page: PageTemplateData = {
         variant: "lead-form",
         props: {
           eyebrow: "Ouest-de-l'Île · Montréal · Laval",
-          heading: "Un entrepreneur général pour toute votre rénovation",
+          heading: "Entrepreneur général à Montréal et dans l'Ouest-de-l'Île",
           description:
-            "Salle de bain, cuisine, sous-sol, toiture ou agrandissement. On gère le permis, les corps de métier et le chantier.",
+            "Rénovation clé en main : salle de bain, cuisine, sous-sol ou agrandissement. On gère le permis, les corps de métier et le chantier.",
           points: [
             "Licence RBQ active depuis 2004",
             "Visite et soumission écrite gratuites",
@@ -139,7 +144,7 @@ export const page: PageTemplateData = {
         type: "grid",
         variant: "icon-cards-bullets",
         props: {
-          heading: "Les travaux qu'on prend en charge",
+          heading: "Rénovation clé en main : ce qu'on prend en charge",
           columns: "2",
           items: [
             {
@@ -179,6 +184,49 @@ export const page: PageTemplateData = {
               ],
             },
           ],
+        },
+      },
+    },
+    {
+      id: "prix",
+      content: {
+        type: "grid",
+        variant: "price-tiles",
+        props: {
+          heading: "Combien coûtent les travaux",
+          tiles: [
+            {
+              title: "Cuisine complète",
+              price: "25 000 $ à 50 000 $",
+              includes: [
+                "Armoires, comptoir et dosseret",
+                "Plomberie et électricité refaites",
+              ],
+            },
+            {
+              title: "Sous-sol complet",
+              price: "40 000 $ à 80 000 $",
+              featured: true,
+              includes: [
+                "Isolation, gypse et plancher",
+                "Éclairage, prises et finition",
+              ],
+            },
+            {
+              title: "Rallonge d'un étage",
+              price: "125 000 $ à 200 000 $",
+              includes: [
+                "Fondation, charpente et toit",
+                "Prix du marché montréalais de 2026",
+              ],
+            },
+          ],
+          note: "Prix avant taxes. Le prix ferme est écrit dans votre soumission, après la visite gratuite.",
+          action: {
+            label: "Demander mon prix",
+            href: "#soumission",
+            variant: "primary",
+          },
         },
       },
     },
@@ -287,6 +335,10 @@ export const page: PageTemplateData = {
             {
               q: "Combien coûte une rénovation avec Dilamco ?",
               a: "Le prix dépend surtout de la plomberie qu'on déplace et des finis choisis. Une salle de bain complète coûte de 15 000 $ à 35 000 $. Après la visite, la soumission écrite vous donne le prix de votre projet.",
+            },
+            {
+              q: "Que comprend une rénovation clé en main ?",
+              a: "Le permis, la démolition, la plomberie, l'électricité, les matériaux et la finition, dans un seul contrat. Vous parlez à un seul responsable et vous recevez une seule facture.",
             },
             {
               q: "Dans quels secteurs travaillez-vous ?",

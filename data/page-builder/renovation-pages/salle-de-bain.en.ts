@@ -5,9 +5,9 @@ import { SITE } from "@/seo/schema/site";
 export const renovationSalleDeBainPageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Bathroom renovation in the West Island and Montreal",
+    title: "Bathroom Renovation Contractor, West Island and Montreal",
     description:
-      "A full bathroom renovation ranges from $15,000 to $35,000 before tax. See a glass shower completed by Dilamco and prepare your estimate request.",
+      "Licensed bathroom contractor in the West Island and Montreal. A full bathroom costs $15,000 to $35,000 before tax. Free visit and written quote.",
     path: "/services/renovation/salle-de-bain",
     ogAlt: "Bathroom renovation by a general contractor",
   },
@@ -42,9 +42,9 @@ export const renovationSalleDeBainPageEn: PageTemplateData = {
         type: "hero",
         variant: "split-image",
         props: {
-          heading: "Bathroom renovation, from the plumbing to the tile",
+          heading: "Your bathroom renovation contractor, from plumbing to tile",
           description:
-            "We redo the plumbing, the ventilation and the waterproofing, then we tile and set the vanity.",
+            "One licensed general contractor for the plumbing, the ventilation, the waterproofing, the tile and the vanity.",
           actions: [
             {
               label: "Free quote",
@@ -57,7 +57,7 @@ export const renovationSalleDeBainPageEn: PageTemplateData = {
               variant: "ghost",
             },
           ],
-          badges: ["Plumbing inspected", "Fully waterproofed"],
+          badges: ["RBQ licence since 2004", "Free written quote", "Fully waterproofed"],
           image: {
             src: "/images/generated/renovation/renovation-bath-hero-01.webp",
             alt: "Bathroom renovated by a general contractor",
@@ -267,6 +267,10 @@ export const renovationSalleDeBainPageEn: PageTemplateData = {
             {
               q: "How much does a bathroom renovation cost?",
               a: "A full bathroom costs $15,000 to $35,000 before taxes, with waterproofing membrane, plumbing, ventilation, tile and vanity. A powder room with no shower starts at $10,000. A curbless shower, with a lowered floor and custom glass, comes close to $35,000.",
+            },
+            {
+              q: "What does a bathroom contractor take care of?",
+              a: "Everything, under one contract: demolition, plumbing, electrical, tile, vanity and the permit if one is needed. You choose the finishes, we coordinate the trades.",
             },
             {
               q: "What is a waterproofing membrane?",

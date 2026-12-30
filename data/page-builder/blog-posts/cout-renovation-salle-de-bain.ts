@@ -32,8 +32,9 @@ export const post: BlogPost = {
   locale: "fr",
   category: "budget",
   publishedAt: "2026-12-13",
-  title: "Combien coûte une rénovation de salle de bain en 2026",
-  metaTitle: "Coût d'une rénovation de salle de bain (prix 2026)",
+  updatedAt: "2026-12-30",
+  title: "Combien coûte une rénovation de salle de bain au Québec en 2026",
+  metaTitle: "Rénovation de salle de bain au Québec : prix 2026",
   description:
     "Rénovation de salle de bain en 2026 : salle d'eau dès 10 000 $, salle de bain complète de 15 000 $ à 35 000 $. Ce qui fait bouger le prix, poste par poste.",
   excerpt:
@@ -132,6 +133,28 @@ export const post: BlogPost = {
           "Moins de démolition et de plomberie, à condition que le bain soit en bon état.",
         ],
       ],
+    },
+    {
+      type: "h2",
+      text: "Comment refaire une salle de bain avec un petit budget ?",
+      id: "petit-budget",
+    },
+    {
+      type: "p",
+      text: "Visez le bas de la fourchette, soit **10 000 $** pour une salle d'eau et **15 000 $** pour une salle de bain complète, avant taxes. On y arrive en gardant la plomberie en place et en choisissant des matériaux courants. Voici où couper sans nuire à la qualité des travaux :",
+    },
+    {
+      type: "ul",
+      items: [
+        "**Les drains** : laissez la douche, le bain et la toilette où ils sont.",
+        "**Le bain** : gardez-le s'il est en bon état.",
+        "**La céramique** : prenez un format courant et limitez-la à la douche et au plancher.",
+        "**La vanité** : un modèle de dimension standard évite le sur-mesure.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Ne coupez pas dans la membrane ni dans la ventilation : c'est ce qui protège les murs. Pour comparer les finis, regardez trois de nos chantiers : une [douche vitrée sur la Rive-Sud](/chantiers/douche-vitree-rive-sud), une [vanité en quartz sur la Rive-Sud](/chantiers/vanite-quartz-rive-sud) et une [salle de bain avec bain autoportant à Saint-Laurent](/chantiers/salle-de-bain-saint-laurent).",
     },
     {
       type: "h2",

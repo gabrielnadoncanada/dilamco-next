@@ -31,6 +31,7 @@ export const post: BlogPost = {
   locale: "en",
   category: "budget",
   publishedAt: "2026-10-08",
+  updatedAt: "2026-12-30",
   title: "How much does a kitchen renovation cost in Quebec in 2026",
   metaTitle: "Average kitchen remodel cost in Quebec, Canada (2026)",
   description:
@@ -124,6 +125,19 @@ export const post: BlogPost = {
     {
       type: "p",
       text: "On our two other recent quotes, a full kitchen in Montreal came to **$25,835**, and a Laval kitchen with 408 sq ft of hardwood, countertop excluded, to **$41,300**, again before tax.",
+    },
+    {
+      type: "h2",
+      text: "Kitchen cabinet refacing: what does it cost?",
+      id: "refacing",
+    },
+    {
+      type: "p",
+      text: "With us, refacing starts at **$20,000 before tax**, including new fronts, the countertop, backsplash, sink, faucet and paint. The cabinet boxes stay and everything you see changes. For comparison, the new cabinets alone cost $14,800 and $19,500 in our two quotes.",
+    },
+    {
+      type: "p",
+      text: "Refacing makes sense if the boxes are solid and you like the layout. It will not fix a box swollen by water under the sink, or a lack of storage. In those two cases, new cabinets are the better buy.",
     },
     {
       type: "h2",

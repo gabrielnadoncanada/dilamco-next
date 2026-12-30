@@ -5,9 +5,9 @@ import { caseLinks } from "@/data/page-builder/case-pages";
 export const zoneSaintLaurentPageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "General Contractor in Saint-Laurent — Renovation",
+    title: "General Contractor in Saint-Laurent, Duplex Renovation",
     description:
-      "RBQ-licensed general contractor in Saint-Laurent: post-war plex renovations, Bois-Franc condos, borough permits handled, one accountable lead.",
+      "RBQ-licensed general contractor in Saint-Laurent: duplex and plex renovations, Bois-Franc condos, borough permits handled, one accountable lead.",
     path: "/zones/saint-laurent",
     ogAlt: "Residential renovation in Saint-Laurent by Dilamco",
   },
@@ -42,7 +42,7 @@ export const zoneSaintLaurentPageEn: PageTemplateData = {
           eyebrow: "General contractor in",
           heading: "Saint-Laurent",
           description:
-            "Renovations for Saint-Laurent plexes, bungalows and condos, from a licensed West Island general contractor.",
+            "Renovations for Saint-Laurent duplexes, bungalows and condos, from a licensed West Island general contractor.",
           actions: [
             {
               label: "Request a quote",
@@ -107,6 +107,52 @@ export const zoneSaintLaurentPageEn: PageTemplateData = {
           image: {
             src: "/images/generated/spaces/espaces-card-bath-01.webp",
             alt: "Illustration: renovated bathroom on the upper floor of a duplex",
+          },
+        },
+      },
+    },
+    {
+      id: "duplex",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Duplex renovation in Saint-Laurent",
+          intro:
+            "Our published prices by room, before tax, for one unit or for both.",
+          items: [
+            {
+              title: "Between the two units",
+              description: "plumbing stacks, party walls and soundproofing, checked before we draw anything",
+            },
+            {
+              title: "Bathroom",
+              description: "$15,000 to $35,000 for a full bathroom",
+            },
+            {
+              title: "Kitchen",
+              description: "$25,000 to $50,000, with the layout kept as is",
+            },
+            {
+              title: "Duplex basement",
+              description: "$40,000 to $80,000, depending on headroom and finishes",
+            },
+          ],
+          actions: [
+            {
+              label: "Have my duplex assessed",
+              href: "/contact",
+              variant: "primary",
+            },
+            {
+              label: "See the project",
+              href: "/chantiers/salle-de-bain-saint-laurent",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/realisations/salle-de-bain-marbre-meuble-lavabo-flottant-01.webp",
+            alt: "Double vanity and freestanding tub, a Dilamco project in Saint-Laurent",
           },
         },
       },
@@ -224,6 +270,10 @@ export const zoneSaintLaurentPageEn: PageTemplateData = {
             {
               q: "Can a Bois-Franc condo be renovated?",
               a: "Yes, with extra preparation. The board controls access, the elevator, protection of common areas and the work hours. Touching a common portion requires written authorization first.",
+            },
+            {
+              q: "What does it cost to renovate a duplex in Saint-Laurent?",
+              a: "It depends on the rooms to redo in each unit. A full bathroom starts at $15,000, a full kitchen at $25,000 and a full basement at $40,000, before tax. We put the firm price in writing after the visit.",
             },
             {
               q: "Can I add a unit to a Saint-Laurent duplex?",

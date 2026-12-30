@@ -18,6 +18,9 @@
 //   inauguré le 5 décembre 1950 sur le boulevard Décarie au nord du boulevard de
 //   la Côte-Vertu) : https://fr.wikipedia.org/wiki/Galeries_Norgate
 // - Licence RBQ 8306-0806-27 (registre RBQ, consulté 2026-09-18).
+// Section « duplex » (2026-12-30) : prix repris des pages renovation-pages/
+// salle-de-bain.ts, cuisine.ts et sous-sol.ts ; photo du chantier
+// case-pages « salle-de-bain-saint-laurent ».
 
 import type { PageTemplateData } from "@/features/page-builder";
 import { SITE } from "@/seo/schema/site";
@@ -26,9 +29,9 @@ import { caseLinks } from "@/data/page-builder/case-pages";
 export const zoneSaintLaurentPage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Entrepreneur général à Saint-Laurent — rénovation",
+    title: "Entrepreneur général à Saint-Laurent, rénovation de duplex",
     description:
-      "Entrepreneur général RBQ à Saint-Laurent : rénovation de plex d'après-guerre, condos de Bois-Franc, permis de l'arrondissement, un seul responsable.",
+      "Entrepreneur général RBQ à Saint-Laurent : rénovation de duplex et de plex, condos de Bois-Franc, permis de l'arrondissement, un seul responsable.",
     path: "/zones/saint-laurent",
     ogAlt: "Rénovation résidentielle à Saint-Laurent par Dilamco",
   },
@@ -63,7 +66,7 @@ export const zoneSaintLaurentPage: PageTemplateData = {
           eyebrow: "Entrepreneur général à",
           heading: "Saint-Laurent",
           description:
-            "Rénovation de plex, de bungalows et de condos à Saint-Laurent, par un entrepreneur général licencié de l'Ouest-de-l'Île.",
+            "Rénovation de duplex, de bungalows et de condos à Saint-Laurent, par un entrepreneur général licencié de l'Ouest-de-l'Île.",
           actions: [
             {
               label: "Demander une soumission",
@@ -128,6 +131,52 @@ export const zoneSaintLaurentPage: PageTemplateData = {
           image: {
             src: "/images/generated/spaces/espaces-card-bath-01.webp",
             alt: "Illustration : salle de bain rénovée à l'étage d'un duplex",
+          },
+        },
+      },
+    },
+    {
+      id: "duplex",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Rénovation de duplex à Saint-Laurent",
+          intro:
+            "Nos prix publiés par pièce, avant taxes, pour un logement ou pour les deux.",
+          items: [
+            {
+              title: "Entre les deux logements",
+              description: "colonnes de plomberie, murs mitoyens et insonorisation, vérifiés avant de dessiner",
+            },
+            {
+              title: "Salle de bain",
+              description: "de 15 000 $ à 35 000 $ pour une salle de bain complète",
+            },
+            {
+              title: "Cuisine",
+              description: "de 25 000 $ à 50 000 $, dans la même disposition",
+            },
+            {
+              title: "Sous-sol du duplex",
+              description: "de 40 000 $ à 80 000 $, selon la hauteur libre et les finis",
+            },
+          ],
+          actions: [
+            {
+              label: "Faire évaluer mon duplex",
+              href: "/contact",
+              variant: "primary",
+            },
+            {
+              label: "Voir le chantier",
+              href: "/chantiers/salle-de-bain-saint-laurent",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/realisations/salle-de-bain-marbre-meuble-lavabo-flottant-01.webp",
+            alt: "Meuble-lavabo double et bain autoportant, chantier Dilamco à Saint-Laurent",
           },
         },
       },
@@ -245,6 +294,10 @@ export const zoneSaintLaurentPage: PageTemplateData = {
             {
               q: "Peut-on rénover une copropriété de Bois-Franc ?",
               a: "Oui, avec une préparation de plus. Le syndicat encadre l'accès, l'ascenseur, la protection des aires communes et les heures de travaux. Toucher à une partie commune demande une autorisation écrite.",
+            },
+            {
+              q: "Combien coûte rénover un duplex à Saint-Laurent ?",
+              a: "Tout dépend des pièces à refaire dans chaque logement. Une salle de bain complète part de 15 000 $, une cuisine complète de 25 000 $ et un sous-sol complet de 40 000 $, avant taxes. Le prix ferme est écrit après la visite.",
             },
             {
               q: "Puis-je ajouter un logement dans un duplex de Saint-Laurent ?",

@@ -5,9 +5,9 @@ import { SITE } from "@/seo/schema/site";
 export const renovationCuisinePage: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Rénovation de cuisine, Ouest-de-l'Île et Montréal",
+    title: "Rénovation de cuisine clé en main, Ouest-de-l'Île, Montréal",
     description:
-      "Rénovation de cuisine à Montréal et dans l’Ouest-de-l’Île. Comparez deux soumissions de 29 250 $ et 49 225 $ avant taxes. Demandez votre prix.",
+      "Cuisine clé en main à Montréal et dans l’Ouest-de-l’Île. Comparez deux soumissions de 29 250 $ et 49 225 $ avant taxes. Demandez votre prix.",
     path: "/services/renovation/cuisine",
     ogAlt: "Rénovation de cuisine complète par un entrepreneur général",
   },
@@ -42,7 +42,7 @@ export const renovationCuisinePage: PageTemplateData = {
         type: "hero",
         variant: "split-image",
         props: {
-          heading: "Rénovation complète de cuisine, du permis à la finition",
+          heading: "Rénovation de cuisine clé en main, du permis à la finition",
           description:
             "La même équipe s'occupe de la démolition, de la plomberie, de l'électricité, des armoires et du comptoir.",
           actions: [
@@ -111,6 +111,34 @@ export const renovationCuisinePage: PageTemplateData = {
                 "On pose le dosseret, on tire les joints et on peint",
                 "On installe les moulures, l'éclairage et les poignées",
               ],
+            },
+          ],
+        },
+      },
+    },
+    {
+      id: "cle-en-main",
+      content: {
+        type: "split",
+        variant: "fact-sheet",
+        props: {
+          heading: "Cuisine clé en main : qui fait quoi",
+          rows: [
+            {
+              label: "Vous",
+              value: "Vous choisissez les armoires, le comptoir, la céramique et les électroménagers",
+            },
+            {
+              label: "Nous",
+              value: "Plans, permis, démolition, plomberie, électricité, armoires et finition",
+            },
+            {
+              label: "Le contrat",
+              value: "Un seul contrat et une seule facture pour toute la cuisine",
+            },
+            {
+              label: "À part",
+              value: "Les électroménagers, que vous achetez et que nous branchons",
             },
           ],
         },
