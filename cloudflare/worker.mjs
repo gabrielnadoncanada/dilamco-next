@@ -6,7 +6,7 @@
 import { NextRequest } from "next/server";
 import middleware, { config } from "../middleware";
 import data from "../.next/cloudflare/data.json";
-import { NO_KEY, resendKept, tryKeyOnce } from "./resend.mjs";
+import { NO_KEY, resendKept } from "./resend.mjs";
 import { api, dynamicPages } from "./site.mjs";
 
 const matcher = new RegExp(`^${config.matcher[0]}$`);
@@ -43,9 +43,8 @@ const worker = {
     return response;
   },
   // Renvoie les demandes gardées pendant une panne de courriel : voir resend.mjs.
-  async scheduled() {
-    await resendKept();
-    await tryKeyOnce(); // temporaire
+  scheduled() {
+    return resendKept();
   },
 };
 export default worker;
