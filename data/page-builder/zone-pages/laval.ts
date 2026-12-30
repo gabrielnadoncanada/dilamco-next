@@ -33,6 +33,11 @@
 //   https://www.laval.ca/wp-content/uploads/2025/02/formulaire-construction-amelioration-2.pdf
 // - Prix du marché 2026 : mêmes fourchettes et mêmes sources que la page
 //   renovation-pages/agrandissement-de-maison.ts.
+// Salle de bain (consulté le 2026-12-30) :
+// - Prix : mêmes fourchettes que renovation-pages/salle-de-bain.ts.
+// - Permis : page « rénovation résidentielle intérieure » de la Ville de Laval
+//   (citée plus haut) : aucun permis pour rénover une salle de bain existante,
+//   permis requis pour en ajouter une ou changer les dimensions des pièces.
 
 import type { PageTemplateData } from "@/features/page-builder";
 import { SITE } from "@/seo/schema/site";
@@ -42,7 +47,7 @@ export const zoneLavalPage: PageTemplateData = {
   metadata: {
     title: "Agrandissement de maison et rénovation à Laval",
     description:
-      "Agrandissement de maison à Laval : rallonge, garage, solarium ou étage, permis déposé pour vous de Duvernay à Fabreville. Sous-sol et cuisine aussi.",
+      "Agrandissement de maison à Laval : rallonge, garage, solarium ou étage, permis déposé pour vous de Duvernay à Fabreville. Salle de bain et sous-sol aussi.",
     path: "/zones/laval",
     ogAlt: "Rénovation résidentielle à Laval par Dilamco",
   },
@@ -79,7 +84,7 @@ export const zoneLavalPage: PageTemplateData = {
           eyebrow: "Agrandissement et rénovation à",
           heading: "Laval",
           description:
-            "Agrandissement de maison, sous-sol et cuisine à Laval, de Duvernay à Fabreville, par un entrepreneur général licencié.",
+            "Agrandissement de maison, salle de bain, sous-sol et cuisine à Laval, de Duvernay à Fabreville, par un entrepreneur général licencié.",
           actions: [
             {
               label: "Demander une soumission",
@@ -199,6 +204,52 @@ export const zoneLavalPage: PageTemplateData = {
       },
     },
     {
+      id: "salle-de-bain",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Rénovation de salle de bain à Laval",
+          intro:
+            "Nos prix publiés, avant taxes, et la règle de permis de la Ville.",
+          items: [
+            {
+              title: "Salle d'eau",
+              description: "à partir de 10 000 $, toilette et lavabo, sans douche",
+            },
+            {
+              title: "Salle de bain complète",
+              description: "de 15 000 $ à 35 000 $, plomberie, membrane, céramique et vanité comprises",
+            },
+            {
+              title: "Douche de plain-pied",
+              description: "près de 35 000 $, plancher abaissé et verre sur mesure",
+            },
+            {
+              title: "Permis à Laval",
+              description: "aucun pour refaire une salle de bain existante, un pour en ajouter une",
+            },
+          ],
+          actions: [
+            {
+              label: "Estimer ma salle de bain",
+              href: "/blogue/cout-renovation-salle-de-bain",
+              variant: "primary",
+            },
+            {
+              label: "Voir la salle de bain",
+              href: "/services/renovation/salle-de-bain",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
+            alt: "Douche de plain-pied avec paroi de verre, chantier Dilamco sur la Rive-Sud",
+          },
+        },
+      },
+    },
+    {
       id: "services",
       content: {
         type: "grid",
@@ -298,6 +349,10 @@ export const zoneLavalPage: PageTemplateData = {
             {
               q: "Combien coûte agrandir une maison à Laval ?",
               a: "Dans le grand Montréal en 2026, une rallonge d'un étage coûte de 125 000 $ à 200 000 $. Les frais du permis de Laval entrent dans notre soumission.",
+            },
+            {
+              q: "Combien coûte une salle de bain rénovée à Laval ?",
+              a: "Une salle de bain complète coûte de 15 000 $ à 35 000 $ avant taxes, selon la céramique et la plomberie à déplacer. On visite la pièce, puis on vous remet le prix par écrit.",
             },
             {
               q: "Quel permis faut-il pour rénover à Laval ?",

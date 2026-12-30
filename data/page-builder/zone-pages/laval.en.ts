@@ -6,7 +6,7 @@ export const zoneLavalPageEn: PageTemplateData = {
   metadata: {
     title: "Home Additions and Renovation in Laval",
     description:
-      "Home additions in Laval: extension, garage, sunroom or extra storey, with the permit filed for you from Duvernay to Fabreville. Basements and kitchens too.",
+      "Home additions in Laval: extension, garage, sunroom or extra storey, with the permit filed for you from Duvernay to Fabreville. Bathrooms and kitchens too.",
     path: "/zones/laval",
     ogAlt: "Residential renovation in Laval by Dilamco",
   },
@@ -43,7 +43,7 @@ export const zoneLavalPageEn: PageTemplateData = {
           eyebrow: "Home additions and renovation in",
           heading: "Laval",
           description:
-            "Home additions, basements and kitchens in Laval, from Duvernay to Fabreville, by a licensed general contractor.",
+            "Home additions, bathrooms, basements and kitchens in Laval, from Duvernay to Fabreville, by a licensed general contractor.",
           actions: [
             {
               label: "Request a quote",
@@ -163,6 +163,52 @@ export const zoneLavalPageEn: PageTemplateData = {
       },
     },
     {
+      id: "salle-de-bain",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Bathroom renovation in Laval",
+          intro:
+            "Our published prices, before tax, and the City's permit rule.",
+          items: [
+            {
+              title: "Powder room",
+              description: "from $10,000, toilet and sink, no shower",
+            },
+            {
+              title: "Full bathroom",
+              description: "$15,000 to $35,000, plumbing, membrane, tile and vanity included",
+            },
+            {
+              title: "Curbless shower",
+              description: "close to $35,000, with a lowered floor and custom glass",
+            },
+            {
+              title: "Permit in Laval",
+              description: "none to redo an existing bathroom, one to add a new one",
+            },
+          ],
+          actions: [
+            {
+              label: "Estimate my bathroom",
+              href: "/blogue/cout-renovation-salle-de-bain",
+              variant: "primary",
+            },
+            {
+              label: "See bathrooms",
+              href: "/services/renovation/salle-de-bain",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/realisations/salle-de-bain-douche-italienne-verre-01.webp",
+            alt: "Curbless shower with a glass panel, a Dilamco project on the South Shore",
+          },
+        },
+      },
+    },
+    {
       id: "services",
       content: {
         type: "grid",
@@ -262,6 +308,10 @@ export const zoneLavalPageEn: PageTemplateData = {
             {
               q: "How much does a home addition cost in Laval?",
               a: "In Greater Montreal in 2026, a one-storey extension runs $125,000 to $200,000. The Laval permit fees are included in our quote.",
+            },
+            {
+              q: "What does a bathroom renovation cost in Laval?",
+              a: "A full bathroom costs $15,000 to $35,000 before tax, depending on the tile and on any plumbing we move. We visit the room, then give you the price in writing.",
             },
             {
               q: "Which permit does a Laval renovation need?",

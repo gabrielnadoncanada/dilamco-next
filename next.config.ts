@@ -341,6 +341,20 @@ const redirectRules = [
     source: "/en/projects/kitchen/custom-kitchen-pierrefonds",
     destination: "/en/areas/pierrefonds-roxboro",
   },
+  // Fiche « vanité sur mesure Laval » : même cas, vers la section salle de bain
+  // de la zone (2026-12-30).
+  {
+    source: "/projets/salle-de-bain/vanite-sur-mesure-laval",
+    destination: "/zones/laval",
+  },
+  {
+    source: "/fr/projets/salle-de-bain/vanite-sur-mesure-laval",
+    destination: "/zones/laval",
+  },
+  {
+    source: "/en/projects/bathroom/custom-vanity-laval",
+    destination: "/en/areas/laval",
+  },
   { source: "/projets/cuisine/:path*", destination: "/services/renovation/cuisine" },
   {
     source: "/projets/salle-de-bain/:path*",
