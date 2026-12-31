@@ -17,6 +17,12 @@
 //   logements étroits et profonds sur deux ou trois étages, collés les uns aux
 //   autres, escalier extérieur au-dessus du petit espace vert en façade :
 //   https://fr.wikipedia.org/wiki/Architecture_%C3%A0_Montr%C3%A9al
+// - Cuisine au Plateau et à Mont-Royal (consulté le 2026-12-31). Deux endroits
+//   distincts : l'arrondissement du Plateau-Mont-Royal et la Ville de Mont-Royal.
+//   Prix de renovation-pages/cuisine.ts. Permis si la structure change :
+//   https://montreal.ca/demarches/renover-linterieur-dun-batiment et
+//   https://www.ville.mont-royal.qc.ca/fr/services/residents/urbanisme-et-permis-pour-residents
+//   La photo vient d'un chantier de Montréal (case-pages), pas de ces secteurs.
 // - Licence RBQ 8306-0806-27 (registre RBQ).
 
 import type { PageTemplateData } from "@/features/page-builder";
@@ -28,7 +34,7 @@ export const zoneMontrealPage: PageTemplateData = {
   metadata: {
     title: "Entrepreneur général à Montréal — rénovation de plex",
     description:
-      "Entrepreneur général RBQ à Montréal : rénovation de duplex et de triplex, permis de chaque arrondissement, secteurs patrimoniaux, un seul responsable.",
+      "Entrepreneur général RBQ à Montréal : rénovation de duplex et de triplex, cuisine sur mesure du Plateau à Mont-Royal, permis, un seul responsable.",
     path: "/zones/montreal",
     ogAlt: "Rénovation d'un plex montréalais par Dilamco",
   },
@@ -53,6 +59,7 @@ export const zoneMontrealPage: PageTemplateData = {
       "Verdun",
       "Le Sud-Ouest",
       "Outremont",
+      "Mont-Royal",
     ],
   },
   blocks: [
@@ -135,6 +142,56 @@ export const zoneMontrealPage: PageTemplateData = {
           image: {
             src: "/images/generated/spaces/space-bath-project-03.webp",
             alt: "Illustration : salle de bain refaite à l'étage d'un triplex",
+          },
+        },
+      },
+    },
+    {
+      id: "cuisine",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Cuisine sur mesure au Plateau-Mont-Royal et à Mont-Royal",
+          intro:
+            "On refait la cuisine au complet, avec des armoires sur mesure de notre usine partenaire. Prix avant taxes, sans les électroménagers.",
+          items: [
+            {
+              title: "Cuisine complète",
+              description:
+                "de 25 000 $ à 50 000 $, démolition, plomberie, électricité, armoires et comptoir compris",
+            },
+            {
+              title: "Cuisine fermée à ouvrir",
+              description:
+                "au-delà de 50 000 $, l'ingénieur calcule la poutre si le mur porte une charge",
+            },
+            {
+              title: "Armoires conservées",
+              description:
+                "à partir de 20 000 $, comptoir, dosseret et poignées remplacés",
+            },
+            {
+              title: "Permis",
+              description:
+                "exigé au Plateau comme à Mont-Royal dès qu'on touche à la structure",
+            },
+          ],
+          actions: [
+            {
+              label: "Estimer ma cuisine",
+              href: "/blogue/cout-renovation-cuisine",
+              variant: "primary",
+            },
+            {
+              label: "Voir la cuisine",
+              href: "/services/renovation/cuisine",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/realisations/cuisine-shaker-en-u-dosseret-metro-01.webp",
+            alt: "Cuisine blanche en U refaite par Dilamco à Montréal, avec éclairage sous les armoires",
           },
         },
       },
@@ -244,6 +301,10 @@ export const zoneMontrealPage: PageTemplateData = {
             {
               q: "Faut-il un permis pour remplacer mes fenêtres ?",
               a: "Ça dépend de l'arrondissement. Certains l'exigent même pour des fenêtres de mêmes dimensions, d'autres non. Dans un secteur patrimonial, la forme et l'apparence d'origine sont exigées et un PIIA peut s'ajouter au délai.",
+            },
+            {
+              q: "Faites-vous des cuisines sur mesure au Plateau et à Mont-Royal ?",
+              a: "Oui. Les armoires sur mesure viennent de notre usine partenaire et nos équipes les posent. Si la structure change, le permis se demande à l'arrondissement pour le Plateau, et au service d'urbanisme de la Ville de Mont-Royal pour une maison de cette ville.",
             },
             {
               q: "Peut-on rénover un logement pendant que les autres sont habités ?",

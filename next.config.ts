@@ -355,6 +355,25 @@ const redirectRules = [
     source: "/en/projects/bathroom/custom-vanity-laval",
     destination: "/en/areas/laval",
   },
+  // Fiche « cuisine sur mesure Plateau-Mont-Royal » : même cas, vers la section
+  // cuisine de la zone Montréal (2026-12-31). L'ancien slug EN en français a sa
+  // propre règle.
+  {
+    source: "/projets/cuisine/cuisine-sur-mesure-plateau-mont-royal",
+    destination: "/zones/montreal",
+  },
+  {
+    source: "/fr/projets/cuisine/cuisine-sur-mesure-plateau-mont-royal",
+    destination: "/zones/montreal",
+  },
+  {
+    source: "/en/projects/kitchen/custom-kitchen-plateau-mont-royal",
+    destination: "/en/areas/montreal",
+  },
+  {
+    source: "/en/projects/kitchen/cuisine-sur-mesure-plateau-mont-royal",
+    destination: "/en/areas/montreal",
+  },
   { source: "/projets/cuisine/:path*", destination: "/services/renovation/cuisine" },
   {
     source: "/projets/salle-de-bain/:path*",

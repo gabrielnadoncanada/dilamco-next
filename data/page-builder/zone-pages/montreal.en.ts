@@ -9,7 +9,7 @@ export const zoneMontrealPageEn: PageTemplateData = {
   metadata: {
     title: "General Contractor in Montreal — Plex Renovation",
     description:
-      "RBQ-licensed general contractor in Montreal: duplex and triplex renovation, permits for each borough, heritage sectors, one person in charge.",
+      "RBQ-licensed general contractor in Montreal: duplex and triplex renovation, custom kitchens in the Plateau and Mount Royal, permits, one person in charge.",
     path: "/zones/montreal",
     ogAlt: "Renovation of a Montreal plex by Dilamco",
   },
@@ -34,6 +34,7 @@ export const zoneMontrealPageEn: PageTemplateData = {
       "Verdun",
       "Le Sud-Ouest",
       "Outremont",
+      "Mount Royal",
     ],
   },
   blocks: [
@@ -116,6 +117,56 @@ export const zoneMontrealPageEn: PageTemplateData = {
           image: {
             src: "/images/generated/spaces/space-bath-project-03.webp",
             alt: "Illustration: bathroom redone on the upper floor of a triplex",
+          },
+        },
+      },
+    },
+    {
+      id: "cuisine",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Custom kitchens in Plateau-Mont-Royal and Town of Mount Royal",
+          intro:
+            "We redo the whole kitchen, with custom cabinets from our partner factory. Prices before tax, without appliances.",
+          items: [
+            {
+              title: "Full kitchen",
+              description:
+                "$25,000 to $50,000, demolition, plumbing, electrical, cabinets and countertop included",
+            },
+            {
+              title: "Closed kitchen opened up",
+              description:
+                "above $50,000, with a beam sized by an engineer",
+            },
+            {
+              title: "Cabinets kept",
+              description:
+                "from $20,000, with a new countertop, backsplash and handles",
+            },
+            {
+              title: "Permit",
+              description:
+                "required in the Plateau and in Mount Royal as soon as the structure changes",
+            },
+          ],
+          actions: [
+            {
+              label: "Estimate my kitchen",
+              href: "/blogue/cout-renovation-cuisine",
+              variant: "primary",
+            },
+            {
+              label: "See kitchens",
+              href: "/services/renovation/cuisine",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/realisations/cuisine-shaker-en-u-dosseret-metro-01.webp",
+            alt: "White U-shaped kitchen redone by Dilamco in Montreal, with under-cabinet lighting",
           },
         },
       },
@@ -225,6 +276,10 @@ export const zoneMontrealPageEn: PageTemplateData = {
             {
               q: "Do I need a permit to replace my windows?",
               a: "It depends on the borough. Some require one even for same-size windows, others do not. In a heritage sector, the original shape and look are required and a PIIA review can add time.",
+            },
+            {
+              q: "Do you do custom kitchens in the Plateau and Mount Royal?",
+              a: "Yes. The custom cabinets come from our partner factory and our crews install them. If the structure changes, the permit comes from the borough for the Plateau, and from the Town of Mount Royal's planning department for a home in the Town.",
             },
             {
               q: "Can you renovate one unit while the others are occupied?",

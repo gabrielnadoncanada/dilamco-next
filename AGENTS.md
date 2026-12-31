@@ -49,8 +49,9 @@ Changer un slug déjà publié = redirection 308 dans `next.config.ts`.
 
 `/espaces`, `/materiaux`, `/services/design|fabrication|installation` et
 `/projets/<pièce>/*` n'existent plus : 301 vers la page de rénovation la plus
-proche dans `next.config.ts` (exceptions : la fiche cuisine de Pierrefonds et la
-fiche vanité de Laval mènent à leur page zone). La page commerciale vit sous
+proche dans `next.config.ts` (exceptions : les fiches cuisine de Pierrefonds et
+du Plateau-Mont-Royal et la fiche vanité de Laval mènent à leur page zone). La
+page commerciale vit sous
 `/services/renovation/commercial`. `tests/page-builder-pages.test.ts` refuse tout
 lien vers ces anciennes URL. Ne pas recréer de page centrée sur les armoires.
 
