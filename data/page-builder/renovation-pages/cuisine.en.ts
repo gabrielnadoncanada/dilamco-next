@@ -5,9 +5,9 @@ import { SITE } from "@/seo/schema/site";
 export const renovationCuisinePageEn: PageTemplateData = {
   template: "services",
   metadata: {
-    title: "Turnkey kitchen renovation, West Island and Montreal",
+    title: "Custom turnkey kitchen renovation in Montreal",
     description:
-      "Turnkey kitchens in Montreal and the West Island. Compare two actual quotes of $29,250 and $49,225 before tax and request an estimate for your kitchen.",
+      "Custom turnkey kitchens in Montreal and the West Island. Compare two actual quotes of $29,250 and $49,225 before tax and request an estimate for your kitchen.",
     path: "/services/renovation/cuisine",
     ogAlt: "Full kitchen renovation by a general contractor",
   },
@@ -141,6 +141,60 @@ export const renovationCuisinePageEn: PageTemplateData = {
               value: "The appliances, which you buy and we connect",
             },
           ],
+        },
+      },
+    },
+    // Section « Custom-made kitchens in Montreal » (2027-01-01) : l'ancienne fiche
+    // projet custom-kitchen-montreal redirige ici et Google l'affichait sur
+    // « custom made kitchen ». Les armoires viennent de l'usine partenaire : ne pas
+    // écrire que Dilamco les fabrique.
+    {
+      id: "custom",
+      content: {
+        type: "split",
+        variant: "list-actions-image-card",
+        props: {
+          heading: "Custom-made kitchens in Montreal",
+          intro:
+            "We measure your room and draw the plan. Our partner factory makes the tailor-made cabinets, then our crews install them.",
+          items: [
+            {
+              title: "Price",
+              description:
+                "$25,000 to $50,000 before tax for a full custom kitchen, appliances not included",
+            },
+            {
+              title: "Lead time",
+              description:
+                "9 to 15 weeks between the signed plans and the installation of your custom cabinets",
+            },
+            {
+              title: "Countertop",
+              description:
+                "measured in your home once the cabinets are in place, then cut to fit",
+            },
+            {
+              title: "Where we work",
+              description:
+                "Ahuntsic, Villeray, Rosemont, Outremont, Saint-Laurent and elsewhere in Montreal",
+            },
+          ],
+          actions: [
+            {
+              label: "Price my custom kitchen",
+              href: "/contact",
+              variant: "primary",
+            },
+            {
+              label: "Renovating in Montreal",
+              href: "/zones/montreal",
+              variant: "ghost",
+            },
+          ],
+          image: {
+            src: "/images/realisations/cuisine-shaker-en-u-dosseret-metro-01.webp",
+            alt: "Custom white U-shaped kitchen with a subway tile backsplash, renovated by Dilamco in Montreal",
+          },
         },
       },
     },
